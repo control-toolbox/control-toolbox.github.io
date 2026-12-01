@@ -151,7 +151,7 @@ permalink: /citations/
 <p class="citation-authors">Robin Ferede, Till M. Blaha, Erin Lucassen, C. de Wagter, G. de Croon</p>
 <p class="citation-meta"><em>IEEE International Conference on Robotics and Automation</em> · 2025 · <a href="https://doi.org/10.1109/icra55743.2025.11128790" target="_blank" rel="noopener">doi:10.1109/icra55743.2025.11128790</a> · <a href="https://arxiv.org/abs/2504.21586" target="_blank" rel="noopener">arXiv:2504.21586</a></p>
 <p class="citation-snippet">In high-speed quadcopter racing, finding a single controller that works well across different platforms remains challenging. This work presents the first neural network controller for drone racing that generalizes across physically distinct quadcopters. We demonstrate that a …</p>
-<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
 </div>
 <div class="citation-item">
 <h3 class="citation-title"><a href="https://doi.org/10.1371/journal.pone.0333087" target="_blank" rel="noopener">Optimal harvesting of a continuously age-structured population with density dependence</a></h3>

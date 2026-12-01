@@ -328,6 +328,37 @@ def is_excluded(entry: Dict, config: Dict, reference_dois: set) -> bool:
     return t in {normalize_title(x) for x in excl.get("titles") or []}
 
 
+def matches(entry: Dict, selector: Dict) -> bool:
+    """True if the entry has the DOI, arXiv id or title given by the selector."""
+    if selector.get("doi") and normalize_doi(selector["doi"]) == entry.get("doi"):
+        return True
+    if selector.get("arxiv") and str(selector["arxiv"]) == entry.get("arxiv"):
+        return True
+    return bool(selector.get("title")) and \
+        normalize_title(selector["title"]) == normalize_title(entry.get("title"))
+
+
+def apply_overrides(entries: List[Dict], config: Dict) -> List[Dict]:
+    """Return copies of the entries with the `cites` overrides of config.yml applied."""
+    overrides = config.get("overrides") or []
+    ref_keys = {r["key"] for r in config["references"]}
+    for o in overrides:
+        unknown = set(o.get("cites") or []) - ref_keys
+        if unknown:
+            print(f"⚠️  Override {o}: unknown reference key(s) {sorted(unknown)}")
+    result = []
+    for e in entries:
+        e = dict(e)
+        for o in overrides:
+            if "cites" in o and matches(e, o):
+                e["cites"] = sorted(k for k in o["cites"] if k in ref_keys)
+        result.append(e)
+    for o in overrides:
+        if not any(matches(e, o) for e in entries):
+            print(f"⚠️  Override matches no citation: {o}")
+    return result
+
+
 # --------------------------------------------------------------------------
 # Rendering
 # --------------------------------------------------------------------------
@@ -488,7 +519,8 @@ def main():
                 print(f"   {len(records)} found, {new} new")
 
     save_db(args.db, db.entries)
-    shown = [e for e in db.entries if not is_excluded(e, config, reference_dois)]
+    shown = apply_overrides(
+        [e for e in db.entries if not is_excluded(e, config, reference_dois)], config)
     print(f"\n📚 {len(db.entries)} works in database ({len(db.entries) - n_before} new), {len(shown)} shown")
     generate_page(shown, config, args.output)
 
