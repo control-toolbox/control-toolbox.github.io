@@ -1,0 +1,35 @@
+# Configuration of the citations page (https://control-toolbox.org/citations/)
+#
+# The page lists works citing any of the `references` below. Citing works are
+# collected from open bibliographic APIs (OpenAlex, Semantic Scholar) and
+# accumulated in `citations_db.json`: an entry, once found, stays on the page
+# even if a source stops returning it. Use `exclude` to remove one.
+
+references:
+  - key: software
+    label: Software (Zenodo)
+    citation: >-
+      Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., & Sed, S.
+      OptimalControl.jl: a Julia package to model and solve optimal control
+      problems with ODE's.
+    doi: 10.5281/zenodo.13336563
+
+  - key: joss
+    label: JOSS paper
+    citation: >-
+      Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., & Sed, S.
+      OptimalControl.jl: a Julia package to model and solve optimal control
+      problems with ODEs. Journal of Open Source Software, 11(126), 10630.
+    doi: 10.21105/joss.10630
+
+# Works to remove from the page, matched by DOI, arXiv id or exact title
+# (case and punctuation are ignored).
+exclude:
+  dois: []
+  arxiv: []
+  titles: []
+
+# Works to add by hand (e.g. found on Google Scholar but unknown to the APIs).
+# Fields: title (required), authors (list), year, venue, doi, arxiv, url,
+# abstract, cites (list of reference keys).
+manual: []

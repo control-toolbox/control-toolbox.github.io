@@ -36,16 +36,17 @@ jobs:
         run: |
           echo "🔍 Verifying installed packages..."
           python3 -c "import requests; print(f'✓ requests {requests.__version__}')"
-          python3 -c "import bs4; print(f'✓ beautifulsoup4 installed')"
-          python3 -c "import lxml; print(f'✓ lxml installed')"
+          python3 -c "import yaml; print(f'✓ pyyaml {yaml.__version__}')"
           echo "✅ All dependencies verified"
       
       - name: 📚 Generate citations page
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
         run: |
           echo "📚 Generating citations page..."
-          echo "📊 Retrieving citations from Google Scholar..."
-          cd scripts/citations
-          python3 generate_citations_page.py
+          echo "📊 Retrieving citations from OpenAlex and Semantic Scholar..."
+          python3 scripts/citations/generate_citations_page.py
           echo "✅ Citations page generated"
       
       - name: 📊 Check if file was generated
@@ -75,7 +76,7 @@ jobs:
           
           echo ""
           echo "📚 Adding citations page..."
-          git add about/citations.md
+          git add about/citations.md scripts/citations/citations_db.json
           
           # Check if there are changes to commit
           if git diff --cached --quiet; then
@@ -93,7 +94,7 @@ jobs:
           echo "📝 Committing changes..."
           TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
           git commit -m "📚 Update citations page" \
-                     -m "Automated update of the citations page from Google Scholar" \
+                     -m "Automated update of the citations page from OpenAlex and Semantic Scholar" \
                      -m "Generated on: $TIMESTAMP" \
                      -m "" \
                      -m "This commit was automatically created by the Update Citations workflow."

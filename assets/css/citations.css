@@ -93,7 +93,8 @@
 }
 
 .citation-alt,
-.citation-alt a {
+.citation-alt a,
+.citation-meta a {
     position: relative;
     z-index: 1;
 }
@@ -109,6 +110,57 @@
     margin: 0 0 0.5rem;
     color: #64748b;
     font-size: 0.95rem;
+}
+
+.citation-meta {
+    margin: 0 0 0.5rem;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.citation-meta a {
+    color: #007fa2;
+    text-decoration: none;
+}
+
+.citation-meta a:hover {
+    color: #005f73;
+}
+
+.citations-count {
+    color: #64748b;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.citation-tags {
+    margin: 0.5rem 0 0;
+    color: #64748b;
+    font-size: 0.8rem;
+}
+
+.citation-tag {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    line-height: 1.6;
+}
+
+.info-box ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+}
+
+.info-box li {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+}
+
+.info-box a {
+    color: #007fa2;
+    word-break: break-all;
 }
 
 .citation-snippet {
@@ -193,4 +245,19 @@
 .dark .info-box {
     background: #172033;
     border-left-color: #5ec9d6;
+}
+
+.dark .citation-meta,
+.dark .citations-count,
+.dark .citation-tags {
+    color: #94a3b8;
+}
+
+.dark .citation-tag {
+    border-color: #475569;
+}
+
+.dark .citation-meta a,
+.dark .info-box a {
+    color: #5ec9d6;
 }

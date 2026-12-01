@@ -1,0 +1,515 @@
+[
+  {
+    "title": "Analysis of Necessary Optimality Conditions for Impulsive Lotka–Volterra Control Systems",
+    "authors": [
+      "Piernicola Bettiol",
+      "Paulin Bruneau",
+      "Jérémy Rouot"
+    ],
+    "year": 2026,
+    "venue": "Lecture notes in computer science",
+    "doi": "10.1007/978-3-032-22221-3_3",
+    "arxiv": null,
+    "url": "https://doi.org/10.1007/978-3-032-22221-3_3",
+    "abstract": "",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "An Optimal Control Approach to Finite-Time Stabilization of Linear Systems",
+    "authors": [
+      "W. Weng",
+      "Y. Chitour",
+      "P. Mason"
+    ],
+    "year": 2026,
+    "venue": null,
+    "doi": null,
+    "arxiv": "2610.13451",
+    "url": "https://www.semanticscholar.org/paper/6127eda95dd2a4861a56cb30bd99d13261b70a7b",
+    "abstract": "This paper presents a finite-time stabilization method for the integrator chain via optimal control techniques by introducing a tailored cost function. We analyze key properties of the resulting value function to derive the corresponding Hamilton-Jacobi-Bellman equation. Numerical simulations illustrate the effectiveness of the approach.",
+    "cites": [
+      "joss"
+    ],
+    "sources": [
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Competitive tumor growth modeling and optimal radiotherapy control via logistic equations",
+    "authors": [
+      "Javier López-Pedrares",
+      "Alba López-Rivas",
+      "Raquel Romero-Lorenzo",
+      "Jacobo Guiu‐Souto",
+      "Alberto P. Muñuzuri"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2603.03901",
+    "arxiv": "2603.03901",
+    "url": "http://arxiv.org/abs/2603.03901",
+    "abstract": "The uncontrolled proliferation of cancer cells and their interaction with healthy tissue poses a major challenge in oncology. This manuscript develops and analyzes mathematical models that describe tumor response to radiotherapy by incorporating the Linear Quadratic model for cell survival. To improve therapeutic efficiency, the theory of optimal control is introduced on a system of coupled differential equations, allowing for the comparison of constant versus optimized radiation strategies. The analytical study of these models provides insights into the expected dynamics under different treatment scenarios, while numerical simulations validate the theoretical results and highlight the benefits of optimal control in reducing tumor burden with minimized collateral damage.",
+    "cites": [],
+    "sources": [
+      "google-scholar"
+    ],
+    "first_seen": "2026-10-19"
+  },
+  {
+    "title": "Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia",
+    "authors": [
+      "Carl Julius Martensen",
+      "C. Plate",
+      "C. Kirches",
+      "A. Potschka",
+      "Christopher Rackauckas",
+      "S. Sager"
+    ],
+    "year": 2026,
+    "venue": null,
+    "doi": null,
+    "arxiv": "2611.37068",
+    "url": "https://www.semanticscholar.org/paper/76d1e59ec8f04d31f234b8cc39a907702542bd1a",
+    "abstract": "Corleone.jl is a Julia package for dynamic optimization problems with mechanistic, data-driven, or hybrid models. It represents the piecewise simulation of a dynamical system as a Lux.jl layer, so that single and multiple shooting, trainable model components, and differential equation solvers of the scientific machine learning (SciML) ecosystem are combined within one differentiable framework. On a technical level, Corleone.jl acts as a transcription layer that provides objectives, constraints, derivatives, and sparsity patterns to (mixed-integer) nonlinear programming solvers. We illustrate several use cases-optimal control, including mixed-integer nonlinear optimal control, the training of universal differential equations, and optimal experimental design-and outline available extensions to inverse problems and dynamic games.",
+    "cites": [
+      "joss"
+    ],
+    "sources": [
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Finite-Time Stabilization of Linear Systems via Optimal Control",
+    "authors": [
+      "W. Weng",
+      "Y. Chitour",
+      "P. Mason"
+    ],
+    "year": 2026,
+    "venue": null,
+    "doi": null,
+    "arxiv": "2607.22191",
+    "url": "https://www.semanticscholar.org/paper/4239335a3ecd3670c5d878264f7d91eeff8d6b1e",
+    "abstract": "This paper presents an optimal control framework for achieving finite-time stabilization of linear systems. By introducing a suitably constructed integral cost function, we derive a new class of nonlinear controllers that guarantee finite-time stability through the application of the optimality principle. The relationship between the resulting optimal control law and the associated value function is analyzed, leading to the derivation of a Hamilton-Jacobi-Bellman (HJB) equation and the study of its regularity properties. Numerical simulations validate the theoretical findings and illustrate the effectiveness of the proposed method. Furthermore, a discussion on estimating the convergence time is provided.",
+    "cites": [
+      "joss"
+    ],
+    "sources": [
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Flight dynamics and optimal control of unpowered avian landings",
+    "authors": [
+      "Tom Rottier",
+      "P. Lavoie",
+      "B. Parslew"
+    ],
+    "year": 2026,
+    "venue": "Proceedings of the Royal Society A Mathematical Physical and Engineering Science",
+    "doi": "10.1098/rspa.2026.0103",
+    "arxiv": null,
+    "url": "https://www.semanticscholar.org/paper/67cc9c01be07c4e34af3011ac3c8e445d25ce6c1",
+    "abstract": "\n Most birds can transition from aerial to terrestrial locomotion in complex environments. However, to touchdown at safe speeds is challenging as low speeds result in poor aerodynamic control authority, especially in unpowered flight, and how birds manage this is not well understood. Through exploration of the dynamics, we provide an analytical optimal control strategy that minimizes touchdown speed and show that zero touchdown speed is physically possible in unpowered flight. However, this comes at the cost of large approach velocities and displacements, which are not commonly observed in birds, indicating that other factors probably influence their flight behaviour. When flights are constrained to land on the ground, unpowered landings can no longer touchdown with zero speed, thus requiring increases in forelimb or hindlimb skeletomuscular mass to dissipate the remaining kinetic energy. This requirement is a physical constraint that may have shaped avian evolution. Comparing our model with experimental data on perching birds provides new evidence to support a proposal that birds minimize touchdown speed and time spent post-stall. Overall, our results provide a mechanical basis for understanding landing behaviour and highlight important physical constraints that may have affected avian evolution.",
+    "cites": [
+      "joss"
+    ],
+    "sources": [
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Modeling, Analysis, and Optimal Control of Leukemic Cell Population Dynamics Under Therapy",
+    "authors": [
+      "Pauline Mazel",
+      "Frédéric Grognard",
+      "Thomas Stiehl",
+      "Alain Rapaport",
+      "Walid Djema"
+    ],
+    "year": 2026,
+    "venue": "Bulletin of Mathematical Biology",
+    "doi": "10.1007/s11538-026-01692-6",
+    "arxiv": null,
+    "url": "https://doi.org/10.1007/s11538-026-01692-6",
+    "abstract": "",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Modeling viral mutant-variant dynamics: From continuous optimal control to discrete dosing protocols",
+    "authors": [
+      "Javier López-Pedrares",
+      "Cristiana J. Silva",
+      "M. Elena Vázquez-Cendón",
+      "Alberto P. Muñuzuri"
+    ],
+    "year": 2026,
+    "venue": "Results in Control and Optimization",
+    "doi": "10.1016/j.rico.2026.100872",
+    "arxiv": null,
+    "url": "https://doi.org/10.1016/j.rico.2026.100872",
+    "abstract": "The emergence of viral mutant-variants poses a significant public health challenge, as existing treatments often exhibit reduced efficacy against new lineages compared to the original strains. This paper presents a mathematical framework to model the competitive dynamics between these lineages within a host using a Lotka–Volterra competition scheme. To mitigate the impact of more contagious or resistant microorganisms, we apply optimal control theory to investigate strategies for mutant suppression. We conduct a comparative study between continuous control, representing ideal treatment scenarios, and discrete-time control, which reflects the clinical reality of periodic dosing protocols. We introduce a discrete-time optimal control formulation to connect the theoretical continuous-control framework with periodic dosing protocols. The analytical study identifies the stability conditions for viral extinction under constant and impulsive interventions, while numerical simulations validate the expected behaviors. Our results show that the effectiveness of discrete treatment depends strongly on the dosing interval and treatment intensity, with a transition from effective mutant suppression to loss of control as the dosing interval increases. Specifically, our quantitative results demonstrate that periodic interventions can achieve complete mutant suppression while effectively halving the total cumulative dose compared to continuous protocols. These findings provide quantitative insights into the design of antiviral dosing strategies.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Non static exponential turnpike property for optimal control problems with symmetries and boundary conditions",
+    "authors": [
+      "S. Maslovskaya",
+      "S. Ober-Blöbaum",
+      "B. Wembe"
+    ],
+    "year": 2026,
+    "venue": null,
+    "doi": null,
+    "arxiv": "2604.22487",
+    "url": "https://www.semanticscholar.org/paper/348d5f19f2925ee0787baab9697de51487569e8c",
+    "abstract": "Optimal control problems with symmetries often admit a non stationary turnpike property, called trim turnpike, in which optimal solutions converge to symmetry-induced trajectories called trims. We establish an exponential trim turnpike property for problems with cyclic variables, as arising from Abelian symmetries, when the final values of all state variables are prescribed. In this setting, optimal solutions converge to a trim that itself depends on the time horizon and the boundary conditions. The key contributions of this work are a characterization of the trim turnpike trajectory, obtained through an adapted formulation of the reduced problem and a midpoint anchoring, and the derivation of exponential estimates with constants independent of the time horizon. The results are illustrated on a linear--quadratic problem, a nonlinear problem with two cyclic variables, and the Kepler orbital transfer with prescribed final phase.",
+    "cites": [
+      "joss"
+    ],
+    "sources": [
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Optimal allocation control in microbial growth under a heat-shock",
+    "authors": [
+      "J. I. Imizcoz",
+      "A. Yabo",
+      "W. Djema",
+      "F. Mairet",
+      "J. Gouźe"
+    ],
+    "year": 2026,
+    "venue": "2026 34th Mediterranean Conference on Control and Automation (MED)",
+    "doi": "10.1109/med70602.2026.11598439",
+    "arxiv": null,
+    "url": "https://www.semanticscholar.org/paper/b3507090fa9e847ae573f44a30ec57b940a6fe43",
+    "abstract": "Resource allocation models are a highly useful tool to study microbial growth in a variety of contexts. We consider a resource allocation model describing the metabolism of a micro-organism subjected to a heat-shock. Under extreme temperatures, proteins have a higher tendency to unfold and lose their ability to perform their function, which is counteracted by an increase in the production of folding-assisting chaperones. The model considers a two-dimensional control, representing precursors allocation to the production of chaperones and ribosomes, with the remainder going to the metabolic machinery. We determine the control that maximizes growth rate following a temperature change. We begin with a theoretical analysis of the resulting optimal control problem (OCP) using Pontryagin’s Maximum Principle (PMP). We show that this control follows a bang-bang structure, and characterize and give analytical expressions for some of the singular arcs that can emerge. We use the numerical resolution package OptimalControl.jl to solve the OCP in fixed final time in the case of a heat-shock from $37^{\\circ} \\mathrm{C}$ to $42{ }^{\\circ} \\mathrm{C}$. The resulting optimal control exhibits a simple structure consisting of an arc maximizing chaperone production followed by a constant arc corresponding to the optimal equilibrium in the different internal concentrations at the new temperature, in line with biological observations. Finally, we show how the optimal response to a heat-shock follows this structure independently of the temperature prior to the shock.",
+    "cites": [
+      "joss"
+    ],
+    "sources": [
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "OptimalControl.jl: a Julia package to model and solve optimal control problems with ODEs",
+    "authors": [
+      "Jean-Baptiste Caillau",
+      "Olivier Cots",
+      "Joseph Gergaud",
+      "Pierre Martinon",
+      "Sophia Sed"
+    ],
+    "year": 2026,
+    "venue": "The Journal of Open Source Software",
+    "doi": "10.21105/joss.10630",
+    "arxiv": null,
+    "url": "https://doi.org/10.21105/joss.10630",
+    "abstract": "OptimalControl.jl (Caillau et al., 2026b) is a Julia (Bezanson et al., 2017) package for modeling and solving optimal control problems governed by ordinary differential equations (ODEs). As the core of the control-toolbox ecosystem, it provides a unified framework that supports both direct and indirect solution methods with applications spanning aerospace, medical imaging, epidemiology, and quantum control.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "OPTIMAL CONTROL OF A VECTOR-BORNE EPIDEMIC SIV MODEL UNDER AN \\(L^{1}\\) BUDGET CONSTRAINT: BANG-BANG STRUCTURE AND SINGULAR ARCS",
+    "authors": [
+      "ALLA N’guessan Fabrice Unknown",
+      "OKOU A. KPETIHI Sahoua Hypolithe",
+      "Gossouhon Sitionon",
+      "ADOU Kablan Jérôme"
+    ],
+    "year": 2026,
+    "venue": "Far East Journal of Dynamical Systems",
+    "doi": "10.17654/0972111826016",
+    "arxiv": null,
+    "url": "https://doi.org/10.17654/0972111826016",
+    "abstract": "> We study the optimal control of a vector-borne epidemiological model of Susceptible-Infected-Vector (SIV) type that includes demographic effects. After establishing the well-posedness of the model, we analyze the stability of its equilibria. We then minimize the cumulative infectious load \\(\\int_{0}^{T} I d t\\) using two control levers (social distancing and insecticide use) coupled through an \\(L^{1}\\) budget constraint. The existence of a minimizer is established. Using Pontryagin's Maximum Principle together with a Lie-bracket analysis, we show that both strategies are bang-bang outside an explicitly characterized residual singular set. Simulations confirm this structure and reveal the optimal trade-off between the two levers.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Performance Index Selection in Machinery Dynamics Instruction",
+    "authors": [
+      "Oleksandr Viktorovych Perig"
+    ],
+    "year": 2026,
+    "venue": "Electrical Control and Communication Engineering",
+    "doi": "10.7250/ecce-2026-0002",
+    "arxiv": null,
+    "url": "https://doi.org/10.7250/ecce-2026-0002",
+    "abstract": "The practical need for an effective student-centric organisation of active study by Bachelor’s and Master’s students of technical specialties at universities of the course on the fundamentals of optimal control theory determines the relevance of the author’s methodological approach presented in this paper. The approach is associated with the development of a comprehensive individual student assignment on computational multi-criteria nonlinear optimisation modelling of various optimal controls of linear one-dimensional motion of a controlled material point within the framework of the computational visualisation of the sequential nonlinear influence of the algebraic construct of each of the minimized functionals (A1)-(A20). They were mathematically constructed from systems engineering considerations on the completely non-obvious nonlinear dynamic features of each corresponding geometric profile of the desired optimal control signal. Most of the nonlinear formulas for the minimized functionals (A3)-(A20) proposed by the author of this study are original and principally new applied scientific results for the multidisciplinary field of engineering teaching of optimal control. The calculated results of nonlinear optimisation modelling presented in this study were obtained using the computing capabilities of JModelica-{1.17; 2.14} with the Optimica extension. The study can find wide engineering and pedagogical application in teaching university disciplines in automation, cybernetic, mechanical, electromechanical, information technology and computational optimisation cycles.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Regional factors determine the feasibility of an elimination strategy",
+    "authors": [
+      "George Adu-Boahen",
+      "Troy Day",
+      "Michael J. Plank",
+      "Amy Hurford"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2608.08956",
+    "arxiv": "2608.08956",
+    "url": "https://arxiv.org/abs/2608.08956",
+    "abstract": "We provide an explicit mathematical characterization of regional characteristics and the resulting epidemiology to evaluate whether elimination or suppression is feasible using targeted measures, such as case isolation and contact tracing. We derive an epidemic model where community members can be infected by either travellers or other community members, and with constraints on the public health resources available to support isolation of arriving travellers and infected community members. We prove that the optimal controls are to immediately implement public health measures at their maximum levels. We find that elimination or suppression strategies are feasible with targeted measures if public health capacity is high, the transmission rate is low, or if the arrival rate of infected travellers is low. Our results illustrate that a particular country that implemented a mitigation strategy during the pandemic may not necessarily have achieved better outcomes if it had instead implemented elimination because elimination may not have been feasible in countries with low public health capacity to support control measures, high transmission rates, or high traveller arrival rates. Combinations of regional characteristics determine whether an elimination, suppression or mitigation strategy without resurgence is feasible. We find that regions with the low traveller arrival rates and the capacity to implement and enforce isolation or quarantine of arriving travellers are less likely to exceed their capacity to contact trace and isolate community members. Travel measures prevent only a small number of community infections via their direct effect, but indirectly, by protecting contact tracing capacity, travel measures can prevent epidemic resurgence and substantially reduce the number of people infected during a pandemic before a vaccine or therapy is developed.",
+    "cites": [],
+    "sources": [
+      "google-scholar"
+    ],
+    "first_seen": "2026-10-19"
+  },
+  {
+    "title": "The Zermelo navigation problem on the 2-sphere of revolution: an optimal control perspective with applications to micromagnetism",
+    "authors": [
+      "Bernard Bonnard",
+      "Olivier Cots",
+      "Yannick Privat"
+    ],
+    "year": 2026,
+    "venue": "Nonlinearity",
+    "doi": "10.1088/1361-6544/ae2cd9",
+    "arxiv": null,
+    "url": "https://doi.org/10.1088/1361-6544/ae2cd9",
+    "abstract": "This article presents geometric optimal control techniques for analyzing geodesics in time-optimal Zermelo navigation problems on 2-spheres of revolution. We classify the problem by analyzing the pair (F 0, g), which represents the current (or wind) and the Riemannian metric. Using the maximum principle, the dynamics of geodesics are described by a Hamiltonian vector field on the cotangent bundle T ∗ S 2. Our primary motivation is the application to micromagnetism, specifically spin magnetization reversal in ferromagnetic ellipsoidal samples. This model depends on four parameters and the amplitude of the applied magnetic field. The problem is formulated as a Zermelo navigation on the 2-sphere, where geodesics are classified as elliptic, hyperbolic, or abnormal. We demonstrate that the transition set | F 0 | g = 1, which separates weak and strong current domains, is critical for understanding optimality. A key result shows that abnormal geodesics intersect this set with semi-cubical cusp singularities, a phenomenon we term the Landau–Lifshitz billiard. The analysis of the transition set’s connected components is complex and complemented by algebraic geometry and symbolic computations. We further reveal that hyperbolic geodesics lose optimality at their second intersection with the abnormal arc. Our numerical simulations complement this analysis by computing conjugate and cut loci, wavefronts, and accessibility sets, providing new insights into optimal magnetization switching under bounded control.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Uno: a composable framework for nonlinearly constrained optimization",
+    "authors": [
+      "Charlie Vanaret",
+      "Alexis Montoison"
+    ],
+    "year": 2026,
+    "venue": "The Journal of Open Source Software",
+    "doi": "10.21105/joss.10229",
+    "arxiv": null,
+    "url": "https://doi.org/10.21105/joss.10229",
+    "abstract": "Uno is a composable software framework for nonlinearly constrained optimization written in modern C++.It unifies the workflows of Lagrange-Newton methods, i.e., gradient-based algorithms that iteratively solve the KKT optimality conditions using Newton's method. The central idea is to decompose these methods into reusable, interchangeable components (constraint reformulation, step computation, globalization techniques, and acceptance criteria) so that classical and hybrid algorithms can be assembled, compared, and tested within a single framework rather than reimplemented as separate solvers. As of July 2026, Uno supports sequential (convex and nonconvex) quadratic programming, interior-point (barrier) methods, sequential linear programming, and unconstrained optimization. For full mathematical details of the algorithms implemented in Uno, see Vanaret & Leyffer (2026). Uno has interfaces to Julia, Python, C, Fortran, and AMPL, enabling interoperability across scientific computing environments. Precompiled artifacts are available on GitHub, and the solver can be accessed directly via UnoSolver.jl in Julia or unopy in Python. * Now at Advanced Micro Devices (AMD).",
+    "cites": [
+      "joss",
+      "software"
+    ],
+    "sources": [
+      "openalex",
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Fast protocols for charging a three-spin-chain quantum battery",
+    "authors": [
+      "Vasileios Evangelakos",
+      "Emmanuel Paspalakis",
+      "Dionisis Stefanatos"
+    ],
+    "year": 2025,
+    "venue": "Scientific Reports",
+    "doi": "10.1038/s41598-025-30354-1",
+    "arxiv": null,
+    "url": "https://doi.org/10.1038/s41598-025-30354-1",
+    "abstract": "We derive fast protocols for charging a three-qubit Ising spin-chain quantum battery, using amplitude and phase control of the global transverse field. For weak coupling between the qubits in the chain, where the initial ground state of the system is the spin-down state, we find that the optimal strategy is to fix the control amplitude at its maximum value while properly varying the phase with time. For the strong coupling case, where the initial ground state is the one-excitation Dicke state [Formula: see text], we apply two related charging protocols. In the first approach we use a pulse-sequence derived numerically in the recent work (Stojanović and Nauth in Phys Rev A 108:012608, 2023. https://doi.org/10.1103/PhysRevA.108.012608 ), composed of delta Bang pulses and intervals where the control is switched off. We call this method fast charging via subspace decomposition, since it involves identifying and manipulating effective two-level subsystems. Here we find analytically the characteristics of the pulses composing the sequence, which were calculated numerically in the above reference. In the second approach, we apply a similar pulse-sequence with delta Bang pulses and Off intervals, but with a carrier frequency which brings on resonance the initial [Formula: see text] state and the target spin-up state of maximum energy. We call this method charging via resonant excitation. We calculate numerically the characteristics of the pulses in the sequence and find a shorter charging time compared to the non-resonant method inspired by the above reference. We also use numerical optimal control to solve the problem of full charging the quantum battery but for finite values of the control amplitude and find that, for some relatively large values of this bound, the optimal solution has similar structure with the sequence incorporating delta Bang pulses but longer duration, as expected. Although this study focuses on a three-spin chain, the proposed methodology can be also extended to larger spin-chains. The lowest and highest energy eigenstates need to be identified first, serving as the initial and target states. Then, optimal control can be exploited to find the amplitude and phase modulation of a field resonant to this transition, which maximize the stored energy in the battery for a given duration.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Modeling and Optimization of Control Problems on GPUs",
+    "authors": [
+      "Alexis Montoison",
+      "Jean-Baptiste Caillau"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2510.03932",
+    "arxiv": "2510.03932",
+    "url": "http://arxiv.org/abs/2510.03932",
+    "abstract": "We present a fully Julia-based, GPU-accelerated workflow for solving large-scale sparse nonlinear optimal control problems. Continuous-time dynamics are modeled and then discretized via direct transcription with \\texttt{OptimalControl.jl} into structured sparse nonlinear programs. These programs are compiled into GPU kernels using \\texttt{ExaModels.jl}, leveraging SIMD parallelism for fast evaluation of objectives, constraints, gradients, Jacobians and Hessians. The resulting sparse problems are solved entirely on GPU using the interior-point solver \\texttt{MadNLP.jl} and the GPU sparse linear solver cuDSS, yielding significant speed-ups over CPU-based approaches.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "One Net to Rule Them All: Domain Randomization in Quadcopter Racing Across Different Platforms",
+    "authors": [
+      "Robin Ferede",
+      "Till M. Blaha",
+      "Erin Lucassen",
+      "C. de Wagter",
+      "G. de Croon"
+    ],
+    "year": 2025,
+    "venue": "IEEE International Conference on Robotics and Automation",
+    "doi": "10.1109/icra55743.2025.11128790",
+    "arxiv": "2504.21586",
+    "url": "https://www.semanticscholar.org/paper/3865526fd8dca0ec60dd872dd8dd04b3809cf3ae",
+    "abstract": "In high-speed quadcopter racing, finding a single controller that works well across different platforms remains challenging. This work presents the first neural network controller for drone racing that generalizes across physically distinct quadcopters. We demonstrate that a single network, trained with domain randomization, can robustly control various types of quadcopters. The network relies solely on the current state to directly compute motor commands. The effectiveness of this generalized controller is validated through real-world tests on two substantially different crafts (3-inch and 5-inch race quadcopters). We further compare the performance of this generalized controller with controllers specifically trained for the 3-inch and 5-inch drone, using their identified model parameters with varying levels of domain randomization (0%, 10%, 20%, 30%). While the generalized controller shows slightly slower speeds compared to the fine-tuned models, it excels in adaptability across different platforms. Our results show that no randomization fails sim-to-real transfer while increasing randomization improves robustness but reduces speed. Despite this trade-off, our findings highlight the potential of domain randomization for generalizing controllers, paving the way for universal AI controllers that can adapt to any platform.",
+    "cites": [
+      "joss"
+    ],
+    "sources": [
+      "semanticscholar"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Optimal harvesting of a continuously age-structured population with density dependence",
+    "authors": [
+      "Mark R. Opmeer"
+    ],
+    "year": 2025,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0333087",
+    "arxiv": null,
+    "url": "https://doi.org/10.1371/journal.pone.0333087",
+    "abstract": "We consider harvesting of a population with continuous age-structure and where density dependence is implemented through interaction of the population with a food source. Using a Von Bertalanffy length-age relation, the continuous age-structure is equivalent to a continuous length-structure. We allow the harvesting rate to be an arbitrary function of length. This allows for a comparison of harvesting strategies, including conventional harvesting and balanced harvesting. As a particular example, we consider plaice (Pleuronectes platessa, Pleuronectidae). The harvesting rate which gives the maximum sustainable yield is consistent with conventional harvesting: there exists a body size such that individuals smaller than that size are not harvested and individuals larger than that size are maximally harvested.",
+    "cites": [],
+    "sources": [
+      "google-scholar"
+    ],
+    "first_seen": "2026-10-19"
+  },
+  {
+    "title": "Vaccination and Collective Action Under Social Norms",
+    "authors": [
+      "Bryce Morsky"
+    ],
+    "year": 2025,
+    "venue": "Bulletin of Mathematical Biology",
+    "doi": "10.1007/s11538-025-01436-y",
+    "arxiv": null,
+    "url": "https://doi.org/10.1007/s11538-025-01436-y",
+    "abstract": "",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Self-tuning models for the control of solar photobioreactors",
+    "authors": [
+      "A. Gharib"
+    ],
+    "year": 2024,
+    "venue": "theses.fr (ABES)",
+    "doi": "10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e",
+    "arxiv": null,
+    "url": "https://doi.org/10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e",
+    "abstract": "Modèles auto-adaptatifs pour le contrôle des photobioréacteurs solaires Les microalgues sont des micro-organismes photosynthétiques aux applications prometteuses pour l'alimentation humaine, animale, l'énergie ou encore le traitement des eaux usées. Leur croissance dépend de divers facteurs, notamment la lumière, la température et la disponibilité des nutriments. Lorsqu'elles sont soumises à la lumière solaire, la température et la lumière dans le dispositif de culture fluctuent en permanence. Une modélisation et un contrôle précis de ces conditions peuvent considérablement améliorer la productivité du procédé. Nous introduisons un modèle d'échange de chaleur simplifié (Simplified Auto Tuning Heat Exchange - SATHE) qui comble le fossé entre les modèles de bilan de chaleur détaillés et la nécessité d'un contrôle s'appuyant sur modèle mathématiquement simple. Le problème complexe de modélisation du bilan de chaleur est donc transformé en un problème d'identification paramétrique. Nous prouvons l'identifiabilité structurelle et pratique du modèle et proposons une approche d'identification basée sur un calcul du gradient pour déterminer les paramètres. Le modèle auto-adaptatif, calibré avec quatre jours de données, prédit avec précision la température dans deux réacteurs de type « raceway » et dans un réacteur de type « biofilm » au cours de différentes saisons. Cette performance est obtenue grâce à une réadaptation saisonnière ou quotidienne des paramètres. Le modèle est ensuite étendu et validé pour un réacteur tubulaire fermé (TBR) et un nouveau réacteur en forme de V. La température du réacteur est ensuite simulée dans des conditions de température et d'humidité différentes, dans un autre endroit avec des conditions météorologiques variables. La consommation d'énergie associée est également calculée. Dans la deuxième partie, nous intégrons le modèle SATHE à un modèle de croissance et formulons un problème de contrôle optimal (OCP) visant à maximiser la biomasse récoltée dans un réacteur de type raceway, sur une fenêtre de temps fixe. Nous utilisons des méthodes numériques pour déterminer les solutions du contrôle optimal et nous les comparons aux solutions obtenues en appliquant le principe du maximum de Pontryagin (PMP). Nous testons d'abord la stratégie de contrôle avec des exemples simples, et dans des conditions météorologiques constantes. Nous intégrons progressivement des scénarios plus réalistes qui reflètent des conditions réalistes. Dans la dernière partie de la thèse, nous proposons une approche de contrôle prédictif (MPC) basé sur l'OCP. Nous analysons le comportement typique du MPC dans différentes conditions météorologiques. Ensuite, nous remplaçons le modèle mécaniste par un réseau neuronal informé par la physique (PINN), permettant au contrôleur d'apprendre à partir de données. Étant donné la complexité de la modélisation de la croissance des microalgues, notre approche implique des mises à jour quotidiennes du modèle. Nous étendons l'apprentissage continu par une méthode de consolidation élastique des poids (EWC), qui s'avère efficace pour l'apprentissage continu car elle aide le modèle à conserver les informations antérieures importantes tout en s'adaptant aux nouvelles données.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Feasibility analysis of the low-thrust trajectory for the Moon-enabled Sun occultation mission",
+    "authors": [
+      "Alesia Herasimenka",
+      "Nicola Baresi",
+      "Lucie M. Green",
+      "Huw Morgan"
+    ],
+    "year": null,
+    "venue": "University of Surrey Open Research repository",
+    "doi": null,
+    "arxiv": null,
+    "url": "https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/Feasibility-analysis-of-the-low-thrust-trajectory/991136395402346",
+    "abstract": "This paper analyses the feasibility of a Moon-enabled Sun occultation mission aimed at observing the solar corona. Since the corona is normally obscured by the brightness of the Sun, the proposed concept consists of positioning a spacecraft behind the Moon so that the incident light from the solar disk is blocked. Low-thrust propulsion is considered to assess its suitability for this type of mission. The mission geometry includes lunar flybys to modify the spacecraft orbit, allowing it to pass through prescribed occultation zones.A multi-arc approach is employed to optimize the complete trajectory while accounting for the relevant mission constraints.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Low-thrust trajectory optimization for the Moon-enabled Sun occultation mission concept",
+    "authors": [
+      "Alesia Herasimenka",
+      "Nicola Baresi",
+      "Lucie M. Green",
+      "Huw Morgan",
+      "Craig Underwood",
+      " Chris Bridges",
+      "Susan J. Jason",
+      "Andrea Lucca Fabris",
+      "Keith Ryden"
+    ],
+    "year": null,
+    "venue": "University of Surrey Open Research repository",
+    "doi": null,
+    "arxiv": null,
+    "url": "https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/Low-thrust-trajectory-optimization-for-the-Moon-enabled/991050565102346",
+    "abstract": "https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/Low-thrust-trajectory-optimization-for-the-Moon-enabled/991050565102346 /filesAndLinks?",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-01"
+  }
+]

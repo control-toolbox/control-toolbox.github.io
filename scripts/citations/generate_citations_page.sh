@@ -1,7 +1,7 @@
 #!/bin/bash
 #
 # Script to generate the citations page for the control-toolbox site
-# Usage: ./generate_citations_page.sh
+# Usage: ./generate_citations_page.sh [--offline]
 #
 
 set -euo pipefail
@@ -46,12 +46,8 @@ if ! check_python_module "requests"; then
     MISSING_DEPS+=("requests")
 fi
 
-if ! check_python_module "bs4"; then
-    MISSING_DEPS+=("beautifulsoup4")
-fi
-
-if ! check_python_module "lxml"; then
-    MISSING_DEPS+=("lxml")
+if ! check_python_module "yaml"; then
+    MISSING_DEPS+=("pyyaml")
 fi
 
 if [ ${#MISSING_DEPS[@]} -gt 0 ]; then
@@ -86,13 +82,13 @@ echo ""
 
 cd "$PROJECT_ROOT"
 
-if python3 "$SCRIPT_DIR/generate_citations_page.py"; then
+if python3 "$SCRIPT_DIR/generate_citations_page.py" "$@"; then
     echo ""
     echo -e "${GREEN}========================================${NC}"
     echo -e "${GREEN}✅ Page generated successfully!${NC}"
     echo -e "${GREEN}========================================${NC}"
     echo ""
-    echo -e "${BLUE}File created:${NC} $PROJECT_ROOT/about/citations.md"
+    echo -e "${BLUE}Files updated:${NC} $PROJECT_ROOT/about/citations.md, $SCRIPT_DIR/citations_db.json"
     echo ""
     echo -e "${YELLOW}Next steps:${NC}"
     echo -e "  1. Check the page content"
@@ -106,7 +102,7 @@ else
     echo -e "${RED}========================================${NC}"
     echo ""
     echo -e "${YELLOW}Check:${NC}"
-    echo -e "  - That the Google Scholar URL is valid"
+    echo -e "  - That OpenAlex / Semantic Scholar are reachable"
     echo -e "  - That you have Internet access"
     echo -e "  - The logs above for more details"
     echo ""
