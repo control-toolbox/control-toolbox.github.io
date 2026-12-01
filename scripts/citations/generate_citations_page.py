@@ -444,11 +444,23 @@ def generate_page(entries: List[Dict], config: Dict, output_file: str):
         f.write(f'<p class="last-update">Last updated: {now.strftime("%B %d, %Y")}</p>\n')
         f.write("</div>\n\n")
 
-        f.write('<div class="info-box">\n<p>To cite OptimalControl.jl, please use one of the following references:</p>\n<ul>\n')
-        for r in refs:
-            f.write(f'<li>{esc(clean_text(r["citation"]))} '
-                    f'<a href="https://doi.org/{esc(r["doi"])}" target="_blank" rel="noopener">doi.org/{esc(r["doi"])}</a></li>\n')
-        f.write("</ul>\n</div>\n\n")
+        cite_as = config.get("cite_as") or [r["key"] for r in refs]
+        to_cite = [refs_by_key[k] for k in cite_as if k in refs_by_key]
+
+        def ref_html(r):
+            return (f'{esc(clean_text(r["citation"]))} '
+                    f'<a href="https://doi.org/{esc(r["doi"])}" target="_blank" rel="noopener">doi.org/{esc(r["doi"])}</a>')
+
+        f.write('<div class="info-box">\n')
+        if len(to_cite) == 1:
+            f.write('<p>To cite OptimalControl.jl, please use:</p>\n')
+            f.write(f'<p class="cite-as">{ref_html(to_cite[0])}</p>\n')
+        else:
+            f.write('<p>To cite OptimalControl.jl, please use one of the following references:</p>\n<ul>\n')
+            for r in to_cite:
+                f.write(f"<li>{ref_html(r)}</li>\n")
+            f.write("</ul>\n")
+        f.write("</div>\n\n")
 
         for y in years:
             items = sorted(by_year[y], key=lambda e: normalize_title(e["title"]))
