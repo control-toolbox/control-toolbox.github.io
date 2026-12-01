@@ -22,6 +22,10 @@ references:
       problems with ODEs. Journal of Open Source Software, 11(126), 10630.
     doi: 10.21105/joss.10630
 
+# Reference keys shown in the "To cite OptimalControl.jl" box at the top of
+# the page (default: all references).
+cite_as: [joss]
+
 # Works to remove from the page, matched by DOI, arXiv id or exact title
 # (case and punctuation are ignored).
 exclude:

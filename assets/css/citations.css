@@ -148,6 +148,11 @@
     line-height: 1.6;
 }
 
+.info-box p.cite-as {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
 .info-box ul {
     margin: 0.5rem 0 0;
     padding-left: 1.25rem;

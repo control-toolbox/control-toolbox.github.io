@@ -15,11 +15,8 @@ permalink: /citations/
 </div>
 
 <div class="info-box">
-<p>To cite OptimalControl.jl, please use one of the following references:</p>
-<ul>
-<li>Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., &amp; Sed, S. OptimalControl.jl: a Julia package to model and solve optimal control problems with ODE&#x27;s. <a href="https://doi.org/10.5281/zenodo.13336563" target="_blank" rel="noopener">doi.org/10.5281/zenodo.13336563</a></li>
-<li>Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., &amp; Sed, S. OptimalControl.jl: a Julia package to model and solve optimal control problems with ODEs. Journal of Open Source Software, 11(126), 10630. <a href="https://doi.org/10.21105/joss.10630" target="_blank" rel="noopener">doi.org/10.21105/joss.10630</a></li>
-</ul>
+<p>To cite OptimalControl.jl, please use:</p>
+<p class="cite-as">Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., &amp; Sed, S. OptimalControl.jl: a Julia package to model and solve optimal control problems with ODEs. Journal of Open Source Software, 11(126), 10630. <a href="https://doi.org/10.21105/joss.10630" target="_blank" rel="noopener">doi.org/10.21105/joss.10630</a></p>
 </div>
 
 <div class="citations-section">
