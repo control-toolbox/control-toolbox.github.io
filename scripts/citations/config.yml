@@ -29,6 +29,15 @@ exclude:
   arxiv: []
   titles: []
 
+# Force the "Cites:" tags of a work, when a source attributes it to the wrong
+# reference. Select the work by doi, arxiv or title; `cites` lists reference
+# keys (see `references` above). Applied when rendering; the database is kept.
+overrides:
+  # Cites the package via its website, attributed to the JOSS paper by
+  # Semantic Scholar.
+  - doi: 10.1109/ICRA55743.2025.11128790
+    cites: [software]
+
 # Works to add by hand (e.g. found on Google Scholar but unknown to the APIs).
 # Fields: title (required), authors (list), year, venue, doi, arxiv, url,
 # abstract, cites (list of reference keys).

@@ -45,5 +45,8 @@ public rate limits apply, which is enough for a weekly run.
 - **A wrong paper** (false positive, own reference…): add its DOI, arXiv id or
   title under `exclude:` in `config.yml`. Excluded works stay in the database
   but are not shown.
+- **A wrong "Cites:" tag** (a source attributed the work to the wrong
+  reference): add an entry under `overrides:` in `config.yml`, selecting the
+  work by `doi`, `arxiv` or `title` and listing the reference keys in `cites`.
 - **A new reference to track** (e.g. a new paper about the package): add it
   under `references:`.
