@@ -10,61 +10,197 @@ permalink: /citations/
 
 <div class="citations-header">
 <h1>Citations</h1>
-<p class="subtitle">Academic papers citing OptimalControl.jl and related control-toolbox projects</p>
-<p class="last-update">Last updated: October 19, 2026 at 00:22 UTC</p>
+<p class="subtitle">23 works citing OptimalControl.jl</p>
+<p class="last-update">Last updated: December 01, 2026</p>
+</div>
+
+<div class="info-box">
+<p>To cite OptimalControl.jl, please use one of the following references:</p>
+<ul>
+<li>Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., &amp; Sed, S. OptimalControl.jl: a Julia package to model and solve optimal control problems with ODE&#x27;s. <a href="https://doi.org/10.5281/zenodo.13336563" target="_blank" rel="noopener">doi.org/10.5281/zenodo.13336563</a></li>
+<li>Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., &amp; Sed, S. OptimalControl.jl: a Julia package to model and solve optimal control problems with ODEs. Journal of Open Source Software, 11(126), 10630. <a href="https://doi.org/10.21105/joss.10630" target="_blank" rel="noopener">doi.org/10.21105/joss.10630</a></li>
+</ul>
 </div>
 
 <div class="citations-section">
-<h2>Citations (9)</h2>
+<h2>2026 <span class="citations-count">(15)</span></h2>
 <div class="citations-list">
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://arxiv.org/abs/2603.03901" target="_blank">1. Competitive tumor growth modeling and optimal radiotherapy control via logistic equations</a></h3>
-<p class="citation-authors">J López - Pedrares, A López - Rivas… - arXiv preprint arXiv …, 2026 - arxiv.org</p>
-<p class="citation-snippet">The uncontrolled proliferation of cancer cells and their interaction with healthy tissue posesa major challenge in oncology. This manuscript develops and analyzes mathematical …</p>
+<h3 class="citation-title"><a href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">Analysis of Necessary Optimality Conditions for Impulsive Lotka–Volterra Control Systems</a></h3>
+<p class="citation-authors">Piernicola Bettiol, Paulin Bruneau, Jérémy Rouot</p>
+<p class="citation-meta"><em>Lecture notes in computer science</em> · 2026 · <a href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">doi:10.1007/978-3-032-22221-3_3</a></p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://arxiv.org/abs/2610.13451" target="_blank">2. An Optimal Control Approach to Finite-Time Stabilization of Linear Systems</a></h3>
-<p class="citation-authors">W Weng, Y Chitour, P Mason - arXiv preprint arXiv:2610.13451, 2026 - arxiv.org</p>
-<p class="citation-snippet">This paper presents a finite-time stabilization method for the integrator chain via optimalcontrol techniques by introducing a tailored cost function. We analyze key properties of the …</p>
+<h3 class="citation-title"><a href="https://arxiv.org/abs/2610.13451" target="_blank" rel="noopener">An Optimal Control Approach to Finite-Time Stabilization of Linear Systems</a></h3>
+<p class="citation-authors">W. Weng, Y. Chitour, P. Mason</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2610.13451" target="_blank" rel="noopener">arXiv:2610.13451</a></p>
+<p class="citation-snippet">This paper presents a finite-time stabilization method for the integrator chain via optimal control techniques by introducing a tailored cost function. We analyze key properties of the resulting value function to derive the corresponding Hamilton-Jacobi-Bellman equation …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://arxiv.org/abs/2607.22191" target="_blank">3. Finite-Time Stabilization of Linear Systems via Optimal Control</a></h3>
-<p class="citation-authors">W Weng, Y Chitour, P Mason - arXiv preprint arXiv:2607.22191, 2026 - arxiv.org</p>
-<p class="citation-snippet">This paper presents an optimal control framework for achieving finite-time stabilization oflinear systems. By introducing a suitably constructed integral cost function, we derive a new …</p>
+<h3 class="citation-title"><a href="https://arxiv.org/abs/2603.03901" target="_blank" rel="noopener">Competitive tumor growth modeling and optimal radiotherapy control via logistic equations</a></h3>
+<p class="citation-authors">Javier López-Pedrares, Alba López-Rivas, Raquel Romero-Lorenzo, Jacobo Guiu‐Souto, Alberto P. Muñuzuri</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2603.03901" target="_blank" rel="noopener">arXiv:2603.03901</a></p>
+<p class="citation-snippet">The uncontrolled proliferation of cancer cells and their interaction with healthy tissue poses a major challenge in oncology. This manuscript develops and analyzes mathematical models that describe tumor response to radiotherapy by incorporating the Linear Quadratic model for …</p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://arxiv.org/abs/2608.08956" target="_blank">4. Regional factors determine the feasibility of an elimination strategy</a></h3>
-<p class="citation-authors">G Adu - Boahen, T Day, MJ Plank, A Hurford - arXiv preprint arXiv …, 2026 - arxiv.org</p>
-<p class="citation-snippet">We provide an explicit mathematical characterization of regional characteristics and theresulting epidemiology to evaluate whether elimination or suppression is feasible using …</p>
+<h3 class="citation-title"><a href="https://arxiv.org/abs/2611.37068" target="_blank" rel="noopener">Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia</a></h3>
+<p class="citation-authors">Carl Julius Martensen, C. Plate, C. Kirches, A. Potschka, Christopher Rackauckas, S. Sager</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2611.37068" target="_blank" rel="noopener">arXiv:2611.37068</a></p>
+<p class="citation-snippet">Corleone.jl is a Julia package for dynamic optimization problems with mechanistic, data-driven, or hybrid models. It represents the piecewise simulation of a dynamical system as a Lux.jl layer, so that single and multiple shooting, trainable model components, and differential …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://iopscience.iop.org/article/10.1088/1361-6544/ae2cd9/meta" target="_blank">5. The Zermelo navigation problem on the 2-sphere of revolution: an optimal control perspective with applications to micromagnetism</a></h3>
-<p class="citation-authors">B Bonnard, O Cots, Y Privat - Nonlinearity, 2026 - iopscience.iop.org</p>
-<p class="citation-snippet">This article presents geometric optimal control techniques for analyzing geodesics in time-optimal Zermelo navigation problems on 2-spheres of revolution. We classify the problem by …</p>
+<h3 class="citation-title"><a href="https://arxiv.org/abs/2607.22191" target="_blank" rel="noopener">Finite-Time Stabilization of Linear Systems via Optimal Control</a></h3>
+<p class="citation-authors">W. Weng, Y. Chitour, P. Mason</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2607.22191" target="_blank" rel="noopener">arXiv:2607.22191</a></p>
+<p class="citation-snippet">This paper presents an optimal control framework for achieving finite-time stabilization of linear systems. By introducing a suitably constructed integral cost function, we derive a new class of nonlinear controllers that guarantee finite-time stability through the application …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0333087" target="_blank">6. Optimal harvesting of a continuously age-structured population with density dependence</a></h3>
-<p class="citation-authors">M Opmeer - Plos one, 2025 - journals.plos.org</p>
-<p class="citation-snippet">We consider harvesting of a population with continuous age-structure and where densitydependence is implemented through interaction of the population with a food source. Using …</p>
+<h3 class="citation-title"><a href="https://doi.org/10.1098/rspa.2026.0103" target="_blank" rel="noopener">Flight dynamics and optimal control of unpowered avian landings</a></h3>
+<p class="citation-authors">Tom Rottier, P. Lavoie, B. Parslew</p>
+<p class="citation-meta"><em>Proceedings of the Royal Society A Mathematical Physical and Engineering Science</em> · 2026 · <a href="https://doi.org/10.1098/rspa.2026.0103" target="_blank" rel="noopener">doi:10.1098/rspa.2026.0103</a></p>
+<p class="citation-snippet">Most birds can transition from aerial to terrestrial locomotion in complex environments. However, to touchdown at safe speeds is challenging as low speeds result in poor aerodynamic control authority, especially in unpowered flight, and how birds manage this is not well …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://link.springer.com/chapter/10.1007/978-3-032-22221-3_3" target="_blank">7. Analysis of Necessary Optimality Conditions for Impulsive Lotka–Volterra Control Systems</a></h3>
-<p class="citation-authors">P Bettiol, P Bruneau, J Rouot - International Conference on Large - Scale …, 2025 - Springer</p>
-<p class="citation-snippet">We consider an optimal control problem characterized by a unique discontinuity in the statetrajectory occurring at an undetermined junction time. While the overall time interval is fixed …</p>
+<h3 class="citation-title"><a href="https://doi.org/10.1007/s11538-026-01692-6" target="_blank" rel="noopener">Modeling, Analysis, and Optimal Control of Leukemic Cell Population Dynamics Under Therapy</a></h3>
+<p class="citation-authors">Pauline Mazel, Frédéric Grognard, Thomas Stiehl, Alain Rapaport, Walid Djema</p>
+<p class="citation-meta"><em>Bulletin of Mathematical Biology</em> · 2026 · <a href="https://doi.org/10.1007/s11538-026-01692-6" target="_blank" rel="noopener">doi:10.1007/s11538-026-01692-6</a></p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://hal.science/hal-05295809/" target="_blank">8. Modeling and Optimization of Control Problems on GPUs</a></h3>
-<p class="citation-authors">JB Caillau, A Montoison - 2025 - hal.science</p>
-<p class="citation-snippet">We present a fully Julia-based, GPUaccelerated workflow for solving large-scale sparsenonlinear optimal control problems. Continuous-time dynamics are modeled and then …</p>
+<h3 class="citation-title"><a href="https://doi.org/10.1016/j.rico.2026.100872" target="_blank" rel="noopener">Modeling viral mutant-variant dynamics: From continuous optimal control to discrete dosing protocols</a></h3>
+<p class="citation-authors">Javier López-Pedrares, Cristiana J. Silva, M. Elena Vázquez-Cendón, Alberto P. Muñuzuri</p>
+<p class="citation-meta"><em>Results in Control and Optimization</em> · 2026 · <a href="https://doi.org/10.1016/j.rico.2026.100872" target="_blank" rel="noopener">doi:10.1016/j.rico.2026.100872</a></p>
+<p class="citation-snippet">The emergence of viral mutant-variants poses a significant public health challenge, as existing treatments often exhibit reduced efficacy against new lineages compared to the original strains. This paper presents a mathematical framework to model the competitive dynamics between …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
 </div>
 <div class="citation-item">
-<h3 class="citation-title"><a href="https://archimer.ifremer.fr/doc/01079/119095/133891.pdf" target="_blank">9. Optimal allocation control in microbial growth under a heat-shock</a></h3>
-<p class="citation-authors">II Javier, G Yabo Agustín, D Walid, M Francis… - archimer.ifremer.fr</p>
-<p class="citation-snippet">Resource allocation models are a highly useful tool to study microbial growth in a variety ofcontexts. We consider a resource allocation model describing the metabolism of a micro …</p>
+<h3 class="citation-title"><a href="https://arxiv.org/abs/2604.22487" target="_blank" rel="noopener">Non static exponential turnpike property for optimal control problems with symmetries and boundary conditions</a></h3>
+<p class="citation-authors">S. Maslovskaya, S. Ober-Blöbaum, B. Wembe</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2604.22487" target="_blank" rel="noopener">arXiv:2604.22487</a></p>
+<p class="citation-snippet">Optimal control problems with symmetries often admit a non stationary turnpike property, called trim turnpike, in which optimal solutions converge to symmetry-induced trajectories called trims. We establish an exponential trim turnpike property for problems with cyclic …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.1109/med70602.2026.11598439" target="_blank" rel="noopener">Optimal allocation control in microbial growth under a heat-shock</a></h3>
+<p class="citation-authors">J. I. Imizcoz, A. Yabo, W. Djema, F. Mairet, J. Gouźe</p>
+<p class="citation-meta"><em>2026 34th Mediterranean Conference on Control and Automation (MED)</em> · 2026 · <a href="https://doi.org/10.1109/med70602.2026.11598439" target="_blank" rel="noopener">doi:10.1109/med70602.2026.11598439</a></p>
+<p class="citation-snippet">Resource allocation models are a highly useful tool to study microbial growth in a variety of contexts. We consider a resource allocation model describing the metabolism of a micro-organism subjected to a heat-shock. Under extreme temperatures, proteins have a higher tendency to …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.17654/0972111826016" target="_blank" rel="noopener">OPTIMAL CONTROL OF A VECTOR-BORNE EPIDEMIC SIV MODEL UNDER AN \(L^{1}\) BUDGET CONSTRAINT: BANG-BANG STRUCTURE AND SINGULAR ARCS</a></h3>
+<p class="citation-authors">ALLA N’guessan Fabrice Unknown, OKOU A. KPETIHI Sahoua Hypolithe, Gossouhon Sitionon, ADOU Kablan Jérôme</p>
+<p class="citation-meta"><em>Far East Journal of Dynamical Systems</em> · 2026 · <a href="https://doi.org/10.17654/0972111826016" target="_blank" rel="noopener">doi:10.17654/0972111826016</a></p>
+<p class="citation-snippet">&gt; We study the optimal control of a vector-borne epidemiological model of Susceptible-Infected-Vector (SIV) type that includes demographic effects. After establishing the well-posedness of the model, we analyze the stability of its equilibria. We then minimize the cumulative …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.7250/ecce-2026-0002" target="_blank" rel="noopener">Performance Index Selection in Machinery Dynamics Instruction</a></h3>
+<p class="citation-authors">Oleksandr Viktorovych Perig</p>
+<p class="citation-meta"><em>Electrical Control and Communication Engineering</em> · 2026 · <a href="https://doi.org/10.7250/ecce-2026-0002" target="_blank" rel="noopener">doi:10.7250/ecce-2026-0002</a></p>
+<p class="citation-snippet">The practical need for an effective student-centric organisation of active study by Bachelor’s and Master’s students of technical specialties at universities of the course on the fundamentals of optimal control theory determines the relevance of the author’s methodological …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://arxiv.org/abs/2608.08956" target="_blank" rel="noopener">Regional factors determine the feasibility of an elimination strategy</a></h3>
+<p class="citation-authors">George Adu-Boahen, Troy Day, Michael J. Plank, Amy Hurford</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2608.08956" target="_blank" rel="noopener">arXiv:2608.08956</a></p>
+<p class="citation-snippet">We provide an explicit mathematical characterization of regional characteristics and the resulting epidemiology to evaluate whether elimination or suppression is feasible using targeted measures, such as case isolation and contact tracing. We derive an epidemic model where …</p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.1088/1361-6544/ae2cd9" target="_blank" rel="noopener">The Zermelo navigation problem on the 2-sphere of revolution: an optimal control perspective with applications to micromagnetism</a></h3>
+<p class="citation-authors">Bernard Bonnard, Olivier Cots, Yannick Privat</p>
+<p class="citation-meta"><em>Nonlinearity</em> · 2026 · <a href="https://doi.org/10.1088/1361-6544/ae2cd9" target="_blank" rel="noopener">doi:10.1088/1361-6544/ae2cd9</a></p>
+<p class="citation-snippet">This article presents geometric optimal control techniques for analyzing geodesics in time-optimal Zermelo navigation problems on 2-spheres of revolution. We classify the problem by analyzing the pair (F 0, g), which represents the current (or wind) and the Riemannian metric …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.21105/joss.10229" target="_blank" rel="noopener">Uno: a composable framework for nonlinearly constrained optimization</a></h3>
+<p class="citation-authors">Charlie Vanaret, Alexis Montoison</p>
+<p class="citation-meta"><em>The Journal of Open Source Software</em> · 2026 · <a href="https://doi.org/10.21105/joss.10229" target="_blank" rel="noopener">doi:10.21105/joss.10229</a></p>
+<p class="citation-snippet">Uno is a composable software framework for nonlinearly constrained optimization written in modern C++.It unifies the workflows of Lagrange-Newton methods, i.e., gradient-based algorithms that iteratively solve the KKT optimality conditions using Newton&#x27;s method. The central idea …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span><span class="citation-tag">Software (Zenodo)</span></p>
 </div>
 </div>
 </div>
 
-<p class="generated-note">Automatically generated from Google Scholar.</p>
+<div class="citations-section">
+<h2>2025 <span class="citations-count">(5)</span></h2>
+<div class="citations-list">
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.1038/s41598-025-30354-1" target="_blank" rel="noopener">Fast protocols for charging a three-spin-chain quantum battery</a></h3>
+<p class="citation-authors">Vasileios Evangelakos, Emmanuel Paspalakis, Dionisis Stefanatos</p>
+<p class="citation-meta"><em>Scientific Reports</em> · 2025 · <a href="https://doi.org/10.1038/s41598-025-30354-1" target="_blank" rel="noopener">doi:10.1038/s41598-025-30354-1</a></p>
+<p class="citation-snippet">We derive fast protocols for charging a three-qubit Ising spin-chain quantum battery, using amplitude and phase control of the global transverse field. For weak coupling between the qubits in the chain, where the initial ground state of the system is the spin-down state, we find …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://arxiv.org/abs/2510.03932" target="_blank" rel="noopener">Modeling and Optimization of Control Problems on GPUs</a></h3>
+<p class="citation-authors">Alexis Montoison, Jean-Baptiste Caillau</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2025 · <a href="https://arxiv.org/abs/2510.03932" target="_blank" rel="noopener">arXiv:2510.03932</a></p>
+<p class="citation-snippet">We present a fully Julia-based, GPU-accelerated workflow for solving large-scale sparse nonlinear optimal control problems. Continuous-time dynamics are modeled and then discretized via direct transcription with \texttt{OptimalControl.jl} into structured sparse nonlinear …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.1109/icra55743.2025.11128790" target="_blank" rel="noopener">One Net to Rule Them All: Domain Randomization in Quadcopter Racing Across Different Platforms</a></h3>
+<p class="citation-authors">Robin Ferede, Till M. Blaha, Erin Lucassen, C. de Wagter, G. de Croon</p>
+<p class="citation-meta"><em>IEEE International Conference on Robotics and Automation</em> · 2025 · <a href="https://doi.org/10.1109/icra55743.2025.11128790" target="_blank" rel="noopener">doi:10.1109/icra55743.2025.11128790</a> · <a href="https://arxiv.org/abs/2504.21586" target="_blank" rel="noopener">arXiv:2504.21586</a></p>
+<p class="citation-snippet">In high-speed quadcopter racing, finding a single controller that works well across different platforms remains challenging. This work presents the first neural network controller for drone racing that generalizes across physically distinct quadcopters. We demonstrate that a …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">JOSS paper</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.1371/journal.pone.0333087" target="_blank" rel="noopener">Optimal harvesting of a continuously age-structured population with density dependence</a></h3>
+<p class="citation-authors">Mark R. Opmeer</p>
+<p class="citation-meta"><em>PLoS ONE</em> · 2025 · <a href="https://doi.org/10.1371/journal.pone.0333087" target="_blank" rel="noopener">doi:10.1371/journal.pone.0333087</a></p>
+<p class="citation-snippet">We consider harvesting of a population with continuous age-structure and where density dependence is implemented through interaction of the population with a food source. Using a Von Bertalanffy length-age relation, the continuous age-structure is equivalent to a continuous …</p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.1007/s11538-025-01436-y" target="_blank" rel="noopener">Vaccination and Collective Action Under Social Norms</a></h3>
+<p class="citation-authors">Bryce Morsky</p>
+<p class="citation-meta"><em>Bulletin of Mathematical Biology</em> · 2025 · <a href="https://doi.org/10.1007/s11538-025-01436-y" target="_blank" rel="noopener">doi:10.1007/s11538-025-01436-y</a></p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+</div>
+</div>
+
+<div class="citations-section">
+<h2>2024 <span class="citations-count">(1)</span></h2>
+<div class="citations-list">
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e" target="_blank" rel="noopener">Self-tuning models for the control of solar photobioreactors</a></h3>
+<p class="citation-authors">A. Gharib</p>
+<p class="citation-meta"><em>theses.fr (ABES)</em> · 2024 · <a href="https://doi.org/10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e" target="_blank" rel="noopener">doi:10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e</a></p>
+<p class="citation-snippet">Modèles auto-adaptatifs pour le contrôle des photobioréacteurs solaires Les microalgues sont des micro-organismes photosynthétiques aux applications prometteuses pour l&#x27;alimentation humaine, animale, l&#x27;énergie ou encore le traitement des eaux usées. Leur croissance dépend de …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+</div>
+</div>
+
+<div class="citations-section">
+<h2>Undated <span class="citations-count">(2)</span></h2>
+<div class="citations-list">
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/Feasibility-analysis-of-the-low-thrust-trajectory/991136395402346" target="_blank" rel="noopener">Feasibility analysis of the low-thrust trajectory for the Moon-enabled Sun occultation mission</a></h3>
+<p class="citation-authors">Alesia Herasimenka, Nicola Baresi, Lucie M. Green, Huw Morgan</p>
+<p class="citation-meta"><em>University of Surrey Open Research repository</em></p>
+<p class="citation-snippet">This paper analyses the feasibility of a Moon-enabled Sun occultation mission aimed at observing the solar corona. Since the corona is normally obscured by the brightness of the Sun, the proposed concept consists of positioning a spacecraft behind the Moon so that the incident …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/Low-thrust-trajectory-optimization-for-the-Moon-enabled/991050565102346" target="_blank" rel="noopener">Low-thrust trajectory optimization for the Moon-enabled Sun occultation mission concept</a></h3>
+<p class="citation-authors">Alesia Herasimenka, Nicola Baresi, Lucie M. Green, Huw Morgan, Craig Underwood, et al.</p>
+<p class="citation-meta"><em>University of Surrey Open Research repository</em></p>
+<p class="citation-snippet">https://openresearch.surrey.ac.uk/esploro/outputs/conferenceProceeding/Low-thrust-trajectory-optimization-for-the-Moon-enabled/991050565102346 /filesAndLinks?</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+</div>
+</div>
+
+<p class="generated-note">Automatically generated from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> and <a href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar</a>, with entries previously collected from Google Scholar. Missing a paper? Open an issue on <a href="https://github.com/control-toolbox/control-toolbox.github.io/issues" target="_blank" rel="noopener">GitHub</a>.</p>
 
 </div>
