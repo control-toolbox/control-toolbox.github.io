@@ -11,7 +11,7 @@ permalink: /contributors/
 <div class="contributors-header">
 <h1>Contributors</h1>
 <p class="subtitle">Contributors to the control-toolbox ecosystem</p>
-<p class="last-update">Last updated: December 01, 2026 at 02:28 (France)</p>
+<p class="last-update">Last updated: December 02, 2026 at 02:26 (France)</p>
 </div>
 
 <dl class="summary">
@@ -20,7 +20,7 @@ permalink: /contributors/
 <div><dt>Contributors</dt>
 <dd>37</dd></div>
 <div><dt>Total commits</dt>
-<dd>13,077</dd></div>
+<dd>13,124</dd></div>
 </dl>
 
 <div class="contributors-section">
