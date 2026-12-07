@@ -11,7 +11,7 @@ permalink: /citations/
 <div class="citations-header">
 <h1>Citations</h1>
 <p class="subtitle">23 works citing OptimalControl.jl</p>
-<p class="last-update">Last updated: December 01, 2026</p>
+<p class="last-update">Last updated: December 07, 2026</p>
 </div>
 
 <div class="info-box">
