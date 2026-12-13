@@ -4,19 +4,13 @@ title: Home
 permalink: /
 ---
 
-The control-toolbox ecosystem gathers Julia packages for mathematical control and applications. Three packages cover optimal control together: a collection of problems, a modeller and a solver. The ecosystem is an outcome of a research initiative supported by the [Inria Centre at Université Côte d'Azur](https://www.inria.fr/en/inria-centre-universite-cote-azur) and the [Labex CIMI (Centre International de Mathématiques et Informatique de Toulouse) at Université de Toulouse](https://www.cimi.univ-toulouse.fr/fr/).
+The control-toolbox ecosystem gathers Julia packages for mathematical control and applications. Three packages cover optimal control together: a modeller, a solver and a collection of problems. The ecosystem is an outcome of a research initiative supported by the [Inria Centre at Université Côte d'Azur](https://www.inria.fr/en/inria-centre-universite-cote-azur) and the [Labex CIMI (Centre International de Mathématiques et Informatique de Toulouse) at Université de Toulouse](https://www.cimi.univ-toulouse.fr/fr/).
 
 ## Packages
 
-Find a problem, describe it, solve it: the three packages complement each other, and each of them can also be used on its own.
+Describe a problem, solve it, test on a collection of problems: the three packages complement each other, and each of them can also be used on its own.
 
 <div class="packages">
-    <div class="package">
-        <img class="package-logo" src="/assets/img/packages/OptimalControlProblems.svg" alt="Logo of OptimalControlProblems.jl">
-        <h3>OptimalControlProblems.jl</h3>
-        <p><strong>The collection.</strong> Optimal control problems for testing and benchmarking, written with OptimalControl, JuMP or ModelingToolkit.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl">Repository</a></p>
-    </div>
     <div class="package">
         <img class="package-logo" src="/assets/img/packages/OptimalControlModels.svg" alt="Logo of OptimalControlModels.jl">
         <h3>OptimalControlModels.jl</h3>
@@ -29,13 +23,19 @@ Find a problem, describe it, solve it: the three packages complement each other,
         <p><strong>The solver.</strong> Solve optimal control problems by direct and indirect methods, on CPU and GPU, from a description close to the mathematics.</p>
         <p class="package-links"><a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControl.jl">Repository</a></p>
     </div>
+    <div class="package">
+        <img class="package-logo" src="/assets/img/packages/OptimalControlProblems.svg" alt="Logo of OptimalControlProblems.jl">
+        <h3>OptimalControlProblems.jl</h3>
+        <p><strong>The collection.</strong> Optimal control problems for testing and benchmarking, written with OptimalControl, JuMP or ModelingToolkit.</p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl">Repository</a></p>
+    </div>
 </div>
 
 <p class="packages-credit">The three logos are derived from the <a href="https://github.com/JuliaLang/julia-logo-graphics">Julia logo</a>, © Stefan Karpinski, with changes, and are under the same licence, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> (<a href="/assets/img/packages/LICENSE-LOGO.txt">details</a>).</p>
 
 ## Getting started
 
-To find a problem, browse the collection of [OptimalControlProblems.jl](https://control-toolbox.org/OptimalControlProblems.jl). To describe one, whatever the solver, start with the documentation of [OptimalControlModels.jl](https://control-toolbox.org/OptimalControlModels.jl). To solve one, start with the documentation of [OptimalControl.jl](https://control-toolbox.org/OptimalControl.jl): its home page models, solves and plots a basic example in a few lines.
+To describe an optimal control problem, whatever the solver, start with the documentation of [OptimalControlModels.jl](https://control-toolbox.org/OptimalControlModels.jl). To solve one, start with the documentation of [OptimalControl.jl](https://control-toolbox.org/OptimalControl.jl): its home page models, solves and plots a basic example in a few lines. To find problems that are ready to solve, browse the collection of [OptimalControlProblems.jl](https://control-toolbox.org/OptimalControlProblems.jl).
 
 ## Partners and Fundings
 
