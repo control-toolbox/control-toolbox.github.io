@@ -78,10 +78,12 @@ window.onload = function() {
     }
 
     /* the links "Citing" of the top bars use the anchor of Documenter; click on the anchor
-       of the heading, so that VitePress scrolls below its fixed bars */
+       of the heading, so that VitePress scrolls below its fixed bars, after replacing the
+       address, so that the button Back does not return to #Citing-us */
     function goToCiting() {
         var citing = document.querySelector('#home-citing a.header-anchor');
         if (location.hash === '#Citing-us' && citing) {
+            history.replaceState(history.state, '', '#home-citing');
             citing.click();
         }
     }
