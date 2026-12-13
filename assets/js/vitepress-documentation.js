@@ -13,11 +13,11 @@
                 '<img src="https://control-toolbox.org/assets/img/ct-logo-white.svg" alt="control-toolbox">' +
             '</a>' +
             '<div class="ct-links" id="ct-links">' +
-                '<a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a>' +
+                '<a href="https://control-toolbox.org/OptimalControlModels.jl">Models</a>' +
+                '<a href="https://control-toolbox.org/OptimalControl.jl">Solver</a>' +
+                '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
                 '<a href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>' +
                 '<a href="https://control-toolbox.org/applications/">Applications</a>' +
-                '<a href="https://control-toolbox.org/OptimalControlModels.jl">Models</a>' +
-                '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
                 '<div class="ct-dropdown" id="ct-citing">' +
                     '<button type="button" class="ct-dropdown-label" aria-expanded="false">Citing</button>' +
                     '<div class="ct-dropdown-items">' +
