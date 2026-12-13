@@ -72,6 +72,12 @@ html, body {
     border-radius: 8px;
 }
 
+.markdown-body .package .package-logo {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 0.75rem;
+}
+
 .markdown-body .package h3 {
     margin-top: 0;
     margin-bottom: 0.5rem;
@@ -88,6 +94,12 @@ html, body {
     gap: 1.25rem;
     margin-top: auto;
     margin-bottom: 0;
+}
+
+.markdown-body .packages-credit {
+    color: #64748b;
+    font-size: 0.8rem;
+    text-align: left;
 }
 
 /*! navigation menu: bonne indentation des tab dans le menu */
@@ -145,6 +157,7 @@ body {
     margin-left: auto;
     padding-left: 5%;
     padding-right: 5%;
+    padding-bottom: 1.5rem;
     text-align: justify;
 }
 

@@ -4,33 +4,38 @@ title: Home
 permalink: /
 ---
 
-The control-toolbox ecosystem gathers Julia packages for mathematical control and applications. It is an outcome of a research initiative supported by the [Inria Centre at Université Côte d'Azur](https://www.inria.fr/en/inria-centre-universite-cote-azur) and the [Labex CIMI (Centre International de Mathématiques et Informatique de Toulouse) at Université de Toulouse](https://www.cimi.univ-toulouse.fr/fr/) and a sequel to previous developments, notably [Bocop](https://www.bocop.org) and [Hampath](https://gitlab.inria.fr/ct/hampath/-/blob/master/README.md). See also: [ct gallery](https://ct.gitlabpages.inria.fr/gallery).
+The control-toolbox ecosystem gathers Julia packages for mathematical control and applications. Three packages cover optimal control together: a collection of problems, a modeller and a solver. The ecosystem is an outcome of a research initiative supported by the [Inria Centre at Université Côte d'Azur](https://www.inria.fr/en/inria-centre-universite-cote-azur) and the [Labex CIMI (Centre International de Mathématiques et Informatique de Toulouse) at Université de Toulouse](https://www.cimi.univ-toulouse.fr/fr/).
 
 ## Packages
 
-The ecosystem is built around three packages: one to model and solve optimal control problems, one to describe them, and one to collect them.
+Find a problem, describe it, solve it: the three packages complement each other, and each of them can also be used on its own.
 
 <div class="packages">
     <div class="package">
-        <h3>OptimalControl.jl</h3>
-        <p>The root package: model and solve optimal control problems, by direct and indirect methods, on CPU and GPU.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControl.jl">Repository</a></p>
+        <img class="package-logo" src="/assets/img/packages/OptimalControlProblems.svg" alt="Logo of OptimalControlProblems.jl">
+        <h3>OptimalControlProblems.jl</h3>
+        <p><strong>The collection.</strong> Optimal control problems for testing and benchmarking, written with OptimalControl, JuMP or ModelingToolkit.</p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl">Repository</a></p>
     </div>
     <div class="package">
+        <img class="package-logo" src="/assets/img/packages/OptimalControlModels.svg" alt="Logo of OptimalControlModels.jl">
         <h3>OptimalControlModels.jl</h3>
-        <p>Describe optimal control problems, quantum control models included, with a functional API or an abstract syntax close to the mathematics. A model says nothing about how the problem is solved, so that any solver or tool can use it.</p>
+        <p><strong>The modeller.</strong> Describe optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.</p>
         <p class="package-links"><a href="https://control-toolbox.org/OptimalControlModels.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlModels.jl">Repository</a></p>
     </div>
     <div class="package">
-        <h3>OptimalControlProblems.jl</h3>
-        <p>A collection of optimal control problems for testing and benchmarking, with OptimalControl, JuMP and ModelingToolkit.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl">Repository</a></p>
+        <img class="package-logo" src="/assets/img/packages/OptimalControl.svg" alt="Logo of OptimalControl.jl">
+        <h3>OptimalControl.jl</h3>
+        <p><strong>The solver.</strong> Solve optimal control problems by direct and indirect methods, on CPU and GPU, from a description close to the mathematics.</p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControl.jl">Repository</a></p>
     </div>
 </div>
 
+<p class="packages-credit">The three logos are derived from the <a href="https://github.com/JuliaLang/julia-logo-graphics">Julia logo</a>, © Stefan Karpinski, with changes, and are under the same licence, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> (<a href="/assets/img/packages/LICENSE-LOGO.txt">details</a>).</p>
+
 ## Getting started
 
-To solve your first optimal control problem with [OptimalControl.jl](https://github.com/control-toolbox/OptimalControl.jl), please check its [documentation](https://control-toolbox.org/OptimalControl.jl/stable/): the home page models, solves and plots a basic example in a few lines.
+To find a problem, browse the collection of [OptimalControlProblems.jl](https://control-toolbox.org/OptimalControlProblems.jl). To describe one, whatever the solver, start with the documentation of [OptimalControlModels.jl](https://control-toolbox.org/OptimalControlModels.jl). To solve one, start with the documentation of [OptimalControl.jl](https://control-toolbox.org/OptimalControl.jl): its home page models, solves and plots a basic example in a few lines.
 
 ## Partners and Fundings
 
@@ -45,3 +50,7 @@ To solve your first optimal control problem with [OptimalControl.jl](https://git
     <div class="logo"><a href="https://anr.fr"><img id="funding" align="left" src="assets/img/anr-logo.jpg" /></a></div>
     <div class="logo"><a href="https://pde-ai.math.cnrs.fr"><img id="funding" align="left" src="assets/img/fr2030ia.png" /></a></div>
 </div>
+
+## Legacy
+
+The control-toolbox ecosystem is a sequel to previous developments, notably [Bocop](https://www.bocop.org) (direct methods) and [Hampath](https://gitlab.inria.fr/ct/hampath/-/blob/master/README.md) (indirect methods). See also the [ct gallery](https://ct.gitlabpages.inria.fr/gallery), a gallery of examples.
