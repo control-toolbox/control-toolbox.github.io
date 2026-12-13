@@ -16,6 +16,7 @@
                 '<a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a>' +
                 '<a href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>' +
                 '<a href="https://control-toolbox.org/applications/">Applications</a>' +
+                '<a href="https://control-toolbox.org/OptimalControlModels.jl">Models</a>' +
                 '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
                 '<a href="https://github.com/control-toolbox">GitHub</a>' +
                 '<a href="https://control-toolbox.org/contributors/">Contributors</a>' +
@@ -51,12 +52,21 @@ window.onload = function() {
     gtag('js', new Date());
     gtag('config', 'G-J27VDFHJW2');
 
-    /* ct favicon */
-    var favicon = document.createElement('link');
-    favicon.type = 'image/x-icon';
-    favicon.rel = 'icon';
-    favicon.href = 'https://control-toolbox.org/assets/img/ct-logo.svg';
-    document.head.appendChild(favicon);
+    /* ct favicon, unless the package has its own icon */
+    if (!document.querySelector('link[rel~="icon"]')) {
+        var favicon = document.createElement('link');
+        favicon.type = 'image/x-icon';
+        favicon.rel = 'icon';
+        favicon.href = 'https://control-toolbox.org/assets/img/ct-logo.svg';
+        document.head.appendChild(favicon);
+    }
+
+    /* the links "Citing" of the top bar of Documenter sites use the anchor of Documenter;
+       click on the anchor of the heading, so that VitePress scrolls below its fixed bars */
+    var citing = document.querySelector('#home-citing a.header-anchor');
+    if (location.hash === '#Citing-us' && citing) {
+        citing.click();
+    }
 
     /* modify copyright text */
     var copyrightElement = document.querySelector('.VPFooter .copyright');

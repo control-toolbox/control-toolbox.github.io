@@ -55,6 +55,41 @@ html, body {
     margin: 10px;
 }
 
+/*! Packages (home page) */
+.packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.package {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.25rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.markdown-body .package h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: #005f73;
+    font-size: 1.15em;
+}
+
+.markdown-body .package p {
+    margin-bottom: 0.75rem;
+}
+
+.markdown-body .package .package-links {
+    display: flex;
+    gap: 1.25rem;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
 /*! navigation menu: bonne indentation des tab dans le menu */
 #multi-page-nav .nav-item {
     padding: 0 0.75rem!important;

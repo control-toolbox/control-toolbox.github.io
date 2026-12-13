@@ -11,6 +11,7 @@ function topbarInjector() {
         <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControl.jl">Documentation</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/applications/">Applications</a>
+        <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControlModels.jl">Models</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>
         <div class="nav-dropdown">
             <button class="nav-item dropdown-label ">Citing</button>
