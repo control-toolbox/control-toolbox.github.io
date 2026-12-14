@@ -21,6 +21,25 @@
     "first_seen": "2026-12-01"
   },
   {
+    "title": "Analysis of state and phase dynamics in a model of mammalian circadian clocks : synchronization and control properties",
+    "authors": [
+      "Benjamin Böbel"
+    ],
+    "year": 2026,
+    "venue": "theses.fr (ABES)",
+    "doi": "10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5",
+    "arxiv": null,
+    "url": "https://doi.org/10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5",
+    "abstract": "Analyse de la dynamique d'état et de phase dans un modèle d'horloge circadienne des mammifères : propriétés de synchronisation et de contrôle Le système circadien organise temporellement la physiologie de la plupart des organismes vivants. Chez les mammifères, ce système repose sur des oscillateurs génétiques agissant au niveau cellulaire. La cohérence temporelle des états des oscillateurs au sein des tissus et entre les organes est essentielle au bon fonctionnement de l'organisme, car toute perturbation de cette cohérence est associée à diverses maladies et troubles. Cependant, les processus qui régissent la cohérence des oscillations observées dans les tissus périphériques chez les mammifères restent mal connus. Nous étudions un modèle simple de l'horloge circadienne des mammifères fondé sur des données biologiques, et analysons son espace d'états et sa dynamique de phase afin de répondre à des questions sur l'existence de solutions périodiques, le couplage et les propriétés de synchronisation. La boucle de rétroaction négative centrale du réseau de régulation génétique sous-jacent à l'horloge circadienne repose sur l'inactivation d'un facteur de transcription par séquestration protéique. Nous exploitons la structure mathématique de la cinétique de séquestration dans le cadre d'une approche par perturbation singulière afin de réduire les dimensions du modèle. Cette réduction du modèle, associée à des techniques d'approximation affine par morceaux, nous permet d'établir l'existence d'un cycle limite dans le système pour des taux de séquestration élevés. Des résultats expérimentaux récents confirment l'existence d'un mécanisme de rétroaction entre les horloges hépatiques et les horaires d'alimentation chez la souris. Nous proposons un nouveau modèle pour ce mécanisme de rétroaction, fondé sur le couplage moyenne-impulsion. Nous considérons une population d'oscillateurs de phase hétérogènes, couplés via une perturbation d'impulsion partagée, où l'impulsion est déclenchée par un événement dépendant de l'état global de la population. Nous déterminons les conditions dans lesquelles la population se synchronise et montrons que tous les oscillateurs de phase de la population se synchronisent sur la période moyenne. Nous validons les résultats obtenus pour les oscillateurs de phase dans une population d'oscillateurs à cycle limite. Enfin, nous abordons les questions relatives au contrôle de l'horloge circadienne. Partant du constat qu'un contrôle optimal du système circadien périphérique peut contribuer à atténuer les problèmes liés à la désynchronisation ou au décalage circadien, nous posons le problème du contrôle du système afin d'atteindre une période cible. Nous abordons ce problème en calculant la courbe de réponse de phase et la courbe de réponse isostable du modèle de l'horloge circadienne.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-14"
+  },
+  {
     "title": "An Optimal Control Approach to Finite-Time Stabilization of Linear Systems",
     "authors": [
       "W. Weng",
@@ -343,6 +362,25 @@
       "semanticscholar"
     ],
     "first_seen": "2026-12-01"
+  },
+  {
+    "title": "Control methods for low-thrust satellite collision avoidance",
+    "authors": [
+      "Frank de Veld"
+    ],
+    "year": 2025,
+    "venue": "theses.fr (ABES)",
+    "doi": "10.70675/14257d34z60edz4e83z957bzf22ab90f3a34",
+    "arxiv": null,
+    "url": "https://doi.org/10.70675/14257d34z60edz4e83z957bzf22ab90f3a34",
+    "abstract": "Méthodes de contrôle pour l'évitement de collisions entre satellites à faible poussée Cette thèse porte sur le contrôle optimal des satellites à faible poussée afin d'éviter les collisions avec d'autres satellites ou des débris spatiaux. Depuis le début de l'ère spatiale, des millions de débris spatiaux incontrôlés ont été générés. Leurs approches dangereuses avec les satellites actifs forcent ces derniers à effectuer des manœuvres d'évitement de collision (CAM), dont l'optimisation est complexifiée par leur propulsion à faible poussée. Un chapitre introductif conséquent passe en revue la nécessité des CAM, l'état de l'art du sujet ainsi que la réalité opérationnelle. En pratique, l'objectif et la conception des CAM varient fortement entre les opérateurs, et les méthodes s'éloignent de la recherche théorique qui néglige souvent les contraintes opérationnelles pertinentes. La première partie de la thèse présente une méthodologie novatrice pour l'évitement de collision, basée sur un formalisme dynamique qui modélise l'évolution de l'état du satellite à l'instant de l'approche minimale, ainsi que cet instant lui-même, en fonction du contrôle appliqué. L'objectif est de caractériser le dernier instant possible pour initier la poussée, allouant un temps de préparation et de décision maximal pour le CAM. Notre approche produit un système dynamique simple (sans dérive) par rapport à une modélisation à l'instant courant. Le Principe du Maximum de Pontryagin (PMP) est utilisé pour analyser la dynamique hamiltonienne et obtenir le contrôle optimal. Une linéarisation ad hoc du système permet d'obtenir une approximation précise du système non linéaire dont la solution ne requiert qu'une seule intégrale temporelle. Dans le système idéalisé, cette linéarisation permet de caractériser entièrement les CAM pour toutes les configurations de conjonction. Cette méthodologie est validée par intégration rétrograde d'un front d'onde de trajectoires et par la détection des points conjugués et des lieux de coupure. Elle est ensuite étendue pour inclure des contraintes opérationnelles, notamment une loi de commande d'attitude prescrite réduisant le contrôle d'un vecteur de poussée à sa seule magnitude scalaire. Il est démontré que cette contrainte augmente la durée de l'arc de poussée nécessaire, mais que l'évitement de collision reste possible. L'analyse de trois études de cas démontre l'influence des contraintes opérationnelles sur la conception des CAM : comment le lieu de coupure ne passe pas par le centre du plan de conjonction, comment la durée de l'arc varie significativement selon la position dans l'orbite et la direction du Soleil, et comment un CAM interrompu peut présenter un risque de collision aggravé. La deuxième partie examine le passage de la distance euclidienne déterministe à la Probabilité de Collision (PoC). Concevoir des CAM basés sur la PoC nécessite des informations précises sur les incertitudes positionnelles des objets. Cette incertitude est ici propagée via la transformation Unscented. Cependant, les capacités de calcul et de stockage limitées à bord ne permettent pas une précision maximale. Un compromis entre précision et coût calculatoire est présenté, via diverses méthodes d'interpolation. La troisième partie revisite cette approche dans le contexte de \"Differential Algebra\", basée sur la propagation de séries de Taylor. Par un balayage inverse, l'instant d'initiation de la poussée est à nouveau optimisé numériquement pour trois métriques de risque distinctes : la distance euclidienne, la distance de Mahalanobis et la probabilité de collision. Ensemble, les résultats de ces parties soulignent le potentiel de ces algorithmes pour une optimisation rapide et précise des CAM pour les satellites à faible poussée.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-14"
   },
   {
     "title": "Fast protocols for charging a three-spin-chain quantum battery",

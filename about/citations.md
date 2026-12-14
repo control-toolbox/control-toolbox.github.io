@@ -10,8 +10,8 @@ permalink: /citations/
 
 <div class="citations-header">
 <h1>Citations</h1>
-<p class="subtitle">23 works citing OptimalControl.jl</p>
-<p class="last-update">Last updated: December 07, 2026</p>
+<p class="subtitle">25 works citing OptimalControl.jl</p>
+<p class="last-update">Last updated: December 14, 2026</p>
 </div>
 
 <div class="info-box">
@@ -20,12 +20,19 @@ permalink: /citations/
 </div>
 
 <div class="citations-section">
-<h2>2026 <span class="citations-count">(15)</span></h2>
+<h2>2026 <span class="citations-count">(16)</span></h2>
 <div class="citations-list">
 <div class="citation-item">
 <h3 class="citation-title"><a href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">Analysis of Necessary Optimality Conditions for Impulsive Lotka–Volterra Control Systems</a></h3>
 <p class="citation-authors">Piernicola Bettiol, Paulin Bruneau, Jérémy Rouot</p>
 <p class="citation-meta"><em>Lecture notes in computer science</em> · 2026 · <a href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">doi:10.1007/978-3-032-22221-3_3</a></p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5" target="_blank" rel="noopener">Analysis of state and phase dynamics in a model of mammalian circadian clocks : synchronization and control properties</a></h3>
+<p class="citation-authors">Benjamin Böbel</p>
+<p class="citation-meta"><em>theses.fr (ABES)</em> · 2026 · <a href="https://doi.org/10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5" target="_blank" rel="noopener">doi:10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5</a></p>
+<p class="citation-snippet">Analyse de la dynamique d&#x27;état et de phase dans un modèle d&#x27;horloge circadienne des mammifères : propriétés de synchronisation et de contrôle Le système circadien organise temporellement la physiologie de la plupart des organismes vivants. Chez les mammifères, ce système repose …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
 </div>
 <div class="citation-item">
@@ -127,8 +134,15 @@ permalink: /citations/
 </div>
 
 <div class="citations-section">
-<h2>2025 <span class="citations-count">(5)</span></h2>
+<h2>2025 <span class="citations-count">(6)</span></h2>
 <div class="citations-list">
+<div class="citation-item">
+<h3 class="citation-title"><a href="https://doi.org/10.70675/14257d34z60edz4e83z957bzf22ab90f3a34" target="_blank" rel="noopener">Control methods for low-thrust satellite collision avoidance</a></h3>
+<p class="citation-authors">Frank de Veld</p>
+<p class="citation-meta"><em>theses.fr (ABES)</em> · 2025 · <a href="https://doi.org/10.70675/14257d34z60edz4e83z957bzf22ab90f3a34" target="_blank" rel="noopener">doi:10.70675/14257d34z60edz4e83z957bzf22ab90f3a34</a></p>
+<p class="citation-snippet">Méthodes de contrôle pour l&#x27;évitement de collisions entre satellites à faible poussée Cette thèse porte sur le contrôle optimal des satellites à faible poussée afin d&#x27;éviter les collisions avec d&#x27;autres satellites ou des débris spatiaux. Depuis le début de l&#x27;ère spatiale, des …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">Software (Zenodo)</span></p>
+</div>
 <div class="citation-item">
 <h3 class="citation-title"><a href="https://doi.org/10.1038/s41598-025-30354-1" target="_blank" rel="noopener">Fast protocols for charging a three-spin-chain quantum battery</a></h3>
 <p class="citation-authors">Vasileios Evangelakos, Emmanuel Paspalakis, Dionisis Stefanatos</p>
