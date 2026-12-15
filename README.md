@@ -56,4 +56,4 @@ To describe an optimal control problem, whatever the solver, start with the docu
 
 ## Legacy
 
-The control-toolbox ecosystem is a sequel to previous developments, notably [Bocop](https://www.bocop.org) (direct methods) and [Hampath](https://gitlab.inria.fr/ct/hampath/-/blob/master/README.md) (indirect methods). See also the [ct gallery](https://ct.gitlabpages.inria.fr/gallery), a gallery of examples.
+The control-toolbox ecosystem is a sequel to previous developments, notably Bocop (direct methods) and [Hampath](https://gitlab.inria.fr/ct/hampath/-/blob/master/README.md) (indirect methods). See also the [ct gallery](https://ct.gitlabpages.inria.fr/gallery), a gallery of examples.
