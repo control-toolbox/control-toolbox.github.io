@@ -68,10 +68,10 @@ a img {
     align-items: center;
     gap: 0.05rem;
     flex: 1;
-    overflow: hidden;
 }
 
-#ct-banner .ct-links a {
+#ct-banner .ct-links a,
+#ct-banner .ct-dropdown-label {
     color: rgba(255, 255, 255, 0.8);
     text-decoration: none;
     padding: 0.18rem 0.7rem;
@@ -81,10 +81,52 @@ a img {
     letter-spacing: 0.01em;
 }
 
-#ct-banner .ct-links a:hover {
+#ct-banner .ct-links a:hover,
+#ct-banner .ct-dropdown .ct-dropdown-label:hover {
     color: #fff;
     background: rgba(255, 255, 255, 0.2);
     font-size: 18px;
+}
+
+/* Menu of the entry "Citing" */
+#ct-banner .ct-dropdown {
+    position: relative;
+}
+
+#ct-banner .ct-dropdown-label {
+    font-family: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+#ct-banner .ct-dropdown-label::after {
+    content: "";
+    display: inline-block;
+    margin-left: 5px;
+    vertical-align: 0.2em;
+    border-top: .3em solid;
+    border-right: .3em solid transparent;
+    border-left: .3em solid transparent;
+}
+
+#ct-banner .ct-dropdown-items {
+    display: none;
+}
+
+#ct-banner .ct-dropdown-open .ct-dropdown-items {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 0.3rem;
+    background: #005f73;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 95, 115, 0.35);
+}
+
+#ct-banner .ct-links .ct-dropdown-items a:hover {
+    font-size: inherit;
 }
 
 /* ─── Heading colors ─────────────────────────────────────────────────────── */
@@ -222,7 +264,7 @@ mjx-container[display="true"] {
 
 /* ─── Mobile: hide links, show hamburger ────────────────────────────────── */
 
-@media (max-width: 767px) {
+@media (max-width: 859px) {
     #ct-banner {
         flex-wrap: wrap;
         height: auto;
@@ -254,8 +296,18 @@ mjx-container[display="true"] {
         display: flex;
     }
 
-    #ct-banner .ct-links a {
+    #ct-banner .ct-links a,
+    #ct-banner .ct-dropdown-label {
         line-height: 2;
         padding: 0 0.25rem;
+    }
+
+    #ct-banner .ct-dropdown {
+        text-align: center;
+    }
+
+    #ct-banner .ct-dropdown-open .ct-dropdown-items {
+        position: static;
+        box-shadow: none;
     }
 }

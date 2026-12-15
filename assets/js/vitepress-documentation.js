@@ -13,10 +13,18 @@
                 '<img src="https://control-toolbox.org/assets/img/ct-logo-white.svg" alt="control-toolbox">' +
             '</a>' +
             '<div class="ct-links" id="ct-links">' +
-                '<a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a>' +
+                '<a href="https://control-toolbox.org/OptimalControlModels.jl">Models</a>' +
+                '<a href="https://control-toolbox.org/OptimalControl.jl">Solver</a>' +
+                '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
                 '<a href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>' +
                 '<a href="https://control-toolbox.org/applications/">Applications</a>' +
-                '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
+                '<div class="ct-dropdown" id="ct-citing">' +
+                    '<button type="button" class="ct-dropdown-label" aria-expanded="false">Citing</button>' +
+                    '<div class="ct-dropdown-items">' +
+                        '<a href="https://control-toolbox.org/OptimalControl.jl/stable/#Citing-us">OptimalControl</a>' +
+                        '<a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/#Citing-us">OptimalControlProblems</a>' +
+                    '</div>' +
+                '</div>' +
                 '<a href="https://github.com/control-toolbox">GitHub</a>' +
                 '<a href="https://control-toolbox.org/contributors/">Contributors</a>' +
             '</div>' +
@@ -33,6 +41,15 @@
         document.getElementById('ct-toggler').addEventListener('click', function () {
             this.classList.toggle('ct-toggler-active');
             document.getElementById('ct-links').classList.toggle('ct-links-open');
+        });
+
+        /* a click on "Citing" opens or closes its menu, a click anywhere else closes it */
+        var citing = document.getElementById('ct-citing');
+        var label = citing.querySelector('.ct-dropdown-label');
+        document.addEventListener('click', function (event) {
+            var open = event.target === label && !citing.classList.contains('ct-dropdown-open');
+            citing.classList.toggle('ct-dropdown-open', open);
+            label.setAttribute('aria-expanded', open);
         });
     }
 
@@ -51,12 +68,27 @@ window.onload = function() {
     gtag('js', new Date());
     gtag('config', 'G-J27VDFHJW2');
 
-    /* ct favicon */
-    var favicon = document.createElement('link');
-    favicon.type = 'image/x-icon';
-    favicon.rel = 'icon';
-    favicon.href = 'https://control-toolbox.org/assets/img/ct-logo.svg';
-    document.head.appendChild(favicon);
+    /* ct favicon, unless the package has its own icon */
+    if (!document.querySelector('link[rel~="icon"]')) {
+        var favicon = document.createElement('link');
+        favicon.type = 'image/x-icon';
+        favicon.rel = 'icon';
+        favicon.href = 'https://control-toolbox.org/assets/img/ct-logo.svg';
+        document.head.appendChild(favicon);
+    }
+
+    /* the links "Citing" of the top bars use the anchor of Documenter; click on the anchor
+       of the heading, so that VitePress scrolls below its fixed bars, after replacing the
+       address, so that the button Back does not return to #Citing-us */
+    function goToCiting() {
+        var citing = document.querySelector('#home-citing a.header-anchor');
+        if (location.hash === '#Citing-us' && citing) {
+            history.replaceState(history.state, '', '#home-citing');
+            citing.click();
+        }
+    }
+    goToCiting();
+    window.addEventListener('hashchange', goToCiting);
 
     /* modify copyright text */
     var copyrightElement = document.querySelector('.VPFooter .copyright');
