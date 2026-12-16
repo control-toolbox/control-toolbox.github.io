@@ -17,7 +17,7 @@
                 '<a href="https://control-toolbox.org/OptimalControl.jl">Solver</a>' +
                 '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
                 '<a href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>' +
-                '<a href="https://control-toolbox.org/applications/">Applications</a>' +
+                '<a href="https://control-toolbox.org/Applications.jl/">Applications</a>' +
                 '<div class="ct-dropdown" id="ct-citing">' +
                     '<button type="button" class="ct-dropdown-label" aria-expanded="false">Citing</button>' +
                     '<div class="ct-dropdown-items">' +
