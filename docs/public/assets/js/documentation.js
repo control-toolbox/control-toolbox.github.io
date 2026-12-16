@@ -12,15 +12,16 @@ function topbarInjector() {
         <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControl.jl">Solver</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>
-        <a class="nav-link nav-item" href="https://control-toolbox.org/Applications.jl/">Applications</a>
+        <a class="nav-link nav-item" href="https://control-toolbox.org/Applications.jl">Applications</a>
         <div class="nav-dropdown">
             <button class="nav-item dropdown-label ">Citing</button>
             <ul class="nav-dropdown-container">
             <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControl.jl/stable/#Citing-us">OptimalControl</a>
-            <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControlProblems.jl/stable/#Citing-us">OptimalControlProblems</a>      
+            <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControlProblems.jl/stable/#Citing-us">OptimalControlProblems</a>
+            <a class="nav-link nav-item" href="https://control-toolbox.org/citations">Works citing us</a>
             </ul>
         </div>
-        <a class="nav-link nav-item" href="https://github.com/control-toolbox">GitHub</a>
+        <a class="nav-link nav-item" href="https://github.com/control-toolbox" target="_blank" rel="noopener">GitHub</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/contributors">Contributors</a>
         </div>
         <button id="multidoc-toggler">

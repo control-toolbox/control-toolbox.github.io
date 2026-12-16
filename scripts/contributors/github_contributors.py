@@ -498,7 +498,7 @@ def generate_web_page(contributors: Dict[str, int], packages: List[Tuple[str, st
         f.write('<h2>Contributors</h2>\n')
         f.write('<ol class="contributors-list">\n')
         for name, _ in sorted_contributors:
-            f.write(f'<li><a href="https://github.com/{name}">{name}</a></li>\n')
+            f.write(f'<li><a href="https://github.com/{name}" target="_blank" rel="noopener">{name}</a></li>\n')
         f.write('</ol>\n')
         f.write('</div>\n\n')
 
@@ -516,7 +516,7 @@ def generate_web_page(contributors: Dict[str, int], packages: List[Tuple[str, st
             f.write(f'<h3>{owner}</h3>\n')
             f.write('<ul>\n')
             for repo in sorted(repos_by_owner[owner]):
-                f.write(f'<li><a href="https://github.com/{owner}/{repo}">{repo}</a></li>\n')
+                f.write(f'<li><a href="https://github.com/{owner}/{repo}" target="_blank" rel="noopener">{repo}</a></li>\n')
             f.write('</ul>\n')
         
         f.write('</div>\n')
