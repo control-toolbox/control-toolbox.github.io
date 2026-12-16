@@ -12,7 +12,7 @@ hero:
   actions:
     - theme: brand
       text: Get started
-      link: https://control-toolbox.org/OptimalControl.jl/stable/getting-started/installation
+      link: "#getting-started"
     - theme: alt
       text: Tutorials
       link: https://control-toolbox.org/Tutorials.jl
@@ -21,15 +21,9 @@ hero:
       link: https://github.com/control-toolbox
 
 features:
-  - title: OptimalControl.jl
-    details: The root package. Model an optimal control problem as you write it on paper and solve it by direct and indirect methods, on CPU and GPU.
-    link: https://control-toolbox.org/OptimalControl.jl
   - title: Tutorials
-    details: Step-by-step tutorials to learn the ecosystem, from a first problem to advanced usage.
+    details: Step-by-step tutorials to learn the ecosystem.
     link: https://control-toolbox.org/Tutorials.jl
-  - title: OptimalControlProblems.jl
-    details: A collection of optimal control problems for testing and benchmarking solvers.
-    link: https://control-toolbox.org/OptimalControlProblems.jl
   - title: Applications
     details: Applications built on the toolbox.
     link: https://control-toolbox.org/Applications.jl
@@ -43,20 +37,58 @@ features:
 
 <div class="ct-about">
 
-The control-toolbox ecosystem gathers Julia packages for mathematical control and applications. It is an outcome of a research initiative supported by the [Inria Centre at Université Côte d'Azur](https://www.inria.fr/en/inria-centre-universite-cote-azur) and the [Labex CIMI (Centre International de Mathématiques et Informatique de Toulouse) at Université de Toulouse](https://www.cimi.univ-toulouse.fr/fr/), and a sequel to previous developments, notably [Bocop](https://www.bocop.org) and [Hampath](https://gitlab.inria.fr/ct/hampath/-/blob/master/README.md). See also the [ct gallery](https://ct.gitlabpages.inria.fr/gallery).
+The control-toolbox ecosystem gathers Julia packages for mathematical control and applications. Three packages cover optimal control together: a modeller, a solver and a collection of problems. The ecosystem is an outcome of a research initiative supported by the [Inria Centre at Université Côte d'Azur](https://www.inria.fr/en/inria-centre-universite-cote-azur) and the [Labex CIMI (Centre International de Mathématiques et Informatique de Toulouse) at Université de Toulouse](https://www.cimi.univ-toulouse.fr/fr/).
 
-## Partners and fundings
+## Packages
+
+Describe a problem, solve it, test on a collection of problems: the three packages complement each other, and each of them can also be used on its own.
+
+<div class="packages">
+    <div class="package">
+        <img class="package-logo" src="/assets/img/packages/OptimalControlModels.svg" alt="Logo of OptimalControlModels.jl">
+        <h3>OptimalControlModels.jl</h3>
+        <p><strong>The modeller.</strong> Describe optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.</p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlModels.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlModels.jl">Repository</a></p>
+    </div>
+    <div class="package">
+        <img class="package-logo" src="/assets/img/packages/OptimalControl.svg" alt="Logo of OptimalControl.jl">
+        <h3>OptimalControl.jl</h3>
+        <p><strong>The solver.</strong> Solve optimal control problems by direct and indirect methods, on CPU and GPU, from a description close to the mathematics.</p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControl.jl">Repository</a></p>
+    </div>
+    <div class="package">
+        <img class="package-logo" src="/assets/img/packages/OptimalControlProblems.svg" alt="Logo of OptimalControlProblems.jl">
+        <h3>OptimalControlProblems.jl</h3>
+        <p><strong>The collection.</strong> Optimal control problems for testing and benchmarking, written with OptimalControl, JuMP or ModelingToolkit.</p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl">Repository</a></p>
+    </div>
+</div>
+
+<p class="packages-credit">The three logos are derived from the <a href="https://github.com/JuliaLang/julia-logo-graphics">Julia logo</a>, © Stefan Karpinski, with changes, and are under the same licence, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> (<a href="/assets/img/packages/LICENSE-LOGO.txt">details</a>).</p>
+
+## Getting started
+
+To describe an optimal control problem, whatever the solver, start with the documentation of [OptimalControlModels.jl](https://control-toolbox.org/OptimalControlModels.jl). To solve one, start with the documentation of [OptimalControl.jl](https://control-toolbox.org/OptimalControl.jl): its home page models, solves and plots a basic example in a few lines. To find problems that are ready to solve, browse the collection of [OptimalControlProblems.jl](https://control-toolbox.org/OptimalControlProblems.jl).
+
+## Partners and Fundings
 
 <div class="partners">
-  <a href="https://www.univ-toulouse.fr"><img src="/assets/img/logo-univ-toulouse.png" alt="Université de Toulouse"></a>
-  <a href="https://www.cimi.univ-toulouse.fr/en"><img src="/assets/img/logo-cimi.png" alt="CIMI"></a>
-  <a href="https://www.irit.fr"><img src="/assets/img/logo-irit.png" alt="IRIT"></a>
-  <a href="https://www.cnrs.fr"><img src="/assets/img/logo-cnrs.svg" alt="CNRS"></a>
-  <a href="https://math.univ-cotedazur.fr"><img src="/assets/img/logo-ljad.jpeg" alt="LJAD"></a>
-  <a href="https://www.inria.fr"><img src="/assets/img/inria.svg" alt="Inria"></a>
-  <a href="https://www.univ-cotedazur.fr"><img src="/assets/img/Logo-univ-nice-cote-dazur.svg" alt="Université Côte d'Azur"></a>
-  <a href="https://anr.fr"><img src="/assets/img/anr-logo.jpg" alt="ANR"></a>
-  <a href="https://pde-ai.math.cnrs.fr"><img src="/assets/img/fr2030ia.png" alt="France 2030 PDE-AI"></a>
+    <div class="logo"><a href="https://www.univ-toulouse.fr"><img id="partner" src="/assets/img/logo-univ-toulouse.png" /></a></div>
+    <div class="logo"><a href="https://www.cimi.univ-toulouse.fr/en"><img id="partner" src="/assets/img/logo-cimi.png" /></a></div>
+    <div class="logo"><a href="https://www.irit.fr"><img id="partner" src="/assets/img/logo-irit.png" /></a></div>
+    <div class="logo"><a href="https://www.cnrs.fr"><img id="partner" src="/assets/img/logo-cnrs.svg" /></a></div>
+    <div class="logo"><a href="https://math.univ-cotedazur.fr"><img id="partner" src="/assets/img/logo-ljad.jpeg" /></a></div>
+    <div class="logo"><a href="https://www.inria.fr"><img id="partner" src="/assets/img/inria.svg" /></a></div>
+    <div class="logo"><a href="https://www.univ-cotedazur.fr"><img id="partner" src="/assets/img/Logo-univ-nice-cote-dazur.svg" /></a></div>
+    <div class="logo"><a href="https://www.uchicago.edu"><img id="partner" src="/assets/img/logo-uchicago.svg" alt="The University of Chicago" /></a></div>
+    <div class="logo"><a href="https://www.anl.gov"><img id="partner" src="/assets/img/logo-argonne.svg" alt="Argonne National Laboratory" /></a></div>
+    <div class="logo"><a href="https://jlesc.github.io"><img id="partner" src="/assets/img/logo-jlesc.jpg" alt="JLESC, Joint Laboratory for Extreme Scale Computing" /></a></div>
+    <div class="logo"><a href="https://anr.fr"><img id="funding" src="/assets/img/anr-logo.jpg" /></a></div>
+    <div class="logo"><a href="https://pde-ai.math.cnrs.fr"><img id="funding" src="/assets/img/fr2030ia.png" /></a></div>
 </div>
+
+## Legacy
+
+The control-toolbox ecosystem is a sequel to previous developments, notably Bocop (direct methods) and [Hampath](https://gitlab.inria.fr/ct/hampath/-/blob/master/README.md) (indirect methods). See also the [ct gallery](https://ct.gitlabpages.inria.fr/gallery), a gallery of examples.
 
 </div>

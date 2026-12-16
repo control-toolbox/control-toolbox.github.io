@@ -187,6 +187,7 @@
         border-bottom-color: #334155;
     }
 }
+
 /* Citations Page Styles */
 
 .citations-page {
@@ -473,10 +474,53 @@
     gap: 1.5rem 2rem;
 }
 
-.ct-about .partners img {
+
+/* Packages (home page) */
+.ct-about .packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.ct-about .package {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--vp-c-divider);
+    border-radius: 8px;
+    background: var(--vp-c-bg-soft);
+}
+
+.ct-about .package .package-logo {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 0.75rem;
+}
+
+.ct-about .package h3 { margin-top: 0; }
+.ct-about .package .package-links { display: flex; gap: 1.25rem; margin-top: auto; }
+.ct-about .packages-credit { color: var(--vp-c-text-2); font-size: 0.8rem; }
+
+.ct-about .partners img#partner,
+.ct-about .partners img#funding {
     height: 56px;
     width: auto;
+    object-fit: contain;
     background: #fff;
     padding: 4px 8px;
     border-radius: 6px;
+}
+
+.ct-about .partners img[src$="logo-uchicago.svg"],
+.ct-about .partners img[src$="logo-argonne.svg"],
+.ct-about .partners img[src$="logo-jlesc.jpg"] {
+    height: 44px;
+}
+
+/* vitepress-documentation.css forces `a img` to display: inline, which defeats
+   the light/dark logo switch of VitePress. */
+.dark .VPImage.light,
+html:not(.dark) .VPImage.dark {
+    display: none !important;
 }

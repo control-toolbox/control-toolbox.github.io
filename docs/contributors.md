@@ -7,16 +7,16 @@ title: Contributors
 <div class="contributors-header">
 <h1>Contributors</h1>
 <p class="subtitle">Contributors to the control-toolbox ecosystem</p>
-<p class="last-update">Last updated: December 01, 2026 at 02:28 (France)</p>
+<p class="last-update">Last updated: December 16, 2026 at 10:13 (France)</p>
 </div>
 
 <dl class="summary">
 <div><dt>Repositories</dt>
-<dd>26</dd></div>
+<dd>27</dd></div>
 <div><dt>Contributors</dt>
 <dd>36</dd></div>
 <div><dt>Total commits</dt>
-<dd>13,077</dd></div>
+<dd>13,803</dd></div>
 </dl>
 
 <div class="contributors-section">
@@ -35,9 +35,9 @@ title: Contributors
 <li><a href="https://github.com/antoinepichon03">antoinepichon03</a></li>
 <li><a href="https://github.com/HediChennoufi">HediChennoufi</a></li>
 <li><a href="https://github.com/Yassin-Moukan">Yassin-Moukan</a></li>
+<li><a href="https://github.com/remydutto">remydutto</a></li>
 <li><a href="https://github.com/remydutto-ctrl">remydutto-ctrl</a></li>
 <li><a href="https://github.com/baillietn">baillietn</a></li>
-<li><a href="https://github.com/remydutto">remydutto</a></li>
 <li><a href="https://github.com/alegoupil">alegoupil</a></li>
 <li><a href="https://github.com/abavoil">abavoil</a></li>
 <li><a href="https://github.com/amontoison">amontoison</a></li>
@@ -93,6 +93,7 @@ title: Contributors
 <li><a href="https://github.com/control-toolbox/LossControl.jl">LossControl.jl</a></li>
 <li><a href="https://github.com/control-toolbox/MagneticResonanceImaging.jl">MagneticResonanceImaging.jl</a></li>
 <li><a href="https://github.com/control-toolbox/OptimalControl.jl">OptimalControl.jl</a></li>
+<li><a href="https://github.com/control-toolbox/OptimalControlModels.jl">OptimalControlModels.jl</a></li>
 <li><a href="https://github.com/control-toolbox/OptimalControlProblems.jl">OptimalControlProblems.jl</a></li>
 <li><a href="https://github.com/control-toolbox/ProjetLong26">ProjetLong26</a></li>
 <li><a href="https://github.com/control-toolbox/Tutorials.jl">Tutorials.jl</a></li>

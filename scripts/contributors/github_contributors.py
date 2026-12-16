@@ -646,6 +646,7 @@ Usage examples:
             ("control-toolbox", "CTBenchmarks.jl"),
             ("control-toolbox", "CTDiffFlow.jl"),
             ("control-toolbox", "OptimalControlProblems.jl"),
+            ("control-toolbox", "OptimalControlModels.jl"),
             ("control-toolbox", "Tutorials.jl"),
             ("control-toolbox", "CTAppTemplate.jl"),
             ("control-toolbox", "Kepler.jl"),

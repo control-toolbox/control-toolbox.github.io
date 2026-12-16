@@ -44,6 +44,15 @@ html, body {
 /*! Logos of partners */
 .markdown-body img#partner {
     height: 60px;
+    object-fit: contain;
+}
+
+/*! Wide logos: 0.8 of the common height, the margin keeps them centred on their row */
+.markdown-body img#partner[src$="logo-uchicago.svg"],
+.markdown-body img#partner[src$="logo-argonne.svg"],
+.markdown-body img#partner[src$="logo-jlesc.jpg"] {
+    height: 48px;
+    margin: 6px 0;
 }
 
 .partners{
@@ -53,6 +62,53 @@ html, body {
 .partners .logo {
     display: inline-block;
     margin: 10px;
+}
+
+/*! Packages (home page) */
+.packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.package {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.25rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.markdown-body .package .package-logo {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 0.75rem;
+}
+
+.markdown-body .package h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    color: #005f73;
+    font-size: 1.15em;
+}
+
+.markdown-body .package p {
+    margin-bottom: 0.75rem;
+}
+
+.markdown-body .package .package-links {
+    display: flex;
+    gap: 1.25rem;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.markdown-body .packages-credit {
+    color: #64748b;
+    font-size: 0.8rem;
+    text-align: left;
 }
 
 /*! navigation menu: bonne indentation des tab dans le menu */
@@ -110,6 +166,7 @@ body {
     margin-left: auto;
     padding-left: 5%;
     padding-right: 5%;
+    padding-bottom: 1.5rem;
     text-align: justify;
 }
 
