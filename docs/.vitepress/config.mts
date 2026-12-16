@@ -17,8 +17,8 @@ export default defineConfig({
   ],
   themeConfig: {
     logo: { light: '/assets/img/ct-logo.svg', dark: '/assets/img/ct-logo-white.svg' },
-    nav: [{ text: 'Home', link: '/' }],
-    socialLinks: [{ icon: 'github', link: 'https://github.com/control-toolbox' }],
+    // The blue banner (vitepress-documentation.js) holds the navigation of the ecosystem;
+    // the VitePress bar keeps only the logo and the light/dark switch.
     footer: { message: 'Julia tools for optimal control', copyright: '© Copyright 2026 control-toolbox.' },
   },
 })

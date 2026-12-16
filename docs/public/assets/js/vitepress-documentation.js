@@ -17,15 +17,16 @@
                 '<a href="https://control-toolbox.org/OptimalControl.jl">Solver</a>' +
                 '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
                 '<a href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>' +
-                '<a href="https://control-toolbox.org/Applications.jl/">Applications</a>' +
+                '<a href="https://control-toolbox.org/Applications.jl">Applications</a>' +
                 '<div class="ct-dropdown" id="ct-citing">' +
                     '<button type="button" class="ct-dropdown-label" aria-expanded="false">Citing</button>' +
                     '<div class="ct-dropdown-items">' +
                         '<a href="https://control-toolbox.org/OptimalControl.jl/stable/#Citing-us">OptimalControl</a>' +
                         '<a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/#Citing-us">OptimalControlProblems</a>' +
+                        '<a href="https://control-toolbox.org/citations">Works citing us</a>' +
                     '</div>' +
                 '</div>' +
-                '<a href="https://github.com/control-toolbox">GitHub</a>' +
+                '<a href="https://github.com/control-toolbox" target="_blank" rel="noopener">GitHub</a>' +
                 '<a href="https://control-toolbox.org/contributors">Contributors</a>' +
             '</div>' +
             '<button id="ct-toggler" aria-label="Toggle navigation">' +

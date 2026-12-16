@@ -547,6 +547,64 @@
 
 .ct-about .package h3 { margin-top: 0; }
 .ct-about .package .package-links { display: flex; gap: 1.25rem; margin-top: auto; }
+/* "Start here" line of each package card (former section Getting started) */
+.vp-doc .ct-about .package .package-start {
+    margin-top: 0;
+    color: var(--vp-c-text-2);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Packages come first, right under the hero: no rule above their heading */
+.vp-doc .ct-about > h2:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+}
+
+/* Resources (home page): Tutorials, Applications, Contributors, Citations */
+.ct-about .resources {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+@media (max-width: 959px) {
+    .ct-about .resources { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 479px) {
+    .ct-about .resources { grid-template-columns: 1fr; }
+}
+
+.vp-doc .ct-about a.resource {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    padding: 0.9rem 1.1rem;
+    border: 1px solid var(--vp-c-divider);
+    border-radius: 8px;
+    background: var(--vp-c-bg-soft);
+    color: var(--vp-c-text-1);
+    text-decoration: none;
+    transition: border-color 0.2s;
+}
+
+.vp-doc .ct-about a.resource:hover {
+    border-color: var(--vp-c-brand-1);
+}
+
+.vp-doc .ct-about a.resource strong {
+    color: var(--vp-c-brand-1);
+    font-weight: 600;
+}
+
+.vp-doc .ct-about a.resource span {
+    color: var(--vp-c-text-2);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
 .ct-about .packages-credit { color: var(--vp-c-text-2); font-size: 0.8rem; }
 
 /* vitepress-documentation.css forces `a img` to display: inline, which defeats
