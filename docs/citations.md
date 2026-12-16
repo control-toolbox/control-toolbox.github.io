@@ -43,6 +43,7 @@ pageClass: ct-wide-page
 <p class="citation-authors">Javier López-Pedrares, Alba López-Rivas, Raquel Romero-Lorenzo, Jacobo Guiu‐Souto, Alberto P. Muñuzuri</p>
 <p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2603.03901" target="_blank" rel="noopener">arXiv:2603.03901</a></p>
 <p class="citation-snippet">The uncontrolled proliferation of cancer cells and their interaction with healthy tissue poses a major challenge in oncology. This manuscript develops and analyzes mathematical models that describe tumor response to radiotherapy by incorporating the Linear Quadratic model for …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://arxiv.org/abs/2610.06307" target="_blank" rel="noopener">CorleoneGame: A library of biological dynamic games with a companion Julia solver</a></h3>
@@ -118,6 +119,7 @@ pageClass: ct-wide-page
 <p class="citation-authors">George Adu-Boahen, Troy Day, Michael J. Plank, Amy Hurford</p>
 <p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2608.08956" target="_blank" rel="noopener">arXiv:2608.08956</a></p>
 <p class="citation-snippet">We provide an explicit mathematical characterization of regional characteristics and the resulting epidemiology to evaluate whether elimination or suppression is feasible using targeted measures, such as case isolation and contact tracing. We derive an epidemic model where …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1088/1361-6544/ae2cd9" target="_blank" rel="noopener">The Zermelo navigation problem on the 2-sphere of revolution: an optimal control perspective with applications to micromagnetism</a></h3>
@@ -172,6 +174,7 @@ pageClass: ct-wide-page
 <p class="citation-authors">Mark R. Opmeer</p>
 <p class="citation-meta"><em>PLoS ONE</em> · 2025 · <a href="https://doi.org/10.1371/journal.pone.0333087" target="_blank" rel="noopener">doi:10.1371/journal.pone.0333087</a></p>
 <p class="citation-snippet">We consider harvesting of a population with continuous age-structure and where density dependence is implemented through interaction of the population with a food source. Using a Von Bertalanffy length-age relation, the continuous age-structure is equivalent to a continuous …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1007/s11538-025-01436-y" target="_blank" rel="noopener">Vaccination and Collective Action Under Social Norms</a></h3>
