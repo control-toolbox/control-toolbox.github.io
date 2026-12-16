@@ -60,7 +60,7 @@ Three packages cover optimal control together: describe a problem, solve it, tes
     <a class="resource" href="https://control-toolbox.org/Tutorials.jl"><strong>Tutorials</strong><span>Step-by-step tutorials to learn the ecosystem.</span></a>
     <a class="resource" href="https://control-toolbox.org/Applications.jl"><strong>Applications</strong><span>Applications built on the toolbox.</span></a>
     <a class="resource" href="/contributors"><strong>Contributors</strong><span>The people behind the ecosystem.</span></a>
-    <a class="resource" href="/citations"><strong>Citations</strong><span>Works citing OptimalControl.jl, and how to cite it.</span></a>
+    <a class="resource" href="/citations"><strong>Citations</strong><span>Works citing our packages, and how to cite them.</span></a>
 </div>
 
 ## Partners and Fundings

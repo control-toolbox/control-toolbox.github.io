@@ -76,7 +76,7 @@ Never commit a key to the repository.
 
 ## `config.yml`
 
-[config.yml](config.yml) has five sections. Works are matched by DOI, arXiv
+[config.yml](config.yml) has six sections. Works are matched by DOI, arXiv
 id or title. Title matching ignores case and punctuation.
 
 ### `references`: what is tracked
@@ -87,22 +87,30 @@ The works whose citations are collected. `key` is the internal name used in
 ```yaml
 references:
   - key: joss
-    label: JOSS paper
-    citation: >-
-      Caillau, J.-B., ... Journal of Open Source Software, 11(126), 10630.
+    label: OptimalControl.jl (JOSS)
     doi: 10.21105/joss.10630
 ```
+
+The page tracks the references of OptimalControl.jl (Zenodo software and JOSS
+paper) and of OptimalControlProblems.jl (Zenodo software). Their citing works
+are listed together, by year; the "Cites:" tags tell which reference each work
+cites. To track another package, add its reference here and the package to
+`packages` below.
 
 The references are excluded from the list automatically. For example, the
 JOSS paper cites the Zenodo software but is not shown as a citation.
 
-### `cite_as`: the reference to cite
+### `packages`: subtitle and "To cite" box
 
-The reference keys shown in the "To cite OptimalControl.jl" box at the top
-of the page. All references are shown if it is omitted.
+The packages named in the subtitle ("N works citing …") and in the "To cite"
+box at the top of the page. The box links to the citing section of each
+documentation, which gives the reference and its BibTeX entry: the page does
+not copy them, so they cannot go out of date.
 
 ```yaml
-cite_as: [joss]
+packages:
+  - name: OptimalControl.jl
+    cite: https://control-toolbox.org/OptimalControl.jl/stable/#home-citing
 ```
 
 ### `exclude`: remove a work

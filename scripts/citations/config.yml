@@ -7,24 +7,25 @@
 
 references:
   - key: software
-    label: Software (Zenodo)
-    citation: >-
-      Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., & Sed, S.
-      OptimalControl.jl: a Julia package to model and solve optimal control
-      problems with ODE's.
+    label: OptimalControl.jl (Zenodo)
     doi: 10.5281/zenodo.13336563
 
   - key: joss
-    label: JOSS paper
-    citation: >-
-      Caillau, J.-B., Cots, O., Gergaud, J., Martinon, P., & Sed, S.
-      OptimalControl.jl: a Julia package to model and solve optimal control
-      problems with ODEs. Journal of Open Source Software, 11(126), 10630.
+    label: OptimalControl.jl (JOSS)
     doi: 10.21105/joss.10630
 
-# Reference keys shown in the "To cite OptimalControl.jl" box at the top of
-# the page (default: all references).
-cite_as: [joss]
+  - key: ocp-software
+    label: OptimalControlProblems.jl (Zenodo)
+    doi: 10.5281/zenodo.17013180
+
+# Packages listed in the subtitle and in the "To cite" box at the top of the
+# page. The box links to the citing section of each documentation, which
+# gives the reference and its BibTeX entry and stays up to date.
+packages:
+  - name: OptimalControl.jl
+    cite: https://control-toolbox.org/OptimalControl.jl/stable/#home-citing
+  - name: OptimalControlProblems.jl
+    cite: https://control-toolbox.org/OptimalControlProblems.jl/stable/#home-citing
 
 # Works to remove from the page, matched by DOI, arXiv id or exact title
 # (case and punctuation are ignored).
