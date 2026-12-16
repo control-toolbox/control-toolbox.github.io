@@ -118,7 +118,7 @@ jobs:
           if [ -f "docs/contributors.md" ]; then
             echo "✅ Contributors page: Generated"
             echo "📁 Location: docs/contributors.md"
-            echo "🌐 URL: https://control-toolbox.org/contributors/"
+            echo "🌐 URL: https://control-toolbox.org/contributors"
           else
             echo "❌ Contributors page: Failed to generate"
           fi

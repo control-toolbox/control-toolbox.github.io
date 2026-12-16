@@ -1,7 +1,7 @@
 # Citations page
 
 Generates [docs/citations.md](../../docs/citations.md), served at
-<https://control-toolbox.org/citations/>: the list of works citing
+<https://control-toolbox.org/citations>: the list of works citing
 OptimalControl.jl.
 
 API keys and all `config.yml` options are documented in

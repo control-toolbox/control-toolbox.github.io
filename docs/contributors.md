@@ -1,5 +1,7 @@
 ---
 title: Contributors
+aside: false
+pageClass: ct-wide-page
 ---
 
 <div class="contributors-page">

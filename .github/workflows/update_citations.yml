@@ -118,7 +118,7 @@ jobs:
           if [ -f "docs/citations.md" ]; then
             echo "✅ Citations page: Generated"
             echo "📁 Location: docs/citations.md"
-            echo "🌐 URL: https://control-toolbox.org/citations/"
+            echo "🌐 URL: https://control-toolbox.org/citations"
           else
             echo "❌ Citations page: Failed to generate"
           fi

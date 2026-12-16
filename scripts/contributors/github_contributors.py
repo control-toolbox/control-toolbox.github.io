@@ -468,6 +468,8 @@ def generate_web_page(contributors: Dict[str, int], packages: List[Tuple[str, st
         # Front matter VitePress
         f.write("---\n")
         f.write("title: Contributors\n")
+        f.write("aside: false\n")
+        f.write("pageClass: ct-wide-page\n")
         f.write("---\n\n")
         
         # Main container
