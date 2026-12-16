@@ -622,47 +622,7 @@ html:not(.dark) .VPImage.dark {
     display: none !important;
 }
 
-/* Hero: text 80 %, logo 20 % (VitePress default is 50/50) */
-@media (min-width: 960px) {
-    .VPHero.has-image .container {
-        text-align: left;
-    }
-    .VPHero.has-image .main {
-        flex: 4 1 0 !important;
-        max-width: none !important;
-    }
-    .VPHero.has-image .name,
-    .VPHero.has-image .text,
-    .VPHero.has-image .tagline {
-        max-width: none !important;
-    }
-    .VPHero .image {
-        flex: 1 1 0 !important;
-        min-width: 0;
-    }
-    .VPHero .image-container {
-        width: 100%;
-        height: auto;
-        transform: none;
-    }
-    .VPHero .image-container .image-src {
-        position: relative;
-        top: auto;
-        left: auto;
-        transform: none;
-        width: 100%;
-        max-width: 200px;
-        max-height: none;
-        margin: 0 auto;
-    }
-}
-
-/* The blurred halo behind the hero logo (.image-bg) goes past the right edge between
-   960px and ~1100px and makes the page scroll sideways: clip it (clip, not hidden, so
-   no scroll container is created). */
-.VPHome {
-    overflow-x: clip;
-}
+/* Hero: see the shared stylesheet public/assets/css/vitepress-documentation.css */
 
 /* VitePress bar: it only holds the light/dark switch (no title, no links, see config.mts).
    VitePress shows the switch from 1280px only, and below that tucks it in a "…" menu or a

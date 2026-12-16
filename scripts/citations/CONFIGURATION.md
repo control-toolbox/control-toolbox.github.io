@@ -110,7 +110,7 @@ not copy them, so they cannot go out of date.
 ```yaml
 packages:
   - name: OptimalControl.jl
-    cite: https://control-toolbox.org/OptimalControl.jl/stable/#home-citing
+    cite: https://control-toolbox.org/OptimalControl.jl/stable/#Citing-us
 ```
 
 ### `exclude`: remove a work

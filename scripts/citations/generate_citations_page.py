@@ -447,8 +447,10 @@ def generate_page(entries: List[Dict], config: Dict, output_file: str):
         f.write("</div>\n\n")
 
         # "To cite" box: a link to the citing section of each documentation (reference
-        # and BibTeX entry, kept up to date there). Same site: same tab.
-        links = " · ".join(f'<a href="{esc(pkg["cite"])}">{esc(pkg["name"])}</a>'
+        # and BibTeX entry, kept up to date there). Same site: same tab. target="_self"
+        # keeps the VitePress router from intercepting the click (same origin, but a page
+        # outside this site: it would show its 404).
+        links = " · ".join(f'<a href="{esc(pkg["cite"])}" target="_self">{esc(pkg["name"])}</a>'
                            for pkg in config.get("packages") or [])
         f.write('<div class="info-box">\n')
         f.write('<p>To cite the packages, see the reference and the BibTeX entry given in '

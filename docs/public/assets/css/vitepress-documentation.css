@@ -311,3 +311,93 @@ mjx-container[display="true"] {
         box-shadow: none;
     }
 }
+
+/* ─── Hero of the home pages ─────────────────────────────────────────────────
+   Same header on control-toolbox.org and on the home page of every package
+   documentation, which all load this stylesheet. From 960px:
+   - with a logo, text 80 % and logo 20 %; without a logo, text 100 %;
+   - the logo is 200px, anchored to the top of the hero with a margin that centres it
+     on a usual text block (title, subtitle, two lines of tagline, buttons): it stays
+     at the same place from one site to the next, whatever the length of the text.
+   !important: the sites may still carry their own copy of older hero rules. */
+@media (min-width: 960px) {
+    .VPHero .container .main {
+        flex: 1 1 auto !important;
+        width: auto !important;
+        max-width: none !important;
+    }
+    .VPHero.has-image .container .main {
+        flex: 0 0 80% !important;
+        padding-right: 32px; /* keeps a long title off the logo */
+    }
+    .VPHero .main .name,
+    .VPHero .main .text,
+    .VPHero .main .tagline {
+        max-width: none !important;
+    }
+    .VPHero.has-image .container {
+        text-align: left;
+    }
+    .VPHero.has-image .container .image {
+        flex: 0 0 20% !important;
+        align-self: flex-start;
+        min-height: 0 !important;
+        margin: 42px 0 0 !important;
+    }
+    .VPHero.has-image .image .image-container {
+        width: 100% !important;
+        height: 200px !important;
+        transform: none !important;
+    }
+    .VPHero.has-image .image-container .image-src {
+        width: 200px !important;
+        height: 200px !important;
+        max-width: 200px !important;
+        max-height: 200px !important;
+        object-fit: contain;
+    }
+}
+
+/* Below 960px the logo sits above the text, at the VitePress sizes. A size, not only a
+   maximum: the logos of the packages are smaller SVG files and would stay smaller. */
+@media (max-width: 639px) {
+    .VPHero.has-image .image-container .image-src {
+        width: 192px !important;
+        height: 192px !important;
+        max-width: 192px !important;
+        max-height: 192px !important;
+        object-fit: contain;
+    }
+}
+@media (min-width: 640px) and (max-width: 959px) {
+    .VPHero.has-image .image-container .image-src {
+        width: 256px !important;
+        height: 256px !important;
+        max-width: 256px !important;
+        max-height: 256px !important;
+        object-fit: contain;
+    }
+}
+
+/* On a phone the title is 32px; "OptimalControlProblems.jl" does not fit at that size
+   below ~430px: scale the title with the width there, on every site. */
+@media (max-width: 639px) {
+    .VPHero .heading .name {
+        font-size: min(32px, 7vw) !important;
+    }
+}
+
+/* The blurred halo behind the logo (.image-bg) can go past the right edge and make the
+   page scroll sideways: clip it (clip, not hidden, so no scroll container is created). */
+.VPHome {
+    overflow-x: clip;
+}
+
+/* Package logos keep their light version in dark mode (the coloured logos read on both
+   grounds); the home page of control-toolbox.org keeps its black / white pair. */
+.dark .VPHero .image-src.dark:not([src*="/assets/img/ct-logo"]) {
+    display: none !important;
+}
+.dark .VPHero .image-container:has(.image-src.dark:not([src*="/assets/img/ct-logo"])) .image-src.light {
+    display: block !important;
+}

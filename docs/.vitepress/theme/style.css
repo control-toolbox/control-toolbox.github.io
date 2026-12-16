@@ -458,18 +458,3 @@ mjx-container svg path {
   .oc-example-nav > span:empty { display: none; }
   .oc-example-nav-gallery, .oc-example-nav-next { text-align: left; }
 }
-
-/* Home page hero: VitePress gives the text column at most 592px (about half), so
-   "Optimal control in Julia" wraps; widen it to 60 % of the container, the logo keeps the
-   rest. Selectors one class longer than VPHero's scoped ones, so they win. */
-@media (min-width: 960px) {
-  .VPHome .VPHero.has-image .container .main {
-    width: 60%;
-    max-width: 60%;
-  }
-  .VPHome .VPHero.has-image .heading .name,
-  .VPHome .VPHero.has-image .heading .text,
-  .VPHome .VPHero.has-image .main .tagline {
-    max-width: none;
-  }
-}
