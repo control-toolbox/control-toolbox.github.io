@@ -16,9 +16,9 @@ export default defineConfig({
     ['script', {}, "(function(){var m=location.pathname.match(/^\\/(contributors|citations)\\/(index\\.html)?$/);if(m)location.replace('/'+m[1]+location.search+location.hash)})()"],
   ],
   themeConfig: {
-    logo: { light: '/assets/img/ct-logo.svg', dark: '/assets/img/ct-logo-white.svg' },
-    // The blue banner (vitepress-documentation.js) holds the navigation of the ecosystem;
-    // the VitePress bar keeps only the logo and the light/dark switch.
+    // The blue banner (vitepress-documentation.js) holds the navigation of the ecosystem
+    // and its logo leads home: the VitePress bar keeps only the light/dark switch.
+    siteTitle: false,
     footer: { message: 'Julia tools for optimal control', copyright: '© Copyright 2026 control-toolbox.' },
   },
 })

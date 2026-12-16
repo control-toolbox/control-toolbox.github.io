@@ -655,3 +655,20 @@ html:not(.dark) .VPImage.dark {
 .VPHome {
     overflow-x: clip;
 }
+
+/* VitePress bar: it only holds the light/dark switch (no title, no links, see config.mts).
+   VitePress shows the switch from 1280px only, and below that tucks it in a "…" menu or a
+   hamburger menu that would hold nothing else: show the switch at every width instead. */
+.VPNavBar .VPNavBarAppearance {
+    display: flex !important;
+    align-items: center;
+}
+.VPNavBar .VPNavBarExtra,
+.VPNavBar .VPNavBarHamburger {
+    display: none !important;
+}
+@media (max-width: 767px) {
+    .VPNavBar .VPNavBarAppearance {
+        margin-right: 16px; /* the bar has only 8px of padding on the right on a phone */
+    }
+}
