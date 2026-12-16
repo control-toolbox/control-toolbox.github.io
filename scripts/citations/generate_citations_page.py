@@ -435,7 +435,7 @@ def generate_page(entries: List[Dict], config: Dict, output_file: str):
         years.append("Undated")
 
     with open(output_file, "w", encoding="utf-8") as f:
-        f.write("---\ntitle: Citations\n---\n\n")
+        f.write("---\ntitle: Citations\naside: false\npageClass: ct-wide-page\n---\n\n")
         f.write('<div class="citations-page">\n\n')
 
         f.write('<div class="citations-header">\n<h1>Citations</h1>\n')

@@ -1,7 +1,7 @@
 # Configuring the citations page
 
 This guide explains how to configure the generator of
-<https://control-toolbox.org/citations/>: the API keys used by the weekly
+<https://control-toolbox.org/citations>: the API keys used by the weekly
 workflow, and the `config.yml` file. See [README.md](README.md) for how the
 generator works.
 

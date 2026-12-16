@@ -1,8 +1,20 @@
+/* Citations and contributors pages (frontmatter `pageClass: ct-wide-page`, `aside: false`):
+   VitePress keeps a page without sidebar in a reading column of 752-784px; use the width
+   of the home page instead (1152px of text, 64px from the edges on a wide screen). */
+@media (min-width: 960px) {
+    .Layout.ct-wide-page .VPDoc:not(.has-sidebar) .container {
+        max-width: calc(1152px + 2 * 32px);
+    }
+    .Layout.ct-wide-page .VPDoc:not(.has-sidebar) .content,
+    .Layout.ct-wide-page .VPDoc .content-container {
+        max-width: none;
+    }
+}
+
 /* Contributors Page Styles */
 
 .contributors-page {
-    max-width: 900px;
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
     color: #213547;
     line-height: 1.7;
@@ -88,7 +100,8 @@
 .contributors-list {
     margin: 0;
     padding-left: 1.5rem;
-    columns: 2;
+    /* as many columns of at least 14rem as fit: one on a phone, up to four on a wide screen */
+    columns: 14rem 4;
     column-gap: 3rem;
 }
 
@@ -179,10 +192,6 @@
         border-bottom: 0;
     }
 
-    .contributors-list {
-        columns: 1;
-    }
-
     .dark .summary div {
         border-bottom-color: #334155;
     }
@@ -191,8 +200,7 @@
 /* Citations Page Styles */
 
 .citations-page {
-    max-width: 900px;
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
     color: #213547;
     line-height: 1.7;
@@ -460,9 +468,10 @@
 /* ─── Home page ─────────────────────────────────────────────────────────── */
 
 .ct-about {
-    max-width: 960px;
-    margin: 3rem auto 0;
-    padding: 0 1.5rem 3rem;
+    /* VPHomeContent already gives the width and side paddings of the hero and the
+       features (1152px of text), so the text below them lines up with them. */
+    margin: 3rem 0 0;
+    padding: 0 0 3rem;
     line-height: 1.7;
 }
 
@@ -558,4 +567,11 @@ html:not(.dark) .VPImage.dark {
         max-height: none;
         margin: 0 auto;
     }
+}
+
+/* The blurred halo behind the hero logo (.image-bg) goes past the right edge between
+   960px and ~1100px and makes the page scroll sideways: clip it (clip, not hidden, so
+   no scroll container is created). */
+.VPHome {
+    overflow-x: clip;
 }

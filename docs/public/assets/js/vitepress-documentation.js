@@ -26,7 +26,7 @@
                     '</div>' +
                 '</div>' +
                 '<a href="https://github.com/control-toolbox">GitHub</a>' +
-                '<a href="https://control-toolbox.org/contributors/">Contributors</a>' +
+                '<a href="https://control-toolbox.org/contributors">Contributors</a>' +
             '</div>' +
             '<button id="ct-toggler" aria-label="Toggle navigation">' +
                 '<span class="ct-hamburger-container">' +

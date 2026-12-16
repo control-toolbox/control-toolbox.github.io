@@ -1,5 +1,7 @@
 ---
 title: Citations
+aside: false
+pageClass: ct-wide-page
 ---
 
 <div class="citations-page">

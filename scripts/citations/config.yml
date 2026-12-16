@@ -1,4 +1,4 @@
-# Configuration of the citations page (https://control-toolbox.org/citations/)
+# Configuration of the citations page (https://control-toolbox.org/citations)
 #
 # The page lists works citing any of the `references` below. Citing works are
 # collected from open bibliographic APIs (OpenAlex, Semantic Scholar) and
