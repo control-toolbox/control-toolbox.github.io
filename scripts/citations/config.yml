@@ -43,6 +43,16 @@ overrides:
   - doi: 10.1109/ICRA55743.2025.11128790
     cites: [software]
 
+  # Entries collected from Google Scholar (unknown to the APIs): the source
+  # does not tell which reference they cite. All three cite the package
+  # through its website (checked in their bibliographies).
+  - arxiv: "2603.03901"  # Competitive tumor growth modeling ... radiotherapy
+    cites: [software]
+  - arxiv: "2608.08956"  # Regional factors determine the feasibility ...
+    cites: [software]
+  - doi: 10.1371/journal.pone.0333087  # Optimal harvesting ... age-structured
+    cites: [software]
+
 # Works to add by hand (e.g. found on Google Scholar but unknown to the APIs).
 # Fields: title (required), authors (list), year, venue, doi, arxiv, url,
 # abstract, cites (list of reference keys).
