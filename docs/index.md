@@ -34,21 +34,21 @@ Three packages cover optimal control together: describe a problem, solve it, tes
         <h3>OptimalControlModels.jl</h3>
         <p><strong>The modeller.</strong> Describe optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.</p>
         <p class="package-start">Start here to describe a problem, whatever the solver.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlModels.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlModels.jl" target="_blank" rel="noopener">Repository</a></p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlModels.jl" target="_self">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlModels.jl" target="_blank" rel="noopener">Repository</a></p>
     </div>
     <div class="package">
         <img class="package-logo" src="/assets/img/packages/OptimalControl.svg" alt="Logo of OptimalControl.jl">
         <h3>OptimalControl.jl</h3>
         <p><strong>The solver.</strong> Solve optimal control problems by direct and indirect methods, on CPU and GPU, from a description close to the mathematics.</p>
         <p class="package-start">Start here to solve a problem: the home page of the documentation models, solves and plots a basic example in a few lines.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControl.jl" target="_blank" rel="noopener">Repository</a></p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControl.jl" target="_self">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControl.jl" target="_blank" rel="noopener">Repository</a></p>
     </div>
     <div class="package">
         <img class="package-logo" src="/assets/img/packages/OptimalControlProblems.svg" alt="Logo of OptimalControlProblems.jl">
         <h3>OptimalControlProblems.jl</h3>
         <p><strong>The collection.</strong> Optimal control problems for testing and benchmarking, written with OptimalControl, JuMP or ModelingToolkit.</p>
         <p class="package-start">Start here to find problems that are ready to solve.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl" target="_blank" rel="noopener">Repository</a></p>
+        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl" target="_self">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl" target="_blank" rel="noopener">Repository</a></p>
     </div>
 </div>
 
@@ -57,8 +57,8 @@ Three packages cover optimal control together: describe a problem, solve it, tes
 ## Resources
 
 <div class="resources">
-    <a class="resource" href="https://control-toolbox.org/Tutorials.jl"><strong>Tutorials</strong><span>Step-by-step tutorials to learn the ecosystem.</span></a>
-    <a class="resource" href="https://control-toolbox.org/Applications.jl"><strong>Applications</strong><span>Applications built on the toolbox.</span></a>
+    <a class="resource" href="https://control-toolbox.org/Tutorials.jl" target="_self"><strong>Tutorials</strong><span>Step-by-step tutorials to learn the ecosystem.</span></a>
+    <a class="resource" href="https://control-toolbox.org/Applications.jl" target="_self"><strong>Applications</strong><span>Applications built on the toolbox.</span></a>
     <a class="resource" href="/contributors"><strong>Contributors</strong><span>The people behind the ecosystem.</span></a>
     <a class="resource" href="/citations"><strong>Citations</strong><span>Works citing our packages, and how to cite them.</span></a>
 </div>

@@ -23,9 +23,9 @@ references:
 # gives the reference and its BibTeX entry and stays up to date.
 packages:
   - name: OptimalControl.jl
-    cite: https://control-toolbox.org/OptimalControl.jl/stable/#home-citing
+    cite: https://control-toolbox.org/OptimalControl.jl/stable/#Citing-us
   - name: OptimalControlProblems.jl
-    cite: https://control-toolbox.org/OptimalControlProblems.jl/stable/#home-citing
+    cite: https://control-toolbox.org/OptimalControlProblems.jl/stable/#Citing-us
 
 # Works to remove from the page, matched by DOI, arXiv id or exact title
 # (case and punctuation are ignored).

@@ -12,7 +12,7 @@ pageClass: ct-wide-page
 </div>
 
 <div class="info-box">
-<p>To cite the packages, see the reference and the BibTeX entry given in their documentation: <a href="https://control-toolbox.org/OptimalControl.jl/stable/#home-citing">OptimalControl.jl</a> · <a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/#home-citing">OptimalControlProblems.jl</a>.</p>
+<p>To cite the packages, see the reference and the BibTeX entry given in their documentation: <a href="https://control-toolbox.org/OptimalControl.jl/stable/#Citing-us" target="_self">OptimalControl.jl</a> · <a href="https://control-toolbox.org/OptimalControlProblems.jl/stable/#Citing-us" target="_self">OptimalControlProblems.jl</a>.</p>
 </div>
 
 <div class="citations-section">
