@@ -475,14 +475,52 @@
     line-height: 1.7;
 }
 
+/* Partners and fundings: every logo on a white card of the same size, in a regular grid
+   whose number of columns divides the 12 logos: 2 on a phone, then 3, 4 and 6. The cards stay white in dark mode too:
+   most logos are dark or coloured on a transparent ground, three are JPEGs with a white
+   ground, and few institutions publish a version for dark backgrounds. */
 .ct-about .partners {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 1.5rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
 }
 
+@media (min-width: 640px) { .ct-about .partners { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 768px) { .ct-about .partners { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1200px) { .ct-about .partners { grid-template-columns: repeat(6, 1fr); } }
+
+.vp-doc .ct-about a.partner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 96px;
+    padding: 14px 18px;
+    border: 1px solid var(--vp-c-divider);
+    border-radius: 8px;
+    background: #fff;
+    transition: border-color 0.2s;
+}
+
+.vp-doc .ct-about a.partner:hover {
+    border-color: var(--vp-c-brand-1);
+}
+
+.dark .vp-doc .ct-about a.partner {
+    border-color: transparent;
+}
+
+.dark .vp-doc .ct-about a.partner:hover {
+    border-color: var(--vp-c-brand-1);
+}
+
+/* vitepress-documentation.css makes `a img` inline */
+.vp-doc .ct-about a.partner img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
 
 /* Packages (home page) */
 .ct-about .packages {
@@ -510,22 +548,6 @@
 .ct-about .package h3 { margin-top: 0; }
 .ct-about .package .package-links { display: flex; gap: 1.25rem; margin-top: auto; }
 .ct-about .packages-credit { color: var(--vp-c-text-2); font-size: 0.8rem; }
-
-.ct-about .partners img#partner,
-.ct-about .partners img#funding {
-    height: 56px;
-    width: auto;
-    object-fit: contain;
-    background: #fff;
-    padding: 4px 8px;
-    border-radius: 6px;
-}
-
-.ct-about .partners img[src$="logo-uchicago.svg"],
-.ct-about .partners img[src$="logo-argonne.svg"],
-.ct-about .partners img[src$="logo-jlesc.jpg"] {
-    height: 44px;
-}
 
 /* vitepress-documentation.css forces `a img` to display: inline, which defeats
    the light/dark logo switch of VitePress. */

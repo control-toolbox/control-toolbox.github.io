@@ -73,18 +73,18 @@ To describe an optimal control problem, whatever the solver, start with the docu
 ## Partners and Fundings
 
 <div class="partners">
-    <div class="logo"><a href="https://www.univ-toulouse.fr"><img id="partner" src="/assets/img/logo-univ-toulouse.png" /></a></div>
-    <div class="logo"><a href="https://www.cimi.univ-toulouse.fr/en"><img id="partner" src="/assets/img/logo-cimi.png" /></a></div>
-    <div class="logo"><a href="https://www.irit.fr"><img id="partner" src="/assets/img/logo-irit.png" /></a></div>
-    <div class="logo"><a href="https://www.cnrs.fr"><img id="partner" src="/assets/img/logo-cnrs.svg" /></a></div>
-    <div class="logo"><a href="https://math.univ-cotedazur.fr"><img id="partner" src="/assets/img/logo-ljad.jpeg" /></a></div>
-    <div class="logo"><a href="https://www.inria.fr"><img id="partner" src="/assets/img/inria.svg" /></a></div>
-    <div class="logo"><a href="https://www.univ-cotedazur.fr"><img id="partner" src="/assets/img/Logo-univ-nice-cote-dazur.svg" /></a></div>
-    <div class="logo"><a href="https://www.uchicago.edu"><img id="partner" src="/assets/img/logo-uchicago.svg" alt="The University of Chicago" /></a></div>
-    <div class="logo"><a href="https://www.anl.gov"><img id="partner" src="/assets/img/logo-argonne.svg" alt="Argonne National Laboratory" /></a></div>
-    <div class="logo"><a href="https://jlesc.github.io"><img id="partner" src="/assets/img/logo-jlesc.jpg" alt="JLESC, Joint Laboratory for Extreme Scale Computing" /></a></div>
-    <div class="logo"><a href="https://anr.fr"><img id="funding" src="/assets/img/anr-logo.jpg" /></a></div>
-    <div class="logo"><a href="https://pde-ai.math.cnrs.fr"><img id="funding" src="/assets/img/fr2030ia.png" /></a></div>
+    <a class="partner" href="https://www.univ-toulouse.fr"><img src="/assets/img/logo-univ-toulouse.png" alt="Université de Toulouse" /></a>
+    <a class="partner" href="https://www.cimi.univ-toulouse.fr/en"><img src="/assets/img/logo-cimi.png" alt="Labex CIMI, Centre International de Mathématiques et Informatique de Toulouse" /></a>
+    <a class="partner" href="https://www.irit.fr"><img src="/assets/img/logo-irit.png" alt="IRIT, Institut de Recherche en Informatique de Toulouse" /></a>
+    <a class="partner" href="https://www.cnrs.fr"><img src="/assets/img/logo-cnrs.svg" alt="CNRS" /></a>
+    <a class="partner" href="https://math.univ-cotedazur.fr"><img src="/assets/img/logo-ljad.jpeg" alt="Laboratoire J. A. Dieudonné" /></a>
+    <a class="partner" href="https://www.inria.fr"><img src="/assets/img/inria.svg" alt="Inria" /></a>
+    <a class="partner" href="https://www.univ-cotedazur.fr"><img src="/assets/img/Logo-univ-nice-cote-dazur.svg" alt="Université Côte d'Azur" /></a>
+    <a class="partner" href="https://www.uchicago.edu"><img src="/assets/img/logo-uchicago.svg" alt="The University of Chicago" /></a>
+    <a class="partner" href="https://www.anl.gov"><img src="/assets/img/logo-argonne.svg" alt="Argonne National Laboratory" /></a>
+    <a class="partner" href="https://jlesc.github.io"><img src="/assets/img/logo-jlesc.jpg" alt="JLESC, Joint Laboratory for Extreme Scale Computing" /></a>
+    <a class="partner" href="https://anr.fr"><img src="/assets/img/anr-logo.jpg" alt="ANR, Agence Nationale de la Recherche" /></a>
+    <a class="partner" href="https://pde-ai.math.cnrs.fr"><img src="/assets/img/fr2030ia.png" alt="France 2030, PEPR IA" /></a>
 </div>
 
 ## Legacy
