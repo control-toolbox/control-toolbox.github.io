@@ -524,3 +524,38 @@
 html:not(.dark) .VPImage.dark {
     display: none !important;
 }
+
+/* Hero: text 80 %, logo 20 % (VitePress default is 50/50) */
+@media (min-width: 960px) {
+    .VPHero.has-image .container {
+        text-align: left;
+    }
+    .VPHero.has-image .main {
+        flex: 4 1 0 !important;
+        max-width: none !important;
+    }
+    .VPHero.has-image .name,
+    .VPHero.has-image .text,
+    .VPHero.has-image .tagline {
+        max-width: none !important;
+    }
+    .VPHero .image {
+        flex: 1 1 0 !important;
+        min-width: 0;
+    }
+    .VPHero .image-container {
+        width: 100%;
+        height: auto;
+        transform: none;
+    }
+    .VPHero .image-container .image-src {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: 200px;
+        max-height: none;
+        margin: 0 auto;
+    }
+}
