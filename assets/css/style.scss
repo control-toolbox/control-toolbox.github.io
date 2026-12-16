@@ -47,6 +47,14 @@ html, body {
     object-fit: contain;
 }
 
+/*! Wide logos: 0.8 of the common height, the margin keeps them centred on their row */
+.markdown-body img#partner[src$="logo-uchicago.svg"],
+.markdown-body img#partner[src$="logo-argonne.svg"],
+.markdown-body img#partner[src$="logo-jlesc.jpg"] {
+    height: 48px;
+    margin: 6px 0;
+}
+
 .partners{
     text-align: center;
 }
