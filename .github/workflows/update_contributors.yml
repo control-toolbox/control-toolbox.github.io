@@ -51,12 +51,12 @@ jobs:
       
       - name: 📊 Check if file was generated
         run: |
-          if [ -f "about/contributors.md" ]; then
+          if [ -f "docs/contributors.md" ]; then
             echo "✅ Contributors page exists"
-            echo "📄 File size: $(stat -f%z about/contributors.md 2>/dev/null || stat -c%s about/contributors.md 2>/dev/null) bytes"
+            echo "📄 File size: $(stat -f%z docs/contributors.md 2>/dev/null || stat -c%s docs/contributors.md 2>/dev/null) bytes"
             echo ""
             echo "📋 First 10 lines:"
-            head -n 10 about/contributors.md
+            head -n 10 docs/contributors.md
           else
             echo "❌ Contributors page not found!"
             exit 1
@@ -76,7 +76,7 @@ jobs:
           
           echo ""
           echo "📊 Adding contributors page..."
-          git add about/contributors.md
+          git add docs/contributors.md
           
           # Check if there are changes to commit
           if git diff --cached --quiet; then
@@ -115,9 +115,9 @@ jobs:
           echo "=========================================="
           echo ""
           
-          if [ -f "about/contributors.md" ]; then
+          if [ -f "docs/contributors.md" ]; then
             echo "✅ Contributors page: Generated"
-            echo "📁 Location: about/contributors.md"
+            echo "📁 Location: docs/contributors.md"
             echo "🌐 URL: https://control-toolbox.org/contributors/"
           else
             echo "❌ Contributors page: Failed to generate"

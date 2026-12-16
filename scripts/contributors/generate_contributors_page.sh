@@ -101,11 +101,11 @@ if python3 "$SCRIPT_DIR/github_contributors.py" --web; then
     echo -e "${GREEN}✅ Page generated successfully!${NC}"
     echo -e "${GREEN}========================================${NC}"
     echo ""
-    echo -e "${BLUE}File created:${NC} $PROJECT_ROOT/about/contributors.md"
+    echo -e "${BLUE}File created:${NC} $PROJECT_ROOT/docs/contributors.md"
     echo ""
     echo -e "${YELLOW}Next steps:${NC}"
     echo -e "  1. Check the page content"
-    echo -e "  2. Test locally with Jekyll: ${BLUE}bundle exec jekyll serve${NC}"
+    echo -e "  2. Test locally: ${BLUE}npm run dev${NC}"
     echo -e "  3. Commit and push changes"
     echo ""
 else

@@ -44,3 +44,7 @@ ENV/
 
 # Preview files
 preview_contributors.html
+# VitePress / Node
+node_modules/
+docs/.vitepress/cache/
+docs/.vitepress/dist/

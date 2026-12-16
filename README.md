@@ -1,59 +1,14 @@
----
-layout: default
-title: Home
-permalink: /
----
+# control-toolbox.github.io
 
-The control-toolbox ecosystem gathers Julia packages for mathematical control and applications. Three packages cover optimal control together: a modeller, a solver and a collection of problems. The ecosystem is an outcome of a research initiative supported by the [Inria Centre at Université Côte d'Azur](https://www.inria.fr/en/inria-centre-universite-cote-azur) and the [Labex CIMI (Centre International de Mathématiques et Informatique de Toulouse) at Université de Toulouse](https://www.cimi.univ-toulouse.fr/fr/).
+Source of <https://control-toolbox.org>, a [VitePress](https://vitepress.dev) site.
 
-## Packages
+```bash
+npm install
+npm run dev      # local preview
+npm run build    # output in docs/.vitepress/dist
+```
 
-Describe a problem, solve it, test on a collection of problems: the three packages complement each other, and each of them can also be used on its own.
-
-<div class="packages">
-    <div class="package">
-        <img class="package-logo" src="/assets/img/packages/OptimalControlModels.svg" alt="Logo of OptimalControlModels.jl">
-        <h3>OptimalControlModels.jl</h3>
-        <p><strong>The modeller.</strong> Describe optimal control problems, quantum control included, with a functional API or an abstract syntax close to the mathematics, for any solver or tool.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlModels.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlModels.jl">Repository</a></p>
-    </div>
-    <div class="package">
-        <img class="package-logo" src="/assets/img/packages/OptimalControl.svg" alt="Logo of OptimalControl.jl">
-        <h3>OptimalControl.jl</h3>
-        <p><strong>The solver.</strong> Solve optimal control problems by direct and indirect methods, on CPU and GPU, from a description close to the mathematics.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControl.jl">Repository</a></p>
-    </div>
-    <div class="package">
-        <img class="package-logo" src="/assets/img/packages/OptimalControlProblems.svg" alt="Logo of OptimalControlProblems.jl">
-        <h3>OptimalControlProblems.jl</h3>
-        <p><strong>The collection.</strong> Optimal control problems for testing and benchmarking, written with OptimalControl, JuMP or ModelingToolkit.</p>
-        <p class="package-links"><a href="https://control-toolbox.org/OptimalControlProblems.jl">Documentation</a> <a href="https://github.com/control-toolbox/OptimalControlProblems.jl">Repository</a></p>
-    </div>
-</div>
-
-<p class="packages-credit">The three logos are derived from the <a href="https://github.com/JuliaLang/julia-logo-graphics">Julia logo</a>, © Stefan Karpinski, with changes, and are under the same licence, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> (<a href="/assets/img/packages/LICENSE-LOGO.txt">details</a>).</p>
-
-## Getting started
-
-To describe an optimal control problem, whatever the solver, start with the documentation of [OptimalControlModels.jl](https://control-toolbox.org/OptimalControlModels.jl). To solve one, start with the documentation of [OptimalControl.jl](https://control-toolbox.org/OptimalControl.jl): its home page models, solves and plots a basic example in a few lines. To find problems that are ready to solve, browse the collection of [OptimalControlProblems.jl](https://control-toolbox.org/OptimalControlProblems.jl).
-
-## Partners and Fundings
-
-<div class="partners">
-    <div class="logo"><a href="https://www.univ-toulouse.fr"><img id="partner" align="left" src="assets/img/logo-univ-toulouse.png" /></a></div>
-    <div class="logo"><a href="https://www.cimi.univ-toulouse.fr/en"><img id="partner" align="left" src="assets/img/logo-cimi.png" /></a></div>
-    <div class="logo"><a href="https://www.irit.fr"><img id="partner" align="left" src="assets/img/logo-irit.png" /></a></div>
-    <div class="logo"><a href="https://www.cnrs.fr"><img id="partner" align="left" src="assets/img/logo-cnrs.svg" /></a></div>
-    <div class="logo"><a href="https://math.univ-cotedazur.fr"><img id="partner" align="left" src="assets/img/logo-ljad.jpeg" /></a></div>
-    <div class="logo"><a href="https://www.inria.fr"><img id="partner" align="left" src="assets/img/inria.svg" /></a></div>
-    <div class="logo"><a href="https://www.univ-cotedazur.fr"><img id="partner" align="left" src="assets/img/Logo-univ-nice-cote-dazur.svg" /></a></div>
-    <div class="logo"><a href="https://www.uchicago.edu"><img id="partner" align="left" src="assets/img/logo-uchicago.svg" alt="The University of Chicago" /></a></div>
-    <div class="logo"><a href="https://www.anl.gov"><img id="partner" align="left" src="assets/img/logo-argonne.svg" alt="Argonne National Laboratory" /></a></div>
-    <div class="logo"><a href="https://jlesc.github.io"><img id="partner" align="left" src="assets/img/logo-jlesc.jpg" alt="JLESC, Joint Laboratory for Extreme Scale Computing" /></a></div>
-    <div class="logo"><a href="https://anr.fr"><img id="funding" align="left" src="assets/img/anr-logo.jpg" /></a></div>
-    <div class="logo"><a href="https://pde-ai.math.cnrs.fr"><img id="funding" align="left" src="assets/img/fr2030ia.png" /></a></div>
-</div>
-
-## Legacy
-
-The control-toolbox ecosystem is a sequel to previous developments, notably Bocop (direct methods) and [Hampath](https://gitlab.inria.fr/ct/hampath/-/blob/master/README.md) (indirect methods). See also the [ct gallery](https://ct.gitlabpages.inria.fr/gallery), a gallery of examples.
+- `docs/index.md`: home page.
+- `docs/contributors.md`, `docs/citations.md`: generated daily by the workflows in `.github/workflows` (scripts in `scripts/`); do not edit by hand.
+- `docs/public/assets/`: static files served at `/assets/` and shared by the documentation of every package (banner CSS/JS, logos). Do not move them.
+- Deployment: `.github/workflows/deploy.yml` (GitHub Pages, source "GitHub Actions").

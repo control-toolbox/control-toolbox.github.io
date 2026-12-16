@@ -1,10 +1,6 @@
 ---
-layout: default
 title: Citations
-permalink: /citations/
 ---
-
-<link rel="stylesheet" href="/assets/css/citations.css">
 
 <div class="citations-page">
 

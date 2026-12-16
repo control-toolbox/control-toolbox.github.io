@@ -1,0 +1,561 @@
+/* Contributors Page Styles */
+
+.contributors-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+    color: #213547;
+    line-height: 1.7;
+}
+
+.contributors-header {
+    margin-bottom: 2rem;
+}
+
+.contributors-header h1 {
+    margin-bottom: 0.5rem;
+    color: #003d4d;
+    font-size: 2rem;
+    line-height: 1.25;
+}
+
+.contributors-header .subtitle,
+.contributors-header .last-update,
+.generated-note {
+    color: #64748b;
+}
+
+.contributors-header .subtitle {
+    margin-bottom: 0.5rem;
+}
+
+.contributors-header .last-update,
+.generated-note {
+    font-size: 0.9rem;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 0 0 2.5rem;
+    padding: 1rem 0;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.summary div {
+    padding: 0 1rem;
+    border-right: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.summary div:last-child {
+    border-right: 0;
+}
+
+.summary dt {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.summary dd {
+    margin: 0.25rem 0 0;
+    color: #003d4d;
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.contributors-section {
+    margin-bottom: 2.5rem;
+}
+
+.contributors-section h2 {
+    margin-bottom: 1rem;
+    color: #005f73;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.contributors-section h3 {
+    margin: 1.5rem 0 0.5rem;
+    color: #0096a0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.contributors-list {
+    margin: 0;
+    padding-left: 1.5rem;
+    columns: 2;
+    column-gap: 3rem;
+}
+
+.contributors-list li {
+    margin-bottom: 0.4rem;
+    break-inside: avoid;
+}
+
+.contributors-list a,
+.repo-list a {
+    color: #007fa2;
+    text-decoration: none;
+}
+
+.contributors-list a:hover,
+.repo-list a:hover {
+    color: #005f73;
+    text-decoration: underline;
+}
+
+.repo-list ul {
+    margin: 0 0 1rem;
+    padding-left: 1.5rem;
+}
+
+.repo-list li {
+    margin-bottom: 0.3rem;
+}
+
+.generated-note {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.dark .contributors-page {
+    color: #cbd5e1;
+}
+
+.dark .contributors-header h1,
+.dark .summary dd {
+    color: #4db8ff;
+}
+
+.dark .contributors-section h2 {
+    color: #5ec9d6;
+}
+
+.dark .contributors-section h3 {
+    color: #7dd3e0;
+}
+
+.dark .contributors-header .subtitle,
+.dark .contributors-header .last-update,
+.dark .summary dt,
+.dark .generated-note {
+    color: #94a3b8;
+}
+
+.dark .summary,
+.dark .summary div,
+.dark .generated-note {
+    border-color: #334155;
+}
+
+.dark .contributors-list a,
+.dark .repo-list a {
+    color: #5ec9d6;
+}
+
+.dark .contributors-list a:hover,
+.dark .repo-list a:hover {
+    color: #7dd3e0;
+}
+
+@media (max-width: 600px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    .summary div {
+        padding: 0.5rem 0;
+        border-right: 0;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    .summary div:last-child {
+        border-bottom: 0;
+    }
+
+    .contributors-list {
+        columns: 1;
+    }
+
+    .dark .summary div {
+        border-bottom-color: #334155;
+    }
+}
+
+/* Citations Page Styles */
+
+.citations-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+    color: #213547;
+    line-height: 1.7;
+}
+
+.citations-header {
+    margin-bottom: 2rem;
+}
+
+.citations-header h1 {
+    margin-bottom: 0.5rem;
+    color: #003d4d;
+    font-size: 2rem;
+    line-height: 1.25;
+}
+
+.citations-header .subtitle,
+.citations-header .last-update,
+.generated-note {
+    color: #64748b;
+}
+
+.citations-header .subtitle {
+    margin-bottom: 0.5rem;
+}
+
+.citations-header .last-update,
+.generated-note {
+    font-size: 0.9rem;
+}
+
+.citations-section {
+    margin-bottom: 2.5rem;
+}
+
+.citations-section h2 {
+    margin-bottom: 1rem;
+    color: #005f73;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.citations-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.citation-item {
+    position: relative;
+    padding: 1rem 1.25rem;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-left: 3px solid #007fa2;
+    border-radius: 4px;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.citation-item:hover {
+    transform: scale(1.01);
+    border-color: #005f73;
+    border-left-color: #005f73;
+    background: #f8fafc;
+}
+
+.citation-title {
+    margin: 0 0 0.5rem !important;
+    color: #005f73;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.citation-title a,
+.citation-link a,
+.citation-alt a {
+    color: #007fa2;
+    text-decoration: none;
+}
+
+.citation-title a::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+}
+
+.citation-alt,
+.citation-alt a,
+.citation-meta a {
+    position: relative;
+    z-index: 1;
+}
+
+.citation-title a:hover,
+.citation-link a:hover,
+.citation-alt a:hover {
+    color: #005f73;
+    text-decoration: none;
+}
+
+.citation-authors {
+    margin: 0 0 0.5rem;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+.citation-meta {
+    margin: 0 0 0.5rem;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.citation-meta a {
+    color: #007fa2;
+    text-decoration: none;
+}
+
+.citation-meta a:hover {
+    color: #005f73;
+}
+
+.citations-count {
+    color: #64748b;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.citation-tags {
+    margin: 0.5rem 0 0;
+    color: #64748b;
+    font-size: 0.8rem;
+}
+
+.citation-tag {
+    display: inline-block;
+    margin-left: 0.35rem;
+    padding: 0 0.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 999px;
+    line-height: 1.6;
+}
+
+.info-box p.cite-as {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.info-box ul {
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+}
+
+.info-box li {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+}
+
+.info-box a {
+    color: #007fa2;
+    word-break: break-all;
+}
+
+.citation-snippet {
+    margin: 0;
+    color: #475569;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.citation-alt {
+    margin: 0.5rem 0 0;
+    color: #64748b;
+    font-size: 0.85rem;
+}
+
+.info-box {
+    margin: 1.5rem 0;
+    padding: 0.75rem 1rem;
+    border-left: 3px solid #007fa2;
+    color: #475569;
+    background: #f8fafc;
+}
+
+.info-box p {
+    margin: 0;
+}
+
+.generated-note {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.dark .citations-page {
+    color: #cbd5e1;
+}
+
+.dark .citations-header h1 {
+    color: #4db8ff;
+}
+
+.dark .citations-section h2,
+.dark .citation-title {
+    color: #5ec9d6;
+}
+
+.dark .citations-header .subtitle,
+.dark .citations-header .last-update,
+.dark .citation-authors,
+.dark .citation-alt,
+.dark .generated-note {
+    color: #94a3b8;
+}
+
+.dark .generated-note,
+.dark .citation-item {
+    border-color: #334155;
+}
+
+.dark .citation-item {
+    background: #0f172a;
+    border-left-color: #5ec9d6;
+}
+
+.dark .citation-snippet,
+.dark .info-box {
+    color: #cbd5e1;
+}
+
+.dark .citation-title a,
+.dark .citation-link a,
+.dark .citation-alt a {
+    color: #5ec9d6;
+}
+
+.dark .citation-title a:hover,
+.dark .citation-link a:hover,
+.dark .citation-alt a:hover {
+    color: #7dd3e0;
+}
+
+.dark .info-box {
+    background: #172033;
+    border-left-color: #5ec9d6;
+}
+
+.dark .citation-meta,
+.dark .citations-count,
+.dark .citation-tags {
+    color: #94a3b8;
+}
+
+.dark .citation-tag {
+    border-color: #475569;
+}
+
+.dark .citation-meta a,
+.dark .info-box a {
+    color: #5ec9d6;
+}
+
+/* ─── Home page ─────────────────────────────────────────────────────────── */
+
+.ct-about {
+    max-width: 960px;
+    margin: 3rem auto 0;
+    padding: 0 1.5rem 3rem;
+    line-height: 1.7;
+}
+
+.ct-about .partners {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem 2rem;
+}
+
+
+/* Packages (home page) */
+.ct-about .packages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.ct-about .package {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--vp-c-divider);
+    border-radius: 8px;
+    background: var(--vp-c-bg-soft);
+}
+
+.ct-about .package .package-logo {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 0.75rem;
+}
+
+.ct-about .package h3 { margin-top: 0; }
+.ct-about .package .package-links { display: flex; gap: 1.25rem; margin-top: auto; }
+.ct-about .packages-credit { color: var(--vp-c-text-2); font-size: 0.8rem; }
+
+.ct-about .partners img#partner,
+.ct-about .partners img#funding {
+    height: 56px;
+    width: auto;
+    object-fit: contain;
+    background: #fff;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.ct-about .partners img[src$="logo-uchicago.svg"],
+.ct-about .partners img[src$="logo-argonne.svg"],
+.ct-about .partners img[src$="logo-jlesc.jpg"] {
+    height: 44px;
+}
+
+/* vitepress-documentation.css forces `a img` to display: inline, which defeats
+   the light/dark logo switch of VitePress. */
+.dark .VPImage.light,
+html:not(.dark) .VPImage.dark {
+    display: none !important;
+}
+
+/* Hero: text 80 %, logo 20 % (VitePress default is 50/50) */
+@media (min-width: 960px) {
+    .VPHero.has-image .container {
+        text-align: left;
+    }
+    .VPHero.has-image .main {
+        flex: 4 1 0 !important;
+        max-width: none !important;
+    }
+    .VPHero.has-image .name,
+    .VPHero.has-image .text,
+    .VPHero.has-image .tagline {
+        max-width: none !important;
+    }
+    .VPHero .image {
+        flex: 1 1 0 !important;
+        min-width: 0;
+    }
+    .VPHero .image-container {
+        width: 100%;
+        height: auto;
+        transform: none;
+    }
+    .VPHero .image-container .image-src {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: 200px;
+        max-height: none;
+        margin: 0 auto;
+    }
+}

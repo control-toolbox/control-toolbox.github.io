@@ -88,11 +88,11 @@ if python3 "$SCRIPT_DIR/generate_citations_page.py" "$@"; then
     echo -e "${GREEN}✅ Page generated successfully!${NC}"
     echo -e "${GREEN}========================================${NC}"
     echo ""
-    echo -e "${BLUE}Files updated:${NC} $PROJECT_ROOT/about/citations.md, $SCRIPT_DIR/citations_db.json"
+    echo -e "${BLUE}Files updated:${NC} $PROJECT_ROOT/docs/citations.md, $SCRIPT_DIR/citations_db.json"
     echo ""
     echo -e "${YELLOW}Next steps:${NC}"
     echo -e "  1. Check the page content"
-    echo -e "  2. Test locally with Jekyll: ${BLUE}bundle exec jekyll serve${NC}"
+    echo -e "  2. Test locally: ${BLUE}npm run dev${NC}"
     echo -e "  3. Commit and push changes"
     echo ""
 else
