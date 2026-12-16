@@ -284,6 +284,14 @@
     text-decoration: none;
 }
 
+/* The ::after of the title link covers the card and makes it clickable; the link has
+   the class no-icon, otherwise VitePress draws its external link icon on this ::after
+   and shrinks it to 11px. */
+/* VitePress makes headings position: relative, which would confine the ::after to the title */
+.vp-doc .citation-title {
+    position: static;
+}
+
 .citation-title a::after {
     position: absolute;
     inset: 0;
@@ -363,7 +371,7 @@
 
 .info-box a {
     color: #007fa2;
-    word-break: break-all;
+    overflow-wrap: anywhere; /* break a long link only when it does not fit */
 }
 
 .citation-snippet {

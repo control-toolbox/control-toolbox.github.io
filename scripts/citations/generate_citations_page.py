@@ -388,7 +388,7 @@ def render_entry(f, e: Dict, refs_by_key: Dict[str, Dict]):
     url = primary_url(e)
     title = esc(e["title"])
     if url:
-        f.write(f'<h3 class="citation-title"><a href="{esc(url)}" target="_blank" rel="noopener">{title}</a></h3>\n')
+        f.write(f'<h3 class="citation-title"><a class="no-icon" href="{esc(url)}" target="_blank" rel="noopener">{title}</a></h3>\n')
     else:
         f.write(f'<h3 class="citation-title">{title}</h3>\n')
 
@@ -415,7 +415,8 @@ def render_entry(f, e: Dict, refs_by_key: Dict[str, Dict]):
     if abstract:
         f.write(f'<p class="citation-snippet">{esc(abstract)}</p>\n')
 
-    cites = [refs_by_key[k]["label"] for k in e.get("cites", []) if k in refs_by_key]
+    # tags in the order of the references in config.yml
+    cites = [r["label"] for k, r in refs_by_key.items() if k in e.get("cites", [])]
     if cites:
         tags = "".join(f'<span class="citation-tag">{esc(c)}</span>' for c in cites)
         f.write(f'<p class="citation-tags">Cites: {tags}</p>\n')
@@ -435,36 +436,29 @@ def generate_page(entries: List[Dict], config: Dict, output_file: str):
         years.append("Undated")
 
     with open(output_file, "w", encoding="utf-8") as f:
-        f.write("---\ntitle: Citations\naside: false\npageClass: ct-wide-page\n---\n\n")
+        # The menu "On this page" on the right lists the years: the h2, which need an id.
+        f.write("---\ntitle: Citations\npageClass: ct-wide-page\n---\n\n")
         f.write('<div class="citations-page">\n\n')
 
         f.write('<div class="citations-header">\n<h1>Citations</h1>\n')
-        f.write(f'<p class="subtitle">{len(entries)} works citing OptimalControl.jl</p>\n')
+        names = [pkg["name"] for pkg in config.get("packages") or []]
+        f.write(f'<p class="subtitle">{len(entries)} works citing {esc(" or ".join(names))}</p>\n')
         f.write(f'<p class="last-update">Last updated: {now.strftime("%B %d, %Y")}</p>\n')
         f.write("</div>\n\n")
 
-        cite_as = config.get("cite_as") or [r["key"] for r in refs]
-        to_cite = [refs_by_key[k] for k in cite_as if k in refs_by_key]
-
-        def ref_html(r):
-            return (f'{esc(clean_text(r["citation"]))} '
-                    f'<a href="https://doi.org/{esc(r["doi"])}" target="_blank" rel="noopener">doi.org/{esc(r["doi"])}</a>')
-
+        # "To cite" box: a link to the citing section of each documentation (reference
+        # and BibTeX entry, kept up to date there). Same site: same tab.
+        links = " · ".join(f'<a href="{esc(pkg["cite"])}">{esc(pkg["name"])}</a>'
+                           for pkg in config.get("packages") or [])
         f.write('<div class="info-box">\n')
-        if len(to_cite) == 1:
-            f.write('<p>To cite OptimalControl.jl, please use:</p>\n')
-            f.write(f'<p class="cite-as">{ref_html(to_cite[0])}</p>\n')
-        else:
-            f.write('<p>To cite OptimalControl.jl, please use one of the following references:</p>\n<ul>\n')
-            for r in to_cite:
-                f.write(f"<li>{ref_html(r)}</li>\n")
-            f.write("</ul>\n")
+        f.write('<p>To cite the packages, see the reference and the BibTeX entry given in '
+                f'their documentation: {links}.</p>\n')
         f.write("</div>\n\n")
 
         for y in years:
             items = sorted(by_year[y], key=lambda e: normalize_title(e["title"]))
             f.write('<div class="citations-section">\n')
-            f.write(f'<h2>{esc(y)} <span class="citations-count">({len(items)})</span></h2>\n')
+            f.write(f'<h2 id="year-{esc(str(y).lower())}">{esc(y)} <span class="citations-count">({len(items)})</span></h2>\n')
             f.write('<div class="citations-list">\n')
             for e in items:
                 render_entry(f, e, refs_by_key)

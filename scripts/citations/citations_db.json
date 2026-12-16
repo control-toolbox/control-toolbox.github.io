@@ -82,6 +82,28 @@
     "first_seen": "2026-10-19"
   },
   {
+    "title": "CorleoneGame: A library of biological dynamic games with a companion Julia solver",
+    "authors": [
+      "Sebastian Säger",
+      "Christoph Plate",
+      "Julius Martensen",
+      "Frank W. Ohl"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2610.06307",
+    "arxiv": "2610.06307",
+    "url": "https://arxiv.org/abs/2610.06307",
+    "abstract": "Biological agents, from regulatory modules and microbial strains to organisms and populations, act on a common environment while each responds to its own costs, benefits, and limits. A dynamic game makes such interactions explicit by assigning who controls which decision, what each participant values, and which restrictions constrain unilateral deviations. We present a library of 25 biological dynamic games with 2 to 10 players spanning molecular, cellular, organismal, and population scales and competitive, antagonistic, mutualistic, and regulatory interactions. Instances cover single seasons, cycles that return to their initial state, or episodic tasks; seven include duration choice and some players' feasible sets are coupled. For each game we provide biological motivation, an executable Julia specification with player-owned controls, objectives and restrictions, a parameter instance, and a reference open-loop generalized Nash equilibrium candidate with interpreted trajectories. The solver CorleoneGame.jl computes candidates by sequential optimal-control best responses and audits them for feasibility and profitable unilateral deviations on a coarse and a refined control grid. All 25 reference computations satisfy the audit tolerances on both grids. Using a plant--herbivore game as a running example, we show how an executable specification yields an audited reference candidate that qualitatively reproduces a published prediction, how biological hypotheses become instance variants with different candidates, and how the candidates generate synthetic data for inverse games.",
+    "cites": [
+      "ocp-software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-16"
+  },
+  {
     "title": "Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia",
     "authors": [
       "Carl Julius Martensen",
@@ -252,6 +274,7 @@
     "url": "https://doi.org/10.21105/joss.10630",
     "abstract": "OptimalControl.jl (Caillau et al., 2026b) is a Julia (Bezanson et al., 2017) package for modeling and solving optimal control problems governed by ordinary differential equations (ODEs). As the core of the control-toolbox ecosystem, it provides a unified framework that supports both direct and indirect solution methods with applications spanning aerospace, medical imaging, epidemiology, and quantum control.",
     "cites": [
+      "ocp-software",
       "software"
     ],
     "sources": [
@@ -416,6 +439,7 @@
     "url": "http://arxiv.org/abs/2510.03932",
     "abstract": "We present a fully Julia-based, GPU-accelerated workflow for solving large-scale sparse nonlinear optimal control problems. Continuous-time dynamics are modeled and then discretized via direct transcription with \\texttt{OptimalControl.jl} into structured sparse nonlinear programs. These programs are compiled into GPU kernels using \\texttt{ExaModels.jl}, leveraging SIMD parallelism for fast evaluation of objectives, constraints, gradients, Jacobians and Hessians. The resulting sparse problems are solved entirely on GPU using the interior-point solver \\texttt{MadNLP.jl} and the GPU sparse linear solver cuDSS, yielding significant speed-ups over CPU-based approaches.",
     "cites": [
+      "ocp-software",
       "software"
     ],
     "sources": [
