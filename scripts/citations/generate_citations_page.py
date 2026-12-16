@@ -5,7 +5,7 @@ Generate the citations page of the control-toolbox site.
 Works citing the references listed in `config.yml` are collected from open
 bibliographic APIs (OpenAlex and Semantic Scholar), merged with the works
 already known in `citations_db.json` (the list only grows), and rendered to
-`about/citations.md`.
+`docs/citations.md`.
 
 Environment variables (optional):
   OPENALEX_API_KEY            raises the OpenAlex daily budget
@@ -435,8 +435,7 @@ def generate_page(entries: List[Dict], config: Dict, output_file: str):
         years.append("Undated")
 
     with open(output_file, "w", encoding="utf-8") as f:
-        f.write("---\nlayout: default\ntitle: Citations\npermalink: /citations/\n---\n\n")
-        f.write('<link rel="stylesheet" href="/assets/css/citations.css">\n\n')
+        f.write("---\ntitle: Citations\n---\n\n")
         f.write('<div class="citations-page">\n\n')
 
         f.write('<div class="citations-header">\n<h1>Citations</h1>\n')
@@ -490,7 +489,7 @@ def main():
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--config", default=os.path.join(SCRIPT_DIR, "config.yml"))
     parser.add_argument("--db", default=os.path.join(SCRIPT_DIR, "citations_db.json"))
-    parser.add_argument("--output", default=os.path.join(PROJECT_ROOT, "about", "citations.md"))
+    parser.add_argument("--output", default=os.path.join(PROJECT_ROOT, "docs", "citations.md"))
     parser.add_argument("--offline", action="store_true",
                         help="do not query the APIs, only re-render the page from the database")
     args = parser.parse_args()

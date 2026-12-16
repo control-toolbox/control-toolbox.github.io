@@ -444,9 +444,9 @@ def generate_markdown_report(contributors: Dict[str, int], packages: List[Tuple[
 
 def generate_web_page(contributors: Dict[str, int], packages: List[Tuple[str, str]], 
                      exclude_bots: bool, exclude_names: List[str], 
-                     output_file: str = "about/contributors.md"):
+                     output_file: str = "docs/contributors.md"):
     """
-    Generate a Markdown web page with Jekyll front matter for the control-toolbox site
+    Generate a Markdown web page with VitePress front matter for the control-toolbox site
     
     Args:
         contributors: Dictionary {contributor_name: total_contributions}
@@ -465,15 +465,10 @@ def generate_web_page(contributors: Dict[str, int], packages: List[Tuple[str, st
     total_contributions = sum(contrib for _, contrib in sorted_contributors)
     
     with open(output_file, 'w', encoding='utf-8') as f:
-        # Front matter Jekyll
+        # Front matter VitePress
         f.write("---\n")
-        f.write("layout: default\n")
         f.write("title: Contributors\n")
-        f.write("permalink: /contributors/\n")
         f.write("---\n\n")
-        
-        # Custom CSS link
-        f.write('<link rel="stylesheet" href="/assets/css/contributors.css">\n\n')
         
         # Main container
         f.write('<div class="contributors-page">\n\n')
@@ -618,7 +613,7 @@ Usage examples:
     parser.add_argument(
         '--web',
         action='store_true',
-        help='Generate a web page for the control-toolbox site (about/contributors.md)'
+        help='Generate a web page for the control-toolbox site (docs/contributors.md)'
     )
     
     parser.add_argument(
@@ -672,7 +667,7 @@ Usage examples:
     exclude_bots = not args.include_bots
     
     # List of contributors to exclude
-    exclude_names = []
+    exclude_names = ["actions-user"]
     if args.exclude:
         exclude_names = [name.strip() for name in args.exclude.split(',')]
     
@@ -706,7 +701,7 @@ Usage examples:
         # Get project root directory (2 levels above the script)
         script_dir = os.path.dirname(os.path.abspath(__file__))
         project_root = os.path.dirname(os.path.dirname(script_dir))
-        web_output = os.path.join(project_root, 'about', 'contributors.md')
+        web_output = os.path.join(project_root, 'docs', 'contributors.md')
         generate_web_page(contributors, packages, exclude_bots, exclude_names, web_output)
     
     # Generate the Markdown report

@@ -1,10 +1,6 @@
 ---
-layout: default
 title: Contributors
-permalink: /contributors/
 ---
-
-<link rel="stylesheet" href="/assets/css/contributors.css">
 
 <div class="contributors-page">
 
@@ -18,7 +14,7 @@ permalink: /contributors/
 <div><dt>Repositories</dt>
 <dd>26</dd></div>
 <div><dt>Contributors</dt>
-<dd>37</dd></div>
+<dd>36</dd></div>
 <div><dt>Total commits</dt>
 <dd>13,077</dd></div>
 </dl>
@@ -37,7 +33,6 @@ permalink: /contributors/
 <li><a href="https://github.com/agustinyabo">agustinyabo</a></li>
 <li><a href="https://github.com/claude">claude</a></li>
 <li><a href="https://github.com/antoinepichon03">antoinepichon03</a></li>
-<li><a href="https://github.com/actions-user">actions-user</a></li>
 <li><a href="https://github.com/HediChennoufi">HediChennoufi</a></li>
 <li><a href="https://github.com/Yassin-Moukan">Yassin-Moukan</a></li>
 <li><a href="https://github.com/remydutto-ctrl">remydutto-ctrl</a></li>

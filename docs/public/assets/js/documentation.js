@@ -10,7 +10,7 @@ function topbarInjector() {
         <div class="hidden-on-mobile" id="nav-items" style="width: inherit;">
         <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControl.jl">Documentation</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>
-        <a class="nav-link nav-item" href="https://control-toolbox.org/applications/">Applications</a>
+        <a class="nav-link nav-item" href="https://control-toolbox.org/Applications.jl">Applications</a>
         <a class="nav-link nav-item" href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>
         <div class="nav-dropdown">
             <button class="nav-item dropdown-label ">Citing</button>

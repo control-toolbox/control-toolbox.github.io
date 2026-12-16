@@ -15,7 +15,7 @@
             '<div class="ct-links" id="ct-links">' +
                 '<a href="https://control-toolbox.org/OptimalControl.jl">Documentation</a>' +
                 '<a href="https://control-toolbox.org/Tutorials.jl">Tutorials</a>' +
-                '<a href="https://control-toolbox.org/applications/">Applications</a>' +
+                '<a href="https://control-toolbox.org/Applications.jl">Applications</a>' +
                 '<a href="https://control-toolbox.org/OptimalControlProblems.jl">Problems</a>' +
                 '<a href="https://github.com/control-toolbox">GitHub</a>' +
                 '<a href="https://control-toolbox.org/contributors/">Contributors</a>' +

@@ -51,12 +51,12 @@ jobs:
       
       - name: 📊 Check if file was generated
         run: |
-          if [ -f "about/citations.md" ]; then
+          if [ -f "docs/citations.md" ]; then
             echo "✅ Citations page exists"
-            echo "📄 File size: $(stat -f%z about/citations.md 2>/dev/null || stat -c%s about/citations.md 2>/dev/null) bytes"
+            echo "📄 File size: $(stat -f%z docs/citations.md 2>/dev/null || stat -c%s docs/citations.md 2>/dev/null) bytes"
             echo ""
             echo "📋 First 10 lines:"
-            head -n 10 about/citations.md
+            head -n 10 docs/citations.md
           else
             echo "❌ Citations page not found!"
             exit 1
@@ -76,7 +76,7 @@ jobs:
           
           echo ""
           echo "📚 Adding citations page..."
-          git add about/citations.md scripts/citations/citations_db.json
+          git add docs/citations.md scripts/citations/citations_db.json
           
           # Check if there are changes to commit
           if git diff --cached --quiet; then
@@ -115,9 +115,9 @@ jobs:
           echo "=========================================="
           echo ""
           
-          if [ -f "about/citations.md" ]; then
+          if [ -f "docs/citations.md" ]; then
             echo "✅ Citations page: Generated"
-            echo "📁 Location: about/citations.md"
+            echo "📁 Location: docs/citations.md"
             echo "🌐 URL: https://control-toolbox.org/citations/"
           else
             echo "❌ Citations page: Failed to generate"
