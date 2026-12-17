@@ -480,3 +480,5 @@ mjx-container[display="true"] {
 @media (min-width: 1440px) {
     .VPNavBar.has-sidebar .container > .title {
         padding-left: max(16px, calc((100% - (var(--vp-layout-max-width) - 64px)) / 2)) !important;
+    }
+}
