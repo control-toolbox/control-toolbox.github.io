@@ -401,3 +401,21 @@ mjx-container[display="true"] {
 .dark .VPHero .image-container:has(.image-src.dark:not([src*="/assets/img/ct-logo"])) .image-src.light {
     display: block !important;
 }
+
+/* ─── Long site names ────────────────────────────────────────────────────── */
+
+/*
+ * Beside a sidebar, VitePress keeps the site name of the navbar on one line: a long one
+ * ("Magnetic Resonance Imaging") runs over the sidebar toggle button. Let it wrap, and
+ * break inside a word only when the word alone does not fit. The logo keeps its size.
+ */
+@media (min-width: 960px) {
+    .VPNavBar.has-sidebar .VPNavBarTitle .title {
+        white-space: normal;
+        overflow-wrap: anywhere;
+        line-height: 1.25;
+    }
+    .VPNavBarTitle .logo {
+        flex-shrink: 0;
+    }
+}
