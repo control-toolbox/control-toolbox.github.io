@@ -412,6 +412,16 @@ mjx-container[display="true"] {
     --vp-nav-logo-height: 48px;
 }
 
+@media (max-width: 959px) {
+    .VPNavBar .title .logo {
+        width: 48px !important;
+        height: 48px !important;
+        max-width: 48px !important;
+        max-height: 48px !important;
+        object-fit: contain;
+    }
+}
+
 @media (min-width: 960px) {
     html:has(.VPNavBar.has-sidebar) {
         --vp-nav-height: 120px;
