@@ -9,7 +9,7 @@ pageClass: ct-wide-page
 <div class="contributors-header">
 <h1>Contributors</h1>
 <p class="subtitle">Contributors to the control-toolbox ecosystem</p>
-<p class="last-update">Last updated: December 16, 2026 at 10:13 (France)</p>
+<p class="last-update">Last updated: December 17, 2026 at 02:13 (France)</p>
 </div>
 
 <dl class="summary">
@@ -18,7 +18,7 @@ pageClass: ct-wide-page
 <div><dt>Contributors</dt>
 <dd>36</dd></div>
 <div><dt>Total commits</dt>
-<dd>13,803</dd></div>
+<dd>13,838</dd></div>
 </dl>
 
 <div class="contributors-section">
@@ -33,8 +33,8 @@ pageClass: ct-wide-page
 <li><a href="https://github.com/gergaud" target="_blank" rel="noopener">gergaud</a></li>
 <li><a href="https://github.com/AmielMetier" target="_blank" rel="noopener">AmielMetier</a></li>
 <li><a href="https://github.com/agustinyabo" target="_blank" rel="noopener">agustinyabo</a></li>
-<li><a href="https://github.com/claude" target="_blank" rel="noopener">claude</a></li>
 <li><a href="https://github.com/antoinepichon03" target="_blank" rel="noopener">antoinepichon03</a></li>
+<li><a href="https://github.com/claude" target="_blank" rel="noopener">claude</a></li>
 <li><a href="https://github.com/HediChennoufi" target="_blank" rel="noopener">HediChennoufi</a></li>
 <li><a href="https://github.com/Yassin-Moukan" target="_blank" rel="noopener">Yassin-Moukan</a></li>
 <li><a href="https://github.com/remydutto" target="_blank" rel="noopener">remydutto</a></li>
