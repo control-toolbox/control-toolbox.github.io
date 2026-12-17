@@ -424,3 +424,59 @@ mjx-container[display="true"] {
         flex-shrink: 0;
     }
 }
+
+/* ─── Site title (logo + name) at the top of the sidebar ─────────────────────
+   Below 960px the sidebar is folded: logo (48x48) and name sit side by side in the
+   64px navbar.
+   From 960px the title is a block above the sidebar: logo on top, name below, centred,
+   on one line when it fits (otherwise it wraps, see "Long site names" above). The
+   navbar keeps its 64px (search, links); only the title block is taller: it hangs below
+   the navbar, over the top of the sidebar, and the sidebar menu starts below it. */
+:root {
+    --ct-sidebar-title-height: 136px;
+}
+
+@media (max-width: 959px) {
+    .VPNavBar .title .logo {
+        width: 48px !important;
+        height: 48px !important;
+        max-width: 48px !important;
+        max-height: 48px !important;
+        object-fit: contain;
+    }
+}
+
+@media (min-width: 960px) {
+    .VPNavBar.has-sidebar .container > .title {
+        height: var(--ct-sidebar-title-height) !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+        background-color: var(--vp-sidebar-bg-color) !important;
+    }
+
+    .VPNavBar.has-sidebar .title a.title {
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        height: var(--ct-sidebar-title-height);
+        padding: 0;
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .VPNavBar.has-sidebar .title a.title .logo {
+        margin-right: 0 !important;
+        width: auto;
+        height: 64px;
+    }
+
+    .VPSidebar {
+        padding-top: var(--ct-sidebar-title-height) !important;
+    }
+}
+
+/* From 1440px the title block also covers the left margin of the page: keep the
+   VitePress left padding so the logo stays centred over the menu. */
+@media (min-width: 1440px) {
+    .VPNavBar.has-sidebar .container > .title {
+        padding-left: max(16px, calc((100% - (var(--vp-layout-max-width) - 64px)) / 2)) !important;
