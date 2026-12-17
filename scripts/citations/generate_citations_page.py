@@ -81,8 +81,9 @@ def normalize_hal(hal: Optional[str]) -> Optional[str]:
 
 def hal_from_url(url: Optional[str]) -> Optional[str]:
     """The HAL id of a landing page on a HAL portal, if any."""
-    m = re.match(r"https?://[^/]*(hal|archives-ouvertes)[^/]*/(.*)", url or "")
-    return normalize_hal(m.group(2)) if m else None
+    m = re.match(r"https?://(?:[a-z0-9-]+\.)*(?:hal\.science|hal\.archives-ouvertes\.fr"
+                 r"|hal\.[a-z0-9.-]+\.fr)/([a-z]+-\d{8})(?:v\d+)?(?:[/?#]|$)", (url or "").lower())
+    return m.group(1) if m else None
 
 
 def arxiv_from_doi(doi: Optional[str]) -> Optional[str]:
@@ -346,8 +347,14 @@ MENTION_SOURCES = {
 
 def doi_exists(session: requests.Session, doi: str) -> bool:
     """True if the DOI is registered (any agency: Crossref, DataCite, ...)."""
-    r = http_get(session, f"https://doi.org/api/handles/{quote(doi, safe='/')}")
-    return r is not None and r.json().get("responseCode") == 1
+    url = f"https://doi.org/api/handles/{quote(doi, safe='/')}"
+    r = http_get(session, url)
+    if r is None:
+        return False
+    try:
+        return r.json().get("responseCode") == 1
+    except ValueError:
+        raise SourceError(f"{url}: answer is not JSON")
 
 
 # --------------------------------------------------------------------------
@@ -371,24 +378,41 @@ def identity_keys(entry: Dict) -> List[str]:
     return keys
 
 
+ROMAN = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"}
+
+
+def title_markers(title: str) -> set:
+    """Numbers and roman numerals of a title ('Part II', 'Volume 2')."""
+    return {t for t in re.findall(r"[a-z0-9]+", (title or "").lower())
+            if t.isdigit() or t in ROMAN}
+
+
 def same_work_fuzzy(a: Dict, b: Dict) -> bool:
     """Same first author, years at most one apart, close titles.
 
     Collapses a preprint into its published version, whose title often changes
-    slightly. Two records with different DOIs that are both published (not
-    preprints) are never merged."""
+    slightly. Never merges two records with different ids of the same kind
+    (arXiv, HAL), two different DOIs unless exactly one is a preprint DOI, nor
+    titles that differ by a number ('Part I' and 'Part II')."""
     if not (a.get("authors") and b.get("authors") and a.get("year") and b.get("year")):
         return False
     if abs(int(a["year"]) - int(b["year"])) > 1:
         return False
-    if last_name(a["authors"][0]) != last_name(b["authors"][0]):
+    la, lb = last_name(a["authors"][0]), last_name(b["authors"][0])
+    if not la or la != lb:
         return False
+    for k in ("arxiv", "hal"):
+        if a.get(k) and b.get(k) and a[k] != b[k]:
+            return False
     da, db_ = a.get("doi"), b.get("doi")
-    if da and db_ and da != db_ and not is_preprint_doi(da) and not is_preprint_doi(db_):
+    if da and db_ and da != db_ and is_preprint_doi(da) == is_preprint_doi(db_):
         return False
-    ratio = difflib.SequenceMatcher(None, normalize_title(a.get("title")),
-                                    normalize_title(b.get("title"))).ratio()
-    return ratio >= FUZZY_TITLE_RATIO
+    ta, tb = normalize_title(a.get("title")), normalize_title(b.get("title"))
+    if len(ta) < 20 or len(tb) < 20:
+        return False
+    if title_markers(a.get("title")) != title_markers(b.get("title")):
+        return False
+    return difflib.SequenceMatcher(None, ta, tb).ratio() >= FUZZY_TITLE_RATIO
 
 
 def merge_into(target: Dict, new: Dict, source: Optional[str], ref_key: Optional[str]):
@@ -637,9 +661,15 @@ def verify_dois(session: requests.Session, entries: List[Dict]) -> int:
     return invalid
 
 
+def doi_verified(e: Dict) -> bool:
+    return bool(e.get("doi")) and e.get("doi_checked") == e["doi"] and not e.get("doi_invalid")
+
+
 def shown_doi(e: Dict) -> Optional[str]:
-    """The DOI to display: registered and not an arXiv DOI."""
-    if e.get("doi") and not e.get("doi_invalid") and not arxiv_from_doi(e["doi"]):
+    """The DOI to display: checked to be registered, and not an arXiv DOI.
+    An unchecked DOI (offline run, doi.org unreachable) waits for the next
+    online run."""
+    if doi_verified(e) and not arxiv_from_doi(e["doi"]):
         return e["doi"]
     return None
 
@@ -668,8 +698,8 @@ def primary_url(e: Dict) -> str:
     if e.get("hal"):
         return "https://hal.science/" + e["hal"]
     url = e.get("url") or ""
-    if e.get("doi_invalid") and e.get("doi") and e["doi"] in url.lower():
-        return ""
+    if e.get("doi") and not doi_verified(e) and e["doi"] in url.lower():
+        return ""  # a doi.org link not (yet) checked
     return url
 
 
@@ -852,6 +882,11 @@ def main():
     save_json(args.candidates, candidates.entries)
     shown = apply_overrides(
         [e for e in db.entries if not is_excluded(e, config, reference_dois)], config)
+    unchecked = [e for e in shown if e.get("doi") and e.get("doi_checked") != e["doi"]]
+    if unchecked:
+        print(f"⚠️  {len(unchecked)} DOI(s) not checked yet, not shown until the next online run:")
+        for e in unchecked:
+            print(f"   - {e['doi']} ({e['title'][:60]})")
     print(f"\n📚 {len(db.entries)} works in database ({len(db.entries) - n_before} new, "
           f"{accepted} accepted from mentions), {len(shown)} shown")
     print(f"📝 {len(candidates.entries)} full-text mention(s) awaiting review in {args.candidates}")
