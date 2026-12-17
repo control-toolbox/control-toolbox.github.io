@@ -424,7 +424,7 @@ mjx-container[display="true"] {
 }
 
 @media (min-width: 960px) {
-    .VPNavBar.has-sidebar .title {
+    .VPNavBar.has-sidebar .container > .title {
         height: var(--ct-sidebar-title-height) !important;
         padding-left: 16px !important;
         padding-right: 16px !important;
@@ -456,7 +456,7 @@ mjx-container[display="true"] {
 /* From 1440px the title block also covers the left margin of the page: keep the
    VitePress left padding so the logo stays centred over the menu. */
 @media (min-width: 1440px) {
-    .VPNavBar.has-sidebar .title {
+    .VPNavBar.has-sidebar .container > .title {
         padding-left: max(16px, calc((100% - (var(--vp-layout-max-width) - 64px)) / 2)) !important;
     }
 }
