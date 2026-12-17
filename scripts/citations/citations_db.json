@@ -18,7 +18,9 @@
     "sources": [
       "openalex"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05773444",
+    "doi_checked": "10.1007/978-3-032-22221-3_3"
   },
   {
     "title": "Analysis of state and phase dynamics in a model of mammalian circadian clocks : synchronization and control properties",
@@ -37,7 +39,9 @@
     "sources": [
       "openalex"
     ],
-    "first_seen": "2026-12-14"
+    "first_seen": "2026-12-14",
+    "hal": "tel-05783122",
+    "doi_checked": "10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5"
   },
   {
     "title": "An Optimal Control Approach to Finite-Time Stabilization of Linear Systems",
@@ -47,8 +51,8 @@
       "P. Mason"
     ],
     "year": 2026,
-    "venue": null,
-    "doi": null,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2610.13451",
     "arxiv": "2610.13451",
     "url": "https://www.semanticscholar.org/paper/6127eda95dd2a4861a56cb30bd99d13261b70a7b",
     "abstract": "This paper presents a finite-time stabilization method for the integrator chain via optimal control techniques by introducing a tailored cost function. We analyze key properties of the resulting value function to derive the corresponding Hamilton-Jacobi-Bellman equation. Numerical simulations illustrate the effectiveness of the approach.",
@@ -56,9 +60,13 @@
       "joss"
     ],
     "sources": [
+      "hal-fulltext",
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05783628",
+    "doi_checked": "10.48550/arxiv.2610.13451"
   },
   {
     "title": "Competitive tumor growth modeling and optimal radiotherapy control via logistic equations",
@@ -77,9 +85,11 @@
     "abstract": "The uncontrolled proliferation of cancer cells and their interaction with healthy tissue poses a major challenge in oncology. This manuscript develops and analyzes mathematical models that describe tumor response to radiotherapy by incorporating the Linear Quadratic model for cell survival. To improve therapeutic efficiency, the theory of optimal control is introduced on a system of coupled differential equations, allowing for the comparison of constant versus optimized radiation strategies. The analytical study of these models provides insights into the expected dynamics under different treatment scenarios, while numerical simulations validate the theoretical results and highlight the benefits of optimal control in reducing tumor burden with minimized collateral damage.",
     "cites": [],
     "sources": [
-      "google-scholar"
+      "google-scholar",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-10-19"
+    "first_seen": "2026-10-19",
+    "doi_checked": "10.48550/arxiv.2603.03901"
   },
   {
     "title": "CorleoneGame: A library of biological dynamic games with a companion Julia solver",
@@ -99,9 +109,11 @@
       "ocp-software"
     ],
     "sources": [
-      "openalex"
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-16"
+    "first_seen": "2026-12-16",
+    "doi_checked": "10.48550/arxiv.2610.06307"
   },
   {
     "title": "Corleone.jl: A modular shooting framework for dynamic optimization and scientific machine learning in Julia",
@@ -114,8 +126,8 @@
       "S. Sager"
     ],
     "year": 2026,
-    "venue": null,
-    "doi": null,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2611.37068",
     "arxiv": "2611.37068",
     "url": "https://www.semanticscholar.org/paper/76d1e59ec8f04d31f234b8cc39a907702542bd1a",
     "abstract": "Corleone.jl is a Julia package for dynamic optimization problems with mechanistic, data-driven, or hybrid models. It represents the piecewise simulation of a dynamical system as a Lux.jl layer, so that single and multiple shooting, trainable model components, and differential equation solvers of the scientific machine learning (SciML) ecosystem are combined within one differentiable framework. On a technical level, Corleone.jl acts as a transcription layer that provides objectives, constraints, derivatives, and sparsity patterns to (mixed-integer) nonlinear programming solvers. We illustrate several use cases-optimal control, including mixed-integer nonlinear optimal control, the training of universal differential equations, and optimal experimental design-and outline available extensions to inverse problems and dynamic games.",
@@ -123,9 +135,11 @@
       "joss"
     ],
     "sources": [
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.48550/arxiv.2611.37068"
   },
   {
     "title": "Finite-Time Stabilization of Linear Systems via Optimal Control",
@@ -135,8 +149,8 @@
       "P. Mason"
     ],
     "year": 2026,
-    "venue": null,
-    "doi": null,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2607.22191",
     "arxiv": "2607.22191",
     "url": "https://www.semanticscholar.org/paper/4239335a3ecd3670c5d878264f7d91eeff8d6b1e",
     "abstract": "This paper presents an optimal control framework for achieving finite-time stabilization of linear systems. By introducing a suitably constructed integral cost function, we derive a new class of nonlinear controllers that guarantee finite-time stability through the application of the optimality principle. The relationship between the resulting optimal control law and the associated value function is analyzed, leading to the derivation of a Hamilton-Jacobi-Bellman (HJB) equation and the study of its regularity properties. Numerical simulations validate the theoretical findings and illustrate the effectiveness of the proposed method. Furthermore, a discussion on estimating the convergence time is provided.",
@@ -144,9 +158,13 @@
       "joss"
     ],
     "sources": [
+      "hal-fulltext",
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05698795",
+    "doi_checked": "10.48550/arxiv.2607.22191"
   },
   {
     "title": "Flight dynamics and optimal control of unpowered avian landings",
@@ -165,9 +183,11 @@
       "joss"
     ],
     "sources": [
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.1098/rspa.2026.0103"
   },
   {
     "title": "Modeling, Analysis, and Optimal Control of Leukemic Cell Population Dynamics Under Therapy",
@@ -183,14 +203,18 @@
     "doi": "10.1007/s11538-026-01692-6",
     "arxiv": null,
     "url": "https://doi.org/10.1007/s11538-026-01692-6",
-    "abstract": "",
+    "abstract": "Building upon the ODE model describing the dynamics of healthy and leukemic cells introduced in Kumar et al. (2024); Stiehl and Marciniak-Czochra (2012), we propose an extended framework that incorporates a control variable representing the effects of chemotherapy. This extension aims to provide a more refined mathematical basis for investigating anti-cancer strategies. First, we perform a stability analysis of the equilibria associated with healthy and leukemic states, partly estimated from clinical data. This analysis reveals a complex structure, including the emergence of a continuum of coexistence states and bifurcation thresholds that play a key role in the subsequent optimization stage. Based on these findings, we investigate an optimal control problem to minimize leukemia stem cells while limiting drug toxicity. Pontryagin’s Maximum Principle provides necessary conditions for optimality, and direct numerical optimization confirms the predicted structures, motivating the study of the static problem. This static formulation reveals an unconventional feature: the cost functional becomes set-valued due to the continuum of equilibria, placing the problem outside the scope of standard methods. Simulations reveal a turnpike phenomenon, where over long time horizons the dynamic trajectories closely approximate the ideal static structure. Finally, a sensitivity analysis of the performance criterion with respect to key parameters complements the study, providing preliminary insights into which biological mechanisms may influence the optimal therapeutic outcomes. We conclude with a discussion of these findings.",
     "cites": [
       "software"
     ],
     "sources": [
-      "openalex"
+      "hal-fulltext",
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05670157",
+    "doi_checked": "10.1007/s11538-026-01692-6"
   },
   {
     "title": "Modeling viral mutant-variant dynamics: From continuous optimal control to discrete dosing protocols",
@@ -210,9 +234,11 @@
       "software"
     ],
     "sources": [
-      "openalex"
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.1016/j.rico.2026.100872"
   },
   {
     "title": "Non static exponential turnpike property for optimal control problems with symmetries and boundary conditions",
@@ -222,8 +248,8 @@
       "B. Wembe"
     ],
     "year": 2026,
-    "venue": null,
-    "doi": null,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2604.22487",
     "arxiv": "2604.22487",
     "url": "https://www.semanticscholar.org/paper/348d5f19f2925ee0787baab9697de51487569e8c",
     "abstract": "Optimal control problems with symmetries often admit a non stationary turnpike property, called trim turnpike, in which optimal solutions converge to symmetry-induced trajectories called trims. We establish an exponential trim turnpike property for problems with cyclic variables, as arising from Abelian symmetries, when the final values of all state variables are prescribed. In this setting, optimal solutions converge to a trim that itself depends on the time horizon and the boundary conditions. The key contributions of this work are a characterization of the trim turnpike trajectory, obtained through an adapted formulation of the reduced problem and a midpoint anchoring, and the derivation of exponential estimates with constants independent of the time horizon. The results are illustrated on a linear--quadratic problem, a nonlinear problem with two cyclic variables, and the Kepler orbital transfer with prescribed final phase.",
@@ -231,9 +257,11 @@
       "joss"
     ],
     "sources": [
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.48550/arxiv.2604.22487"
   },
   {
     "title": "Optimal allocation control in microbial growth under a heat-shock",
@@ -254,9 +282,13 @@
       "joss"
     ],
     "sources": [
+      "hal-fulltext",
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05369609",
+    "doi_checked": "10.1109/med70602.2026.11598439"
   },
   {
     "title": "OptimalControl.jl: a Julia package to model and solve optimal control problems with ODEs",
@@ -280,7 +312,8 @@
     "sources": [
       "openalex"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05782187"
   },
   {
     "title": "OPTIMAL CONTROL OF A VECTOR-BORNE EPIDEMIC SIV MODEL UNDER AN \\(L^{1}\\) BUDGET CONSTRAINT: BANG-BANG STRUCTURE AND SINGULAR ARCS",
@@ -300,9 +333,11 @@
       "software"
     ],
     "sources": [
-      "openalex"
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.17654/0972111826016"
   },
   {
     "title": "Performance Index Selection in Machinery Dynamics Instruction",
@@ -319,9 +354,11 @@
       "software"
     ],
     "sources": [
-      "openalex"
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.7250/ecce-2026-0002"
   },
   {
     "title": "Regional factors determine the feasibility of an elimination strategy",
@@ -339,9 +376,11 @@
     "abstract": "We provide an explicit mathematical characterization of regional characteristics and the resulting epidemiology to evaluate whether elimination or suppression is feasible using targeted measures, such as case isolation and contact tracing. We derive an epidemic model where community members can be infected by either travellers or other community members, and with constraints on the public health resources available to support isolation of arriving travellers and infected community members. We prove that the optimal controls are to immediately implement public health measures at their maximum levels. We find that elimination or suppression strategies are feasible with targeted measures if public health capacity is high, the transmission rate is low, or if the arrival rate of infected travellers is low. Our results illustrate that a particular country that implemented a mitigation strategy during the pandemic may not necessarily have achieved better outcomes if it had instead implemented elimination because elimination may not have been feasible in countries with low public health capacity to support control measures, high transmission rates, or high traveller arrival rates. Combinations of regional characteristics determine whether an elimination, suppression or mitigation strategy without resurgence is feasible. We find that regions with the low traveller arrival rates and the capacity to implement and enforce isolation or quarantine of arriving travellers are less likely to exceed their capacity to contact trace and isolate community members. Travel measures prevent only a small number of community infections via their direct effect, but indirectly, by protecting contact tracing capacity, travel measures can prevent epidemic resurgence and substantially reduce the number of people infected during a pandemic before a vaccine or therapy is developed.",
     "cites": [],
     "sources": [
-      "google-scholar"
+      "google-scholar",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-10-19"
+    "first_seen": "2026-10-19",
+    "doi_checked": "10.48550/arxiv.2608.08956"
   },
   {
     "title": "The Zermelo navigation problem on the 2-sphere of revolution: an optimal control perspective with applications to micromagnetism",
@@ -355,14 +394,18 @@
     "doi": "10.1088/1361-6544/ae2cd9",
     "arxiv": null,
     "url": "https://doi.org/10.1088/1361-6544/ae2cd9",
-    "abstract": "This article presents geometric optimal control techniques for analyzing geodesics in time-optimal Zermelo navigation problems on 2-spheres of revolution. We classify the problem by analyzing the pair (F 0, g), which represents the current (or wind) and the Riemannian metric. Using the maximum principle, the dynamics of geodesics are described by a Hamiltonian vector field on the cotangent bundle T ∗ S 2. Our primary motivation is the application to micromagnetism, specifically spin magnetization reversal in ferromagnetic ellipsoidal samples. This model depends on four parameters and the amplitude of the applied magnetic field. The problem is formulated as a Zermelo navigation on the 2-sphere, where geodesics are classified as elliptic, hyperbolic, or abnormal. We demonstrate that the transition set | F 0 | g = 1, which separates weak and strong current domains, is critical for understanding optimality. A key result shows that abnormal geodesics intersect this set with semi-cubical cusp singularities, a phenomenon we term the Landau–Lifshitz billiard. The analysis of the transition set’s connected components is complex and complemented by algebraic geometry and symbolic computations. We further reveal that hyperbolic geodesics lose optimality at their second intersection with the abnormal arc. Our numerical simulations complement this analysis by computing conjugate and cut loci, wavefronts, and accessibility sets, providing new insights into optimal magnetization switching under bounded control.",
+    "abstract": "This article presents geometric optimal control techniques for analyzing geodesics in time-optimal Zermelo navigation problems on 2-spheres of revolution. We classify the problem by analyzing the pair $(F_0, g)$, which represents the current (or wind) and the Riemannian metric. Using the maximum principle, the dynamics of geodesics are described by a Hamiltonian vector field on the cotangent bundle $T^{*}S^{2}$. Our primary motivation is the application to micromagnetism, specifically spin magnetization reversal in ferromagnetic ellipsoidal samples. This model depends on four parameters and the amplitude of the applied magnetic field. The problem is formulated as a Zermelo navigation on the 2-sphere, where geodesics are classified as elliptic, hyperbolic, or abnormal. We demonstrate that the transition set $|F_0|_g = 1$, which separates weak and strong current domains, is critical for understanding optimality. A key result shows that abnormal geodesics intersect this set with semi-cubical cusp singularities, a phenomenon we term the Landau–Lifshitz billiard. The analysis of the transition set's connected components is complex and complemented by algebraic geometry and symbolic computations. We further reveal that hyperbolic geodesics lose optimality at their second intersection with the abnormal arc. Our numerical simulations complement this analysis by computing conjugate and cut loci, wavefronts, and accessibility sets, providing new insights into optimal magnetization switching under bounded control.",
     "cites": [
       "software"
     ],
     "sources": [
-      "openalex"
+      "hal-fulltext",
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05326962",
+    "doi_checked": "10.1088/1361-6544/ae2cd9"
   },
   {
     "title": "Uno: a composable framework for nonlinearly constrained optimization",
@@ -382,9 +425,11 @@
     ],
     "sources": [
       "openalex",
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.21105/joss.10229"
   },
   {
     "title": "Control methods for low-thrust satellite collision avoidance",
@@ -403,7 +448,9 @@
     "sources": [
       "openalex"
     ],
-    "first_seen": "2026-12-14"
+    "first_seen": "2026-12-14",
+    "hal": "tel-05566993",
+    "doi_checked": "10.70675/14257d34z60edz4e83z957bzf22ab90f3a34"
   },
   {
     "title": "Fast protocols for charging a three-spin-chain quantum battery",
@@ -422,9 +469,11 @@
       "software"
     ],
     "sources": [
-      "openalex"
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.1038/s41598-025-30354-1"
   },
   {
     "title": "Modeling and Optimization of Control Problems on GPUs",
@@ -443,9 +492,13 @@
       "software"
     ],
     "sources": [
-      "openalex"
+      "hal-fulltext",
+      "openalex",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "hal-05295809",
+    "doi_checked": "10.48550/arxiv.2510.03932"
   },
   {
     "title": "One Net to Rule Them All: Domain Randomization in Quadcopter Racing Across Different Platforms",
@@ -466,9 +519,11 @@
       "joss"
     ],
     "sources": [
+      "openalex-fulltext",
       "semanticscholar"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.1109/icra55743.2025.11128790"
   },
   {
     "title": "Optimal harvesting of a continuously age-structured population with density dependence",
@@ -483,9 +538,11 @@
     "abstract": "We consider harvesting of a population with continuous age-structure and where density dependence is implemented through interaction of the population with a food source. Using a Von Bertalanffy length-age relation, the continuous age-structure is equivalent to a continuous length-structure. We allow the harvesting rate to be an arbitrary function of length. This allows for a comparison of harvesting strategies, including conventional harvesting and balanced harvesting. As a particular example, we consider plaice (Pleuronectes platessa, Pleuronectidae). The harvesting rate which gives the maximum sustainable yield is consistent with conventional harvesting: there exists a body size such that individuals smaller than that size are not harvested and individuals larger than that size are maximally harvested.",
     "cites": [],
     "sources": [
-      "google-scholar"
+      "google-scholar",
+      "openalex-fulltext"
     ],
-    "first_seen": "2026-10-19"
+    "first_seen": "2026-10-19",
+    "doi_checked": "10.1371/journal.pone.0333087"
   },
   {
     "title": "Vaccination and Collective Action Under Social Norms",
@@ -504,7 +561,8 @@
     "sources": [
       "openalex"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "doi_checked": "10.1007/s11538-025-01436-y"
   },
   {
     "title": "Self-tuning models for the control of solar photobioreactors",
@@ -523,7 +581,9 @@
     "sources": [
       "openalex"
     ],
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-01",
+    "hal": "tel-05293701",
+    "doi_checked": "10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e"
   },
   {
     "title": "Feasibility analysis of the low-thrust trajectory for the Moon-enabled Sun occultation mission",
@@ -543,7 +603,8 @@
       "software"
     ],
     "sources": [
-      "openalex"
+      "openalex",
+      "openalex-fulltext"
     ],
     "first_seen": "2026-12-01"
   },
@@ -570,7 +631,8 @@
       "software"
     ],
     "sources": [
-      "openalex"
+      "openalex",
+      "openalex-fulltext"
     ],
     "first_seen": "2026-12-01"
   }

@@ -76,8 +76,8 @@ Never commit a key to the repository.
 
 ## `config.yml`
 
-[config.yml](config.yml) has six sections. Works are matched by DOI, arXiv
-id or title. Title matching ignores case and punctuation.
+[config.yml](config.yml) has seven sections. Works are matched by DOI, arXiv
+id, HAL id or title. Title matching ignores case and punctuation.
 
 ### `references`: what is tracked
 
@@ -100,6 +100,10 @@ cites. To track another package, add its reference here and the package to
 The references are excluded from the list automatically. For example, the
 JOSS paper cites the Zenodo software but is not shown as a citation.
 
+Give the concept DOI of a Zenodo record (the DOI of all versions), not the
+DOI of one version. A reference may list `aliases`, other DOIs of the same
+work (an arXiv preprint, a HAL deposit with its own DOI), queried as well.
+
 ### `packages`: subtitle and "To cite" box
 
 The packages named in the subtitle ("N works citing …") and in the "To cite"
@@ -115,15 +119,49 @@ packages:
 
 ### `exclude`: remove a work
 
-Removes a wrong match from the page. The work stays in `citations_db.json`,
+Removes a wrong match from the page, or rejects a full-text mention. The work stays in `citations_db.json`,
 so it does not come back at the next run.
 
 ```yaml
 exclude:
   dois: [10.1234/abcd]
   arxiv: ["2501.01234"]
+  hal: [hal-01234567]
   titles: ["Some unrelated paper"]
 ```
+
+### `mentions`: review the full-text mentions
+
+Some works name a package without citing it formally (a URL in a footnote, a
+sentence such as "solved with OptimalControl.jl"). The generator finds them
+with the full-text search of OpenAlex and HAL, for the `terms` below, but does
+not show them: they wait in [candidates.json](candidates.json). Each run lists
+them in its log and in the summary of the workflow run, with where they were
+found.
+
+```yaml
+mentions:
+  terms:
+    - text: OptimalControl.jl
+      cites: software          # tag suggested for the works it finds
+  accept:
+    - hal: hal-05042176        # select by doi, arxiv, hal or title
+    - doi: 10.1137/25m1746896
+      cites: [software, joss]  # optional: default is the suggested tags
+```
+
+To review a candidate, open it and check that it uses or discusses the
+package (not, for example, a talk of the developers, or an unrelated "control
+toolbox"). Then:
+
+- **accept** it: add it under `mentions.accept`. It moves to the database and
+  is shown, with the "Cites:" tags of the terms that found it (or `cites`).
+- **reject** it: add its id under `exclude`. It leaves the queue.
+
+Then apply the change with `--offline` (below). Keep the terms specific: a
+generic phrase such as "control toolbox" matches hundreds of unrelated works.
+A candidate that a citation source later finds is moved to the database
+without review.
 
 ### `overrides`: fix the "Cites:" tags
 
@@ -159,7 +197,8 @@ later, the two records are merged.
 
 ### Applying a change
 
-After editing `config.yml`, re-render the page without querying the APIs:
+After editing `config.yml`, apply it to the database and the review queue and
+re-render the page, without querying the APIs:
 
 ```bash
 python3 scripts/citations/generate_citations_page.py --offline

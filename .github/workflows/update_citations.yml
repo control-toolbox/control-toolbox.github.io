@@ -45,7 +45,7 @@ jobs:
           SEMANTIC_SCHOLAR_API_KEY: ${{ secrets.SEMANTIC_SCHOLAR_API_KEY }}
         run: |
           echo "📚 Generating citations page..."
-          echo "📊 Retrieving citations from OpenAlex and Semantic Scholar..."
+          echo "📊 Retrieving citations from OpenAlex and Semantic Scholar, mentions from OpenAlex and HAL..."
           python3 scripts/citations/generate_citations_page.py
           echo "✅ Citations page generated"
       
@@ -76,7 +76,7 @@ jobs:
           
           echo ""
           echo "📚 Adding citations page..."
-          git add docs/citations.md scripts/citations/citations_db.json
+          git add docs/citations.md scripts/citations/citations_db.json scripts/citations/candidates.json
           
           # Check if there are changes to commit
           if git diff --cached --quiet; then
@@ -94,7 +94,7 @@ jobs:
           echo "📝 Committing changes..."
           TIMESTAMP=$(date -u +"%Y-%m-%d %H:%M UTC")
           git commit -m "📚 Update citations page" \
-                     -m "Automated update of the citations page from OpenAlex and Semantic Scholar" \
+                     -m "Automated update of the citations page from OpenAlex, Semantic Scholar and HAL" \
                      -m "Generated on: $TIMESTAMP" \
                      -m "" \
                      -m "This commit was automatically created by the Update Citations workflow."

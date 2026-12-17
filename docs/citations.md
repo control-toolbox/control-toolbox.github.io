@@ -8,7 +8,7 @@ pageClass: ct-wide-page
 <div class="citations-header">
 <h1>Citations</h1>
 <p class="subtitle">26 works citing OptimalControl.jl or OptimalControlProblems.jl</p>
-<p class="last-update">Last updated: December 16, 2026</p>
+<p class="last-update">Last updated: December 17, 2026</p>
 </div>
 
 <div class="info-box">
@@ -21,20 +21,20 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">Analysis of Necessary Optimality Conditions for Impulsive Lotka–Volterra Control Systems</a></h3>
 <p class="citation-authors">Piernicola Bettiol, Paulin Bruneau, Jérémy Rouot</p>
-<p class="citation-meta"><em>Lecture notes in computer science</em> · 2026 · <a href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">doi:10.1007/978-3-032-22221-3_3</a></p>
+<p class="citation-meta"><em>Lecture notes in computer science</em> · 2026 · <a href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">doi:10.1007/978-3-032-22221-3_3</a> · <a href="https://hal.science/hal-05773444" target="_blank" rel="noopener">HAL:hal-05773444</a></p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5" target="_blank" rel="noopener">Analysis of state and phase dynamics in a model of mammalian circadian clocks : synchronization and control properties</a></h3>
 <p class="citation-authors">Benjamin Böbel</p>
-<p class="citation-meta"><em>theses.fr (ABES)</em> · 2026 · <a href="https://doi.org/10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5" target="_blank" rel="noopener">doi:10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5</a></p>
+<p class="citation-meta"><em>theses.fr (ABES)</em> · 2026 · <a href="https://doi.org/10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5" target="_blank" rel="noopener">doi:10.70675/abf3bf15z4faaz4b14zbd87ze4e7b76acfe5</a> · <a href="https://hal.science/tel-05783122" target="_blank" rel="noopener">HAL:tel-05783122</a></p>
 <p class="citation-snippet">Analyse de la dynamique d&#x27;état et de phase dans un modèle d&#x27;horloge circadienne des mammifères : propriétés de synchronisation et de contrôle Le système circadien organise temporellement la physiologie de la plupart des organismes vivants. Chez les mammifères, ce système repose …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://arxiv.org/abs/2610.13451" target="_blank" rel="noopener">An Optimal Control Approach to Finite-Time Stabilization of Linear Systems</a></h3>
 <p class="citation-authors">W. Weng, Y. Chitour, P. Mason</p>
-<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2610.13451" target="_blank" rel="noopener">arXiv:2610.13451</a></p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2610.13451" target="_blank" rel="noopener">arXiv:2610.13451</a> · <a href="https://hal.science/hal-05783628" target="_blank" rel="noopener">HAL:hal-05783628</a></p>
 <p class="citation-snippet">This paper presents a finite-time stabilization method for the integrator chain via optimal control techniques by introducing a tailored cost function. We analyze key properties of the resulting value function to derive the corresponding Hamilton-Jacobi-Bellman equation …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (JOSS)</span></p>
 </div>
@@ -62,7 +62,7 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://arxiv.org/abs/2607.22191" target="_blank" rel="noopener">Finite-Time Stabilization of Linear Systems via Optimal Control</a></h3>
 <p class="citation-authors">W. Weng, Y. Chitour, P. Mason</p>
-<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2607.22191" target="_blank" rel="noopener">arXiv:2607.22191</a></p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2607.22191" target="_blank" rel="noopener">arXiv:2607.22191</a> · <a href="https://hal.science/hal-05698795" target="_blank" rel="noopener">HAL:hal-05698795</a></p>
 <p class="citation-snippet">This paper presents an optimal control framework for achieving finite-time stabilization of linear systems. By introducing a suitably constructed integral cost function, we derive a new class of nonlinear controllers that guarantee finite-time stability through the application …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (JOSS)</span></p>
 </div>
@@ -76,7 +76,8 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1007/s11538-026-01692-6" target="_blank" rel="noopener">Modeling, Analysis, and Optimal Control of Leukemic Cell Population Dynamics Under Therapy</a></h3>
 <p class="citation-authors">Pauline Mazel, Frédéric Grognard, Thomas Stiehl, Alain Rapaport, Walid Djema</p>
-<p class="citation-meta"><em>Bulletin of Mathematical Biology</em> · 2026 · <a href="https://doi.org/10.1007/s11538-026-01692-6" target="_blank" rel="noopener">doi:10.1007/s11538-026-01692-6</a></p>
+<p class="citation-meta"><em>Bulletin of Mathematical Biology</em> · 2026 · <a href="https://doi.org/10.1007/s11538-026-01692-6" target="_blank" rel="noopener">doi:10.1007/s11538-026-01692-6</a> · <a href="https://hal.science/hal-05670157" target="_blank" rel="noopener">HAL:hal-05670157</a></p>
+<p class="citation-snippet">Building upon the ODE model describing the dynamics of healthy and leukemic cells introduced in Kumar et al. (2024); Stiehl and Marciniak-Czochra (2012), we propose an extended framework that incorporates a control variable representing the effects of chemotherapy. This …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
@@ -96,7 +97,7 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1109/med70602.2026.11598439" target="_blank" rel="noopener">Optimal allocation control in microbial growth under a heat-shock</a></h3>
 <p class="citation-authors">J. I. Imizcoz, A. Yabo, W. Djema, F. Mairet, J. Gouźe</p>
-<p class="citation-meta"><em>2026 34th Mediterranean Conference on Control and Automation (MED)</em> · 2026 · <a href="https://doi.org/10.1109/med70602.2026.11598439" target="_blank" rel="noopener">doi:10.1109/med70602.2026.11598439</a></p>
+<p class="citation-meta"><em>2026 34th Mediterranean Conference on Control and Automation (MED)</em> · 2026 · <a href="https://doi.org/10.1109/med70602.2026.11598439" target="_blank" rel="noopener">doi:10.1109/med70602.2026.11598439</a> · <a href="https://hal.science/hal-05369609" target="_blank" rel="noopener">HAL:hal-05369609</a></p>
 <p class="citation-snippet">Resource allocation models are a highly useful tool to study microbial growth in a variety of contexts. We consider a resource allocation model describing the metabolism of a micro-organism subjected to a heat-shock. Under extreme temperatures, proteins have a higher tendency to …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (JOSS)</span></p>
 </div>
@@ -124,8 +125,8 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1088/1361-6544/ae2cd9" target="_blank" rel="noopener">The Zermelo navigation problem on the 2-sphere of revolution: an optimal control perspective with applications to micromagnetism</a></h3>
 <p class="citation-authors">Bernard Bonnard, Olivier Cots, Yannick Privat</p>
-<p class="citation-meta"><em>Nonlinearity</em> · 2026 · <a href="https://doi.org/10.1088/1361-6544/ae2cd9" target="_blank" rel="noopener">doi:10.1088/1361-6544/ae2cd9</a></p>
-<p class="citation-snippet">This article presents geometric optimal control techniques for analyzing geodesics in time-optimal Zermelo navigation problems on 2-spheres of revolution. We classify the problem by analyzing the pair (F 0, g), which represents the current (or wind) and the Riemannian metric …</p>
+<p class="citation-meta"><em>Nonlinearity</em> · 2026 · <a href="https://doi.org/10.1088/1361-6544/ae2cd9" target="_blank" rel="noopener">doi:10.1088/1361-6544/ae2cd9</a> · <a href="https://hal.science/hal-05326962" target="_blank" rel="noopener">HAL:hal-05326962</a></p>
+<p class="citation-snippet">This article presents geometric optimal control techniques for analyzing geodesics in time-optimal Zermelo navigation problems on 2-spheres of revolution. We classify the problem by analyzing the pair $(F_0, g)$, which represents the current (or wind) and the Riemannian metric …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
@@ -144,7 +145,7 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.70675/14257d34z60edz4e83z957bzf22ab90f3a34" target="_blank" rel="noopener">Control methods for low-thrust satellite collision avoidance</a></h3>
 <p class="citation-authors">Frank de Veld</p>
-<p class="citation-meta"><em>theses.fr (ABES)</em> · 2025 · <a href="https://doi.org/10.70675/14257d34z60edz4e83z957bzf22ab90f3a34" target="_blank" rel="noopener">doi:10.70675/14257d34z60edz4e83z957bzf22ab90f3a34</a></p>
+<p class="citation-meta"><em>theses.fr (ABES)</em> · 2025 · <a href="https://doi.org/10.70675/14257d34z60edz4e83z957bzf22ab90f3a34" target="_blank" rel="noopener">doi:10.70675/14257d34z60edz4e83z957bzf22ab90f3a34</a> · <a href="https://hal.science/tel-05566993" target="_blank" rel="noopener">HAL:tel-05566993</a></p>
 <p class="citation-snippet">Méthodes de contrôle pour l&#x27;évitement de collisions entre satellites à faible poussée Cette thèse porte sur le contrôle optimal des satellites à faible poussée afin d&#x27;éviter les collisions avec d&#x27;autres satellites ou des débris spatiaux. Depuis le début de l&#x27;ère spatiale, des …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
@@ -158,7 +159,7 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://arxiv.org/abs/2510.03932" target="_blank" rel="noopener">Modeling and Optimization of Control Problems on GPUs</a></h3>
 <p class="citation-authors">Alexis Montoison, Jean-Baptiste Caillau</p>
-<p class="citation-meta"><em>arXiv preprint</em> · 2025 · <a href="https://arxiv.org/abs/2510.03932" target="_blank" rel="noopener">arXiv:2510.03932</a></p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2025 · <a href="https://arxiv.org/abs/2510.03932" target="_blank" rel="noopener">arXiv:2510.03932</a> · <a href="https://hal.science/hal-05295809" target="_blank" rel="noopener">HAL:hal-05295809</a></p>
 <p class="citation-snippet">We present a fully Julia-based, GPU-accelerated workflow for solving large-scale sparse nonlinear optimal control problems. Continuous-time dynamics are modeled and then discretized via direct transcription with \texttt{OptimalControl.jl} into structured sparse nonlinear …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span><span class="citation-tag">OptimalControlProblems.jl (Zenodo)</span></p>
 </div>
@@ -191,7 +192,7 @@ pageClass: ct-wide-page
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e" target="_blank" rel="noopener">Self-tuning models for the control of solar photobioreactors</a></h3>
 <p class="citation-authors">A. Gharib</p>
-<p class="citation-meta"><em>theses.fr (ABES)</em> · 2024 · <a href="https://doi.org/10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e" target="_blank" rel="noopener">doi:10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e</a></p>
+<p class="citation-meta"><em>theses.fr (ABES)</em> · 2024 · <a href="https://doi.org/10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e" target="_blank" rel="noopener">doi:10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e</a> · <a href="https://hal.science/tel-05293701" target="_blank" rel="noopener">HAL:tel-05293701</a></p>
 <p class="citation-snippet">Modèles auto-adaptatifs pour le contrôle des photobioréacteurs solaires Les microalgues sont des micro-organismes photosynthétiques aux applications prometteuses pour l&#x27;alimentation humaine, animale, l&#x27;énergie ou encore le traitement des eaux usées. Leur croissance dépend de …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
@@ -218,6 +219,6 @@ pageClass: ct-wide-page
 </div>
 </div>
 
-<p class="generated-note">Automatically generated from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> and <a href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar</a>, with entries previously collected from Google Scholar. Missing a paper? Open an issue on <a href="https://github.com/control-toolbox/control-toolbox.github.io/issues" target="_blank" rel="noopener">GitHub</a>.</p>
+<p class="generated-note">Automatically generated from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a>, <a href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar</a> and <a href="https://hal.science" target="_blank" rel="noopener">HAL</a>, with entries previously collected from Google Scholar. Missing a paper? Open an issue on <a href="https://github.com/control-toolbox/control-toolbox.github.io/issues" target="_blank" rel="noopener">GitHub</a>.</p>
 
 </div>

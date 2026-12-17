@@ -1,9 +1,14 @@
 # Configuration of the citations page (https://control-toolbox.org/citations)
 #
 # The page lists works citing any of the `references` below. Citing works are
-# collected from open bibliographic APIs (OpenAlex, Semantic Scholar) and
-# accumulated in `citations_db.json`: an entry, once found, stays on the page
-# even if a source stops returning it. Use `exclude` to remove one.
+# collected from the citation graphs of open bibliographic APIs (OpenAlex,
+# Semantic Scholar) and accumulated in `citations_db.json`: an entry, once
+# found, stays on the page even if a source stops returning it. Use `exclude`
+# to remove one. Works that only mention a package in their text (see
+# `mentions`) wait in `candidates.json` until accepted.
+#
+# The references are the fixed seed list: always give their exact DOI, never
+# let a title search guess them.
 
 references:
   - key: software
@@ -16,7 +21,12 @@ references:
 
   - key: ocp-software
     label: OptimalControlProblems.jl (Zenodo)
-    doi: 10.5281/zenodo.17013180
+    doi: 10.5281/zenodo.17013179   # concept DOI (all versions)
+
+# A reference may also list `aliases`: other DOIs of the same work (an arXiv
+# preprint, a HAL deposit with its own DOI), queried as well and never shown as
+# citing works. Zenodo version DOIs are not needed: OpenAlex merges all versions
+# of a Zenodo record into one work, and Semantic Scholar does not index them.
 
 # Packages listed in the subtitle and in the "To cite" box at the top of the
 # page. The box links to the citing section of each documentation, which
@@ -27,12 +37,34 @@ packages:
   - name: OptimalControlProblems.jl
     cite: https://control-toolbox.org/OptimalControlProblems.jl/stable/#Citing-us
 
-# Works to remove from the page, matched by DOI, arXiv id or exact title
-# (case and punctuation are ignored).
+# Works to remove from the page (or to reject from the review queue of
+# mentions), matched by DOI, arXiv id, HAL id or exact title (case and
+# punctuation are ignored).
 exclude:
   dois: []
   arxiv: []
+  hal: []
   titles: []
+
+# Full-text mentions: works whose text names one of the `terms` (found with the
+# full-text search of OpenAlex and HAL), even without a formal reference, for
+# example a URL in a footnote. They are not shown until accepted: pending ones
+# are listed in `candidates.json` and in the summary of the workflow run.
+# Check each one (does it use the package?), then accept it below (select it by
+# doi, arxiv, hal or title; `cites` defaults to the `cites` of the terms that
+# found it) or reject it under `exclude`. Keep the terms specific: a generic
+# phrase such as "control toolbox" matches hundreds of unrelated works.
+mentions:
+  terms:
+    - text: OptimalControl.jl
+      cites: software
+    - text: OptimalControlProblems.jl
+      cites: ocp-software
+    - text: control-toolbox.org
+      cites: software
+    - text: github.com/control-toolbox
+      cites: software
+  accept: []
 
 # Force the "Cites:" tags of a work, when a source attributes it to the wrong
 # reference. Select the work by doi, arxiv or title; `cites` lists reference
@@ -54,6 +86,6 @@ overrides:
     cites: [software]
 
 # Works to add by hand (e.g. found on Google Scholar but unknown to the APIs).
-# Fields: title (required), authors (list), year, venue, doi, arxiv, url,
+# Fields: title (required), authors (list), year, venue, doi, arxiv, hal, url,
 # abstract, cites (list of reference keys).
 manual: []

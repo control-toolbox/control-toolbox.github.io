@@ -9,22 +9,40 @@ API keys and all `config.yml` options are documented in
 
 ## How it works
 
-1. [config.yml](config.yml) lists the references to track (the Zenodo software
-   DOI and the JOSS paper DOI), plus manual additions and exclusions.
-2. [generate_citations_page.py](generate_citations_page.py) asks two open APIs
-   for the works citing each reference:
-   - [OpenAlex](https://openalex.org) (`cites:` filter),
-   - [Semantic Scholar](https://www.semanticscholar.org) (`/citations` endpoint).
+1. [config.yml](config.yml) is the fixed seed list: the exact DOIs of the
+   references to track (the Zenodo concept DOIs of the software, the JOSS
+   paper DOI), never guessed by a title search; plus manual additions,
+   exclusions and the full-text terms below.
+2. [generate_citations_page.py](generate_citations_page.py) collects two kinds
+   of evidence and keeps them apart:
+   - **Formal citations** (high precision, shown on the page): the works whose
+     bibliography cites a reference, from the citation graphs of
+     [OpenAlex](https://openalex.org) (`cites:` filter) and
+     [Semantic Scholar](https://www.semanticscholar.org) (`/citations`).
+   - **Full-text mentions** (to review, not shown): the works whose text names
+     a package or the site (`OptimalControl.jl`, `control-toolbox.org`, ...),
+     even only in a footnote, from the full-text search of OpenAlex and
+     [HAL](https://hal.science). They wait in
+     [candidates.json](candidates.json) until a maintainer accepts them in
+     `config.yml` (they are then shown) or rejects them. See
+     [CONFIGURATION.md](CONFIGURATION.md#mentions-review-the-full-text-mentions).
 3. Results are merged into [citations_db.json](citations_db.json), the
-   cumulative database: duplicates are matched by DOI, arXiv id or title; a
-   work, once found, is kept even if a source stops returning it. Each entry
-   records which references it cites (`cites`) and where it was found
-   (`sources`).
-4. The page is rendered from the database, grouped by year.
+   cumulative database. Duplicates are matched by DOI, arXiv id, HAL id or
+   normalised title, then by first author, year (±1) and close titles, so that
+   a preprint collapses into its published version. The published DOI, title,
+   venue and year win; the arXiv and HAL ids stay as extra links. A work, once
+   found, is kept even if a source stops returning it. Each entry records
+   which references it cites (`cites`) and where it was found (`sources`).
+4. Verification gate: before a DOI is shown, it is checked to be registered
+   (doi.org handle API, any agency: Crossref, DataCite, ...), once per DOI. A
+   DOI that does not exist is flagged (`doi_invalid`) and not shown.
+5. The page is rendered from the database, grouped by year, directly from the
+   metadata returned by the APIs (nothing is retyped).
 
 The [Update Citations workflow](../../.github/workflows/update_citations.yml)
-runs every Monday and commits the page and the database when they change. It
-fails if no source can be reached.
+runs every Monday and commits the page, the database and the review queue
+when they change. The mentions awaiting review are listed in the summary of
+each run. It fails if no citation source can be reached.
 
 Google Scholar is no longer queried: it blocks requests from GitHub runners.
 The entries it found before are kept in the database (`"sources":
