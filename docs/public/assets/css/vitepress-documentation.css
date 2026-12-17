@@ -403,13 +403,14 @@ mjx-container[display="true"] {
 }
 
 /* ─── Site title (logo + name) at the top of the sidebar ─────────────────────
-   Below 960px the sidebar is folded: logo and name sit side by side in the 64px
-   navbar, with a 48px logo.
-   From 960px the title sits above the sidebar: logo on top, name below, centred, on
-   one line (the long names such as "OptimalControlProblems.jl" no longer wrap). The
-   navbar is taller there, only on the pages that have a sidebar. */
+   Below 960px the sidebar is folded: logo (48x48) and name sit side by side in the
+   64px navbar.
+   From 960px the title is a block above the sidebar: logo on top, name below, centred,
+   on one line. The navbar keeps its 64px (search, links); only the title block is
+   taller: it hangs below the navbar, over the top of the sidebar, and the sidebar menu
+   starts below it. */
 :root {
-    --vp-nav-logo-height: 48px;
+    --ct-sidebar-title-height: 136px;
 }
 
 @media (max-width: 959px) {
@@ -423,20 +424,18 @@ mjx-container[display="true"] {
 }
 
 @media (min-width: 960px) {
-    html:has(.VPNavBar.has-sidebar) {
-        --vp-nav-height: 120px;
-        --vp-nav-logo-height: 64px;
-    }
-
     .VPNavBar.has-sidebar .title {
+        height: var(--ct-sidebar-title-height) !important;
         padding-left: 16px !important;
         padding-right: 16px !important;
+        background-color: var(--vp-sidebar-bg-color) !important;
     }
 
     .VPNavBar.has-sidebar .title a.title {
         flex-direction: column;
         justify-content: center;
         gap: 8px;
+        height: 100%;
         padding: 0;
         text-align: center;
         white-space: nowrap;
@@ -446,5 +445,18 @@ mjx-container[display="true"] {
     .VPNavBar.has-sidebar .title a.title .logo {
         margin-right: 0 !important;
         width: auto;
+        height: 64px;
+    }
+
+    .VPSidebar {
+        padding-top: var(--ct-sidebar-title-height) !important;
+    }
+}
+
+/* From 1440px the title block also covers the left margin of the page: keep the
+   VitePress left padding so the logo stays centred over the menu. */
+@media (min-width: 1440px) {
+    .VPNavBar.has-sidebar .title {
+        padding-left: max(16px, calc((100% - (var(--vp-layout-max-width) - 64px)) / 2)) !important;
     }
 }
