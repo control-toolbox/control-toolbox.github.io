@@ -401,3 +401,40 @@ mjx-container[display="true"] {
 .dark .VPHero .image-container:has(.image-src.dark:not([src*="/assets/img/ct-logo"])) .image-src.light {
     display: block !important;
 }
+
+/* ─── Site title (logo + name) at the top of the sidebar ─────────────────────
+   Below 960px the sidebar is folded: logo and name sit side by side in the 64px
+   navbar, with a 48px logo.
+   From 960px the title sits above the sidebar: logo on top, name below, centred, on
+   one line (the long names such as "OptimalControlProblems.jl" no longer wrap). The
+   navbar is taller there, only on the pages that have a sidebar. */
+:root {
+    --vp-nav-logo-height: 48px;
+}
+
+@media (min-width: 960px) {
+    html:has(.VPNavBar.has-sidebar) {
+        --vp-nav-height: 120px;
+        --vp-nav-logo-height: 64px;
+    }
+
+    .VPNavBar.has-sidebar .title {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .VPNavBar.has-sidebar .title a.title {
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+        padding: 0;
+        text-align: center;
+        white-space: nowrap;
+        font-size: 15px;
+    }
+
+    .VPNavBar.has-sidebar .title a.title .logo {
+        margin-right: 0 !important;
+        width: auto;
+    }
+}
