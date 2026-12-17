@@ -435,7 +435,7 @@ mjx-container[display="true"] {
         flex-direction: column;
         justify-content: center;
         gap: 8px;
-        height: 100%;
+        height: var(--ct-sidebar-title-height);
         padding: 0;
         text-align: center;
         white-space: nowrap;
