@@ -387,8 +387,13 @@ mjx-container[display="true"] {
     }
 }
 
-/* The blurred halo behind the logo (.image-bg) can go past the right edge and make the
-   page scroll sideways: clip it (clip, not hidden, so no scroll container is created). */
+/* No blurred halo behind the hero logo. */
+.VPHero .image-bg {
+    display: none !important;
+}
+
+/* Safety net: clip any horizontal overflow (clip, not hidden, so no scroll container
+   is created). */
 .VPHome {
     overflow-x: clip;
 }
@@ -402,13 +407,31 @@ mjx-container[display="true"] {
     display: block !important;
 }
 
+/* ─── Long site names ────────────────────────────────────────────────────── */
+
+/*
+ * Beside a sidebar, VitePress keeps the site name of the navbar on one line: a long one
+ * ("Magnetic Resonance Imaging") runs over the sidebar toggle button. Let it wrap, and
+ * break inside a word only when the word alone does not fit. The logo keeps its size.
+ */
+@media (min-width: 960px) {
+    .VPNavBar.has-sidebar .VPNavBarTitle .title {
+        white-space: normal;
+        overflow-wrap: anywhere;
+        line-height: 1.25;
+    }
+    .VPNavBarTitle .logo {
+        flex-shrink: 0;
+    }
+}
+
 /* ─── Site title (logo + name) at the top of the sidebar ─────────────────────
    Below 960px the sidebar is folded: logo (48x48) and name sit side by side in the
    64px navbar.
    From 960px the title is a block above the sidebar: logo on top, name below, centred,
-   on one line. The navbar keeps its 64px (search, links); only the title block is
-   taller: it hangs below the navbar, over the top of the sidebar, and the sidebar menu
-   starts below it. */
+   on one line when it fits (otherwise it wraps, see "Long site names" above). The
+   navbar keeps its 64px (search, links); only the title block is taller: it hangs below
+   the navbar, over the top of the sidebar, and the sidebar menu starts below it. */
 :root {
     --ct-sidebar-title-height: 136px;
 }
@@ -438,7 +461,6 @@ mjx-container[display="true"] {
         height: var(--ct-sidebar-title-height);
         padding: 0;
         text-align: center;
-        white-space: nowrap;
         font-size: 15px;
     }
 
@@ -458,5 +480,3 @@ mjx-container[display="true"] {
 @media (min-width: 1440px) {
     .VPNavBar.has-sidebar .container > .title {
         padding-left: max(16px, calc((100% - (var(--vp-layout-max-width) - 64px)) / 2)) !important;
-    }
-}
