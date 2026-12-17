@@ -69,6 +69,111 @@
     "doi_checked": "10.48550/arxiv.2610.13451"
   },
   {
+    "title": "Approximation of Bilevel Optimization Problems Involving an Optimal Control Problem at the Lower Level",
+    "authors": [
+      "Térence Bayen",
+      "Francis Mairet"
+    ],
+    "year": 2026,
+    "venue": "Journal of Convex Analysis",
+    "doi": "10.68381/jca33037",
+    "arxiv": null,
+    "hal": "hal-05342976",
+    "url": "https://doi.org/10.68381/jca33037",
+    "abstract": "This work studies a regularization procedure whose goal is the approximation of a solution to a bilevel optimization problem where the lower-level problem is formulated as an optimal control problem. This is done by regularizing the lower-level problem in such a way that an optimal control to the regularized problem can be explicitly computed as a feedback of state and costate functions. Convergence between the regularized problems and the original one is addressed: in particular, it is shown that as the regularization parameter tends to zero, the upper-level objective function computed on the optimal control to the regularized problem converges to the value function associated with the original program. The analysis that is carried out partly relies on the hypothesis that the lower-level problem admits a unique solution.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext",
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.68381/jca33037"
+  },
+  {
+    "title": "A three-body waltz : numerical search for recurring dynamics in the three-body problem",
+    "authors": [
+      "Alexandre Prieur"
+    ],
+    "year": 2026,
+    "venue": "PhD thesis",
+    "doi": null,
+    "arxiv": null,
+    "hal": "tel-05913830",
+    "url": "https://theses.hal.science/tel-05913830v1",
+    "abstract": "Celestial mechanics use the mathematical tools of dynamical systems to study orbital dynamics at the solar system scale, eg. planets and small bodies. Recurring dynamics are of special interest, as a significant amount of body trajectories can be approximated at short time scales by slowly evolving quasi-periodic orbits. In this thesis, we present new numerical tools to study recurring dynamics:- TaylorInterface.jl, a package to call the taylor numerical integrator from the Julia programming language, bundled in an open-source package;- a search algorithm to find periodic orbits and lift local degeneracies through sections.- tools to study the stability, and bifurcations of families of periodic orbits.We apply these tools to find the vertical family of quasi-periodic orbits emerging from the Lagrange relative equilibrium of the three-body problem, we call VFL. We show this family retains a stable part at medium inclination beyond Gascheau-Routh's mass limit. We shine light upon Marchal's generalised conjecture linkind VFL to the P12 family in the equal masses case, showing they bifurcate at a mutual inclination near 91°. We find two other bifurcations along P12, currently unstudied.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
+    "title": "blockSQP2 - benchmark problem descriptions",
+    "authors": [
+      "Reinhold Wittmann",
+      "Sebastian Säger"
+    ],
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi": "10.5281/zenodo.22660846",
+    "arxiv": null,
+    "hal": null,
+    "url": "https://doi.org/10.5281/zenodo.22660846",
+    "abstract": "",
+    "cites": [
+      "ocp-software"
+    ],
+    "sources": [
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.5281/zenodo.22660846"
+  },
+  {
+    "title": "Commande optimale de systèmes de filtration membranaires",
+    "authors": [
+      "Yasser Ghouraf"
+    ],
+    "year": 2026,
+    "venue": "Master thesis",
+    "doi": null,
+    "arxiv": null,
+    "hal": "hal-05752550",
+    "url": "https://hal.inrae.fr/hal-05752550v1",
+    "abstract": "La réutilisation des eaux usées traitées repose de façon croissante sur les procédés de filtration membranaire, dont l’exploitation est limitée par le colmatage progressif de la membrane et par le coût énergétique des cycles de rétrolavage nécessaires à sa régénération. Ce mémoire traite de la commande optimale d’un tel procédé, modélisé par un système affine en la commande à deux résistances de colmatage : une résistance de gâteau externe, réversible par rétrolavage, et une résistance de colmatage interne des pores, beaucoup moins réversible. Le problème posé—minimiser l’énergie consommée pour atteindre un volume de perméa cible, à temps final libre — est traité par le principe du maximum de Pontryagin. Sur un modèle scalaire de référence (gestion optimale d’une ressource renouvelable, dérivé du cadre de Gordon–Schaefer), la structure bang–singulier–bang de la commande optimale et la propriété de turnpike associée sont établies et démontrées intégralement. Cette analyse est ensuite étendue au système vectoriel à deux résistances : on démontre que toute extrémale se termine nécessairement par un arc de production, on caractérise l’arc singulier par la fonction de commutation et ses dérivées successives jusqu’au contrôle singulier explicite, et l’on établit la forme fermée du co-état sur le lieu singulier, obtenue par résolution d’un système linéaire de Cramer. Cette dernière permet de transformer l’attractivité, jusque-là seulement observée numériquement, de la surface singulière en une propriété vérifiable analytiquement. L’ensemble de ces résultats théoriques est validé par une résolution numérique directe et indirecte, implémentée numériquement, et par la construction explicite de la surface singulière du système.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
+    "title": "Commande optimale pour des modèles épidémiologiques à transmission vectorielle Étude sur l'optimisation de l'utilisation d'insecticide",
+    "authors": [
+      "Chloé Farat"
+    ],
+    "year": 2026,
+    "venue": "Master thesis",
+    "doi": null,
+    "arxiv": null,
+    "hal": "hal-05858161",
+    "url": "https://hal.inrae.fr/hal-05858161v1",
+    "abstract": "Ce sujet s'inscrit dans la continuité du projet ANR NOCIME portant sur l'étude de problèmes de commande optimale appliqués à l'épidémiologie. Dans le cadre de ce stage, je m'intéresse plus particulièrement à des modèles utilisés dans le domaine de l'épidémiologie à transmission vectorielle : c'est-à-dire l'étude de la propagation d'une épidémie dont le virus prolifère via des interactions entre deux espèces ou plus. On se limite ici à deux espèces : l'humain et une seconde espèce, appelée \"vecteur\". Cette seconde espèce peut être la tique, la punaise ou encore le moustique, le cas le plus connu ces dernières années à travers des épidémies de paludisme, de dengue, de Chikungunya, de Zika et bien d'autres. Dans un premier temps, nous avons défini plusieurs modèles pour représenter une telle épidémie, selon différentes hypothèses, ainsi que des problèmes de contrôle optimal associés. Il a été décidé de se concentrer sur une stratégie impactant la mortalité du vecteur, typiquement un insecticide, avec un budget limité. Une fois fixés, nous avons implémenté ces problèmes à l'aide d'une librairie adaptée sous Julia, la Control-Toolbox , afin d'obtenir des résultats numériques. À l'aide de ces simulations, nous avons formulé différentes conjectures que nous avons tenté de démontrer à l'aide des résultats du Principe du Maximum de Pontryagin. Le chapitre 1 de cet écris est consacré aux résultats de la théorie mathématiques du contrôle optimal utilisés. Le chapitre 2 propose des résultats théoriques sur la saturation de la contrainte sur le budget pour une classe précise de problèmes, que nous pourrons appliquer ultérieurement. Puis, le chapitre 3 expose nos réflexions sur la modélisation d'une telle épidémie, dont on gardera deux modèles : le modèle SIR-MV et le modèle SIS-MV. Le chapitre 4 présente des résultats théoriques et numériques pour le modèle SIS-MV. Enfin, le chapitre 5 en fait de même pour le modèle SIR-MV.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
     "title": "Competitive tumor growth modeling and optimal radiotherapy control via logistic equations",
     "authors": [
       "Javier López-Pedrares",
@@ -190,6 +295,51 @@
     "doi_checked": "10.1098/rspa.2026.0103"
   },
   {
+    "title": "GPU-Accelerated Direct Transcription-Based Nonlinear Model Predictive Control",
+    "authors": [
+      "Evelyn Gondosiswanto",
+      "Joshua L. Pulsipher"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2606.04725",
+    "arxiv": "2606.04725",
+    "hal": null,
+    "url": "https://arxiv.org/abs/2606.04725",
+    "abstract": "In this paper, we present a GPU-accelerated framework for nonlinear model predictive control (NMPC) based on direct transcription and second-order interior-point methods. Many real-world systems exhibit nonlinear dynamics that cannot be accurately captured by linear models, motivating the use of NMPC. However, NMPC requires the repeated real-time solution of optimal control problems (OCP), which become computationally demanding large-scale nonlinear programs (NLPs) after transcription. Although GPU acceleration has emerged as a promising approach for nonlinear optimization, existing GPU-based NMPC workflows reconstruct structurally identical OCPs at each solve. This introduces substantial overhead even though successive solves differ only through updated system measurements or reference trajectories. To address this limitation, we introduce a parametric interior-point formulation that exploits the fixed structure of transcribed OCPs, enabling reuse of structure-dependent computations (e.g., symbolic factorization in sparse Cholesky) across re-solves. We evaluate the proposed framework on distillation column and 2D heated plate benchmarks against state-of-the-art CPU and GPU configurations. The results show that the framework achieves over an order-of-magnitude speedup in total NMPC run times. These improvements are primarily driven by reduced per-iteration solve times, with GPU execution achieving up to a 94% reduction compared to the baseline. Overall, the results demonstrate the effectiveness of exploiting repeated problem structure in GPU-accelerated NMPC and highlight the potential of the proposed framework to expand the envelope of real-time NMPC applications.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.48550/arxiv.2606.04725"
+  },
+  {
+    "title": "Minimal Time Control of Underdamped Parametric Oscillators",
+    "authors": [
+      "Killian Lutz",
+      "Yannick Privat"
+    ],
+    "year": 2026,
+    "venue": "SIAM Journal on Control and Optimization",
+    "doi": "10.1137/25m175593x",
+    "arxiv": null,
+    "hal": "hal-05047678",
+    "url": "https://doi.org/10.1137/25m175593x",
+    "abstract": "Controlling a damped oscillator is crucial in various technological and scientific fields, such as structural engineering, aerospace, and noise reduction device design. This article considers a classical underdamped harmonic oscillator, focusing on its minimal-time control by modulating its time-dependent frequency. The goal is to connect in minimal time two states with zero kinetic energy but different displacements. We provide a comprehensive theoretical analysis of this problem, characterizing the set of reachable states and detailing the structure of the optimal trajectories, which we precisely describe in phase space. These trajectories correspond to bang-bang controls, and the number of commutations depends on the ratio between the final and initial states. Our approach is based on combining the Pontryagin principle with a suitable choice of “energy-angle” variables and a Bellman-like optimality principle.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext",
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.1137/25m175593x"
+  },
+  {
     "title": "Modeling, Analysis, and Optimal Control of Leukemic Cell Population Dynamics Under Therapy",
     "authors": [
       "Pauline Mazel",
@@ -262,6 +412,54 @@
     ],
     "first_seen": "2026-12-01",
     "doi_checked": "10.48550/arxiv.2604.22487"
+  },
+  {
+    "title": "On L¹ and time-optimal state transitions in piecewise linear models of gene-regulatory networks",
+    "authors": [
+      "Agustín G. Yabo",
+      "Nicolas Augier"
+    ],
+    "year": 2026,
+    "venue": "Nonlinear Analysis: Hybrid Systems",
+    "doi": "10.1016/j.nahs.2025.101650",
+    "arxiv": null,
+    "hal": "hal-04820387",
+    "url": "https://hal.science/hal-04820387v3",
+    "abstract": "In this paper, we investigate optimal state transfers for a generic class of piecewise-linear models widely used to qualitatively describe gene-regulatory networks. Motivated by the main practical drawbacks of artificially regulating gene expression through chemical inducers, the optimality of the transitions is defined as the convex combination of the total time and the L¹ cost of the control. Solutions are studied through a Hybrid Pontryagin's Maximum Principle approach, which allows to characterize the optimal trajectories and control for the general formulation of the problem. Then, we focus on two practical examples of two-dimensional regulatory networks: the bistable switch, for which the objective is to induce optimal transitions between its two stable steady states, and the damped genetic oscillator, where the goal is to induce sustained oscillatory behaviors. The resulting optimal control strategies can be expressed in state feedback form, involving both bang arcs and inactive control periods, and are shown to slide over certain separatrices of the uncontrolled system that characterize the boundaries of the admissibility set.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.1016/j.nahs.2025.101650"
+  },
+  {
+    "title": "On the problem of minimizing the epidemic final size for SIR model by social distancing",
+    "authors": [
+      "Pierre‐Alexandre Bliman",
+      "Anas Bouali",
+      "Patrice Loisel",
+      "Alain Rapaport",
+      "Arnaud Virelizier"
+    ],
+    "year": 2026,
+    "venue": "Mathematical Biosciences & Engineering",
+    "doi": "10.3934/mbe.2026022",
+    "arxiv": null,
+    "hal": "hal-05194927",
+    "url": "https://doi.org/10.3934/mbe.2026022",
+    "abstract": "We revisit the problem of minimizing the epidemic final size in the SIR model through social distancing of bounded intensity. In the existing literature, this problem has been considered imposing a priori interval structure on the time period when interventions are enforced. We show that when considering the more general class of controls with an L1 constraint on the confinement effort that reduces the infection rate, the support of the optimal control is still a single time interval. This shows that, for this problem, there is no benefit in splitting interventions on several disjoint time periods. However, if the infection rate is known beforehand to change with time once from one value to another one, then we show that the optimal solution could consist in splitting the interventions in at most two disjoint time periods.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext",
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.3934/mbe.2026022"
   },
   {
     "title": "Optimal allocation control in microbial growth under a heat-shock",
@@ -340,6 +538,27 @@
     "doi_checked": "10.17654/0972111826016"
   },
   {
+    "title": "Optimal control of epidemics: applications in network epidemiology",
+    "authors": [
+      "Pedro Caio",
+      "Cristiana J. Silva"
+    ],
+    "year": 2026,
+    "venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+    "doi": null,
+    "arxiv": null,
+    "hal": null,
+    "url": "http://hdl.handle.net/10773/48303",
+    "abstract": "In this work, we explore both direct and indirect methods to solve optimal control problems applied to classical compartmental epidemiological models, showcasing the SEIR (Susceptible-ExposedInfectious-Recovered) and SICA (Susceptible–Infected–Chronic–AIDS) models, using the control-toolbox ecosystem and its main package, OptimalControl.jl [11]. We extend this study with an application to a network of SICA-PrEP type models.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
     "title": "Performance Index Selection in Machinery Dynamics Instruction",
     "authors": [
       "Oleksandr Viktorovych Perig"
@@ -381,6 +600,30 @@
     ],
     "first_seen": "2026-10-19",
     "doi_checked": "10.48550/arxiv.2608.08956"
+  },
+  {
+    "title": "Regularization of Optimal Control Problems on Stratified Domains Using Additional Controls",
+    "authors": [
+      "Anas Bouali",
+      "Alain Rapaport",
+      "Térence Bayen"
+    ],
+    "year": 2026,
+    "venue": "SIAM Journal on Control and Optimization",
+    "doi": "10.1137/25m1746896",
+    "arxiv": null,
+    "hal": "hal-04928858",
+    "url": "https://doi.org/10.1137/25m1746896",
+    "abstract": "In this paper, we investigate a Mayer optimal control problem governed by a dynamics defined regionally. We consider that the state space is stratified into a family of disjoint regions with nonsmooth interfaces, and that in each region, the dynamics is given by a smooth expression. First, it is shown that this problem is equivalent to a new optimal control problem, with additional controls and a (smooth) dynamics defined as a convex combination of the smooth dynamics, along with a mixed control-state constraint. Next, we introduce a family of auxiliary optimal control problems. In these problems, we first regularize the nonsmooth interfaces. In addition, we consider the convex combination of smooth dynamics (only) within a boundary layer. Furthermore, we add a penalization term to the cost function to account for the mixed control-state constraint. Our main result is that solutions to these (smooth) problems converge (up to a subsequence) to a solution of the original one. It is obtained thanks to a new hypothesis related to solutions to the auxiliary problems, which is weaker than the transverse crossing condition of the literature. This technique is implemented numerically on two examples involving non-transverse crossings of interfaces showing its efficiency.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext",
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.1137/25m1746896"
   },
   {
     "title": "The Zermelo navigation problem on the 2-sphere of revolution: an optimal control perspective with applications to micromagnetism",
@@ -501,6 +744,26 @@
     "doi_checked": "10.48550/arxiv.2510.03932"
   },
   {
+    "title": "Modeling of algorithms for software control of immunotherapy for malignant tumors",
+    "authors": [
+      "Іван Миколайович Штих"
+    ],
+    "year": 2025,
+    "venue": "Електронний архів наукових та освітніх матеріалів КПІ ім. Ігоря Сікорського (КПІ ім. Ігоря Сікорського)",
+    "doi": null,
+    "arxiv": null,
+    "hal": null,
+    "url": "https://ela.kpi.ua/handle/123456789/78088",
+    "abstract": "Магістерська дисертація за темою «Моделювання алгоритмів програмного керування імунотерапією злоякісних пухлин» виконана студентом кафедри біомедичної кібернетики ФСП Штихом Іваном Миколайовичем зі спеціальності 122 «Комп’ютерні науки» за освітньо-професійною програмою «Комп’ютерні технології в біології та медицині» та складається зі: вступу; 5 розділів (Аналоги програмного забезпечення; Засоби реалізації та програмна реалізація системи оптимального управління; Обґрунтування вибору засобів програмної реалізації системи оптимального управління; Програмна реалізація керування імунотерапією злоякісних пухлин; Узагальнення результатів роботи, Узагальнення результатів), розділу зі стартап проєкту, висновків до кожного з цих розділів; загальних висновків; списку використаних джерел, який налічує 55 джерел. Загальний обсяг роботи 78 сторінок.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
     "title": "One Net to Rule Them All: Domain Randomization in Quadcopter Racing Across Different Platforms",
     "authors": [
       "Robin Ferede",
@@ -545,6 +808,32 @@
     "doi_checked": "10.1371/journal.pone.0333087"
   },
   {
+    "title": "Pulse control of affine systems with applications to quantum control",
+    "authors": [
+      "Ivan Beschastnyi",
+      "Lamberto Dell’Elce",
+      "J.-B. Pomet",
+      "Ludovic Sacchelli",
+      "David Tinoco"
+    ],
+    "year": 2025,
+    "venue": "IEEE Conference on Decision and Control (CDC)",
+    "doi": "10.1109/cdc57313.2025.11312971",
+    "arxiv": null,
+    "hal": "hal-05042176",
+    "url": "https://doi.org/10.1109/cdc57313.2025.11312971",
+    "abstract": "Motivated by problems in quantum control, we introduce a novel method for studying time-optimal control problems of affine systems with unbounded controls. Intuitively, we construct a relaxation of our problem as follows: for each control of finite amplitude, we appropriately rescale the time variable so that, in the limit, an instantaneous jump in the state of the system becomes a trajectory containing both the state before and after the jump. The main advantage of this method is the direct applicability of the classical Pontryagin maximum principle. Several examples, including the generation of noiseless and noisy qubit gates, as well as population transfer in open two-level systems, are discussed.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext",
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.1109/cdc57313.2025.11312971"
+  },
+  {
     "title": "Vaccination and Collective Action Under Social Norms",
     "authors": [
       "Bryce Morsky"
@@ -563,6 +852,30 @@
     ],
     "first_seen": "2026-12-01",
     "doi_checked": "10.1007/s11538-025-01436-y"
+  },
+  {
+    "title": "Loss control regions in optimal control problems",
+    "authors": [
+      "Térence Bayen",
+      "Anas Bouali",
+      "Loïc Bourdin",
+      "Olivier Cots"
+    ],
+    "year": 2024,
+    "venue": "Journal of Differential Equations",
+    "doi": "10.1016/j.jde.2024.06.016",
+    "arxiv": null,
+    "hal": "hal-04137550",
+    "url": "https://univ-avignon.hal.science/hal-04137550v1",
+    "abstract": "This paper addresses optimal control problems with loss control regions. In that context the state space is partitioned into disjoint sets, referred to as regions, which are classified into two types: control regions and loss control regions. When the state belongs to a control region, the control is permanent (i.e. the control value is authorized to be modified at any time). On the contrary, when the state belongs to a loss control region, the control must remain constant, equal to the last assigned value before the state enters into the loss control region, and this value is kept until the state exits this region. The objective of this paper is twofold. First, we reformulate the above setting into a hybrid optimal control problem (with spatially heterogeneous dynamics) involving moreover a regionally switching parameter, and we prove a corresponding hybrid maximum principle: hence first-order necessary optimality conditions in a Pontryagin form are obtained. Second, this paper proposes a two-steps numerical scheme to solve optimal control problems with loss control regions. It is based on a direct numerical method (applied to a regularized problem) which initializes an indirect numerical method (applied to the original problem and based on the aforementioned optimality conditions). This numerical approach is applied to several illustrative examples.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext"
+    ],
+    "first_seen": "2026-12-17",
+    "doi_checked": "10.1016/j.jde.2024.06.016"
   },
   {
     "title": "Self-tuning models for the control of solar photobioreactors",

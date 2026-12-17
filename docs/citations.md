@@ -7,7 +7,7 @@ pageClass: ct-wide-page
 
 <div class="citations-header">
 <h1>Citations</h1>
-<p class="subtitle">26 works citing OptimalControl.jl or OptimalControlProblems.jl</p>
+<p class="subtitle">40 works citing OptimalControl.jl or OptimalControlProblems.jl</p>
 <p class="last-update">Last updated: December 17, 2026</p>
 </div>
 
@@ -16,7 +16,7 @@ pageClass: ct-wide-page
 </div>
 
 <div class="citations-section">
-<h2 id="year-2026">2026 <span class="citations-count">(17)</span></h2>
+<h2 id="year-2026">2026 <span class="citations-count">(28)</span></h2>
 <div class="citations-list">
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1007/978-3-032-22221-3_3" target="_blank" rel="noopener">Analysis of Necessary Optimality Conditions for Impulsive Lotka–Volterra Control Systems</a></h3>
@@ -37,6 +37,40 @@ pageClass: ct-wide-page
 <p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2610.13451" target="_blank" rel="noopener">arXiv:2610.13451</a> · <a href="https://hal.science/hal-05783628" target="_blank" rel="noopener">HAL:hal-05783628</a></p>
 <p class="citation-snippet">This paper presents a finite-time stabilization method for the integrator chain via optimal control techniques by introducing a tailored cost function. We analyze key properties of the resulting value function to derive the corresponding Hamilton-Jacobi-Bellman equation …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (JOSS)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.68381/jca33037" target="_blank" rel="noopener">Approximation of Bilevel Optimization Problems Involving an Optimal Control Problem at the Lower Level</a></h3>
+<p class="citation-authors">Térence Bayen, Francis Mairet</p>
+<p class="citation-meta"><em>Journal of Convex Analysis</em> · 2026 · <a href="https://doi.org/10.68381/jca33037" target="_blank" rel="noopener">doi:10.68381/jca33037</a> · <a href="https://hal.science/hal-05342976" target="_blank" rel="noopener">HAL:hal-05342976</a></p>
+<p class="citation-snippet">This work studies a regularization procedure whose goal is the approximation of a solution to a bilevel optimization problem where the lower-level problem is formulated as an optimal control problem. This is done by regularizing the lower-level problem in such a way that an …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://hal.science/tel-05913830" target="_blank" rel="noopener">A three-body waltz : numerical search for recurring dynamics in the three-body problem</a></h3>
+<p class="citation-authors">Alexandre Prieur</p>
+<p class="citation-meta"><em>PhD thesis</em> · 2026 · <a href="https://hal.science/tel-05913830" target="_blank" rel="noopener">HAL:tel-05913830</a></p>
+<p class="citation-snippet">Celestial mechanics use the mathematical tools of dynamical systems to study orbital dynamics at the solar system scale, eg. planets and small bodies. Recurring dynamics are of special interest, as a significant amount of body trajectories can be approximated at short time …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.5281/zenodo.22660846" target="_blank" rel="noopener">blockSQP2 - benchmark problem descriptions</a></h3>
+<p class="citation-authors">Reinhold Wittmann, Sebastian Säger</p>
+<p class="citation-meta"><em>Zenodo (CERN European Organization for Nuclear Research)</em> · 2026 · <a href="https://doi.org/10.5281/zenodo.22660846" target="_blank" rel="noopener">doi:10.5281/zenodo.22660846</a></p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControlProblems.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://hal.science/hal-05752550" target="_blank" rel="noopener">Commande optimale de systèmes de filtration membranaires</a></h3>
+<p class="citation-authors">Yasser Ghouraf</p>
+<p class="citation-meta"><em>Master thesis</em> · 2026 · <a href="https://hal.science/hal-05752550" target="_blank" rel="noopener">HAL:hal-05752550</a></p>
+<p class="citation-snippet">La réutilisation des eaux usées traitées repose de façon croissante sur les procédés de filtration membranaire, dont l’exploitation est limitée par le colmatage progressif de la membrane et par le coût énergétique des cycles de rétrolavage nécessaires à sa régénération. Ce …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://hal.science/hal-05858161" target="_blank" rel="noopener">Commande optimale pour des modèles épidémiologiques à transmission vectorielle Étude sur l&#x27;optimisation de l&#x27;utilisation d&#x27;insecticide</a></h3>
+<p class="citation-authors">Chloé Farat</p>
+<p class="citation-meta"><em>Master thesis</em> · 2026 · <a href="https://hal.science/hal-05858161" target="_blank" rel="noopener">HAL:hal-05858161</a></p>
+<p class="citation-snippet">Ce sujet s&#x27;inscrit dans la continuité du projet ANR NOCIME portant sur l&#x27;étude de problèmes de commande optimale appliqués à l&#x27;épidémiologie. Dans le cadre de ce stage, je m&#x27;intéresse plus particulièrement à des modèles utilisés dans le domaine de l&#x27;épidémiologie à transmission …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://arxiv.org/abs/2603.03901" target="_blank" rel="noopener">Competitive tumor growth modeling and optimal radiotherapy control via logistic equations</a></h3>
@@ -74,6 +108,20 @@ pageClass: ct-wide-page
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (JOSS)</span></p>
 </div>
 <div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://arxiv.org/abs/2606.04725" target="_blank" rel="noopener">GPU-Accelerated Direct Transcription-Based Nonlinear Model Predictive Control</a></h3>
+<p class="citation-authors">Evelyn Gondosiswanto, Joshua L. Pulsipher</p>
+<p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2606.04725" target="_blank" rel="noopener">arXiv:2606.04725</a></p>
+<p class="citation-snippet">In this paper, we present a GPU-accelerated framework for nonlinear model predictive control (NMPC) based on direct transcription and second-order interior-point methods. Many real-world systems exhibit nonlinear dynamics that cannot be accurately captured by linear models …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1137/25m175593x" target="_blank" rel="noopener">Minimal Time Control of Underdamped Parametric Oscillators</a></h3>
+<p class="citation-authors">Killian Lutz, Yannick Privat</p>
+<p class="citation-meta"><em>SIAM Journal on Control and Optimization</em> · 2026 · <a href="https://doi.org/10.1137/25m175593x" target="_blank" rel="noopener">doi:10.1137/25m175593x</a> · <a href="https://hal.science/hal-05047678" target="_blank" rel="noopener">HAL:hal-05047678</a></p>
+<p class="citation-snippet">Controlling a damped oscillator is crucial in various technological and scientific fields, such as structural engineering, aerospace, and noise reduction device design. This article considers a classical underdamped harmonic oscillator, focusing on its minimal-time control by …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1007/s11538-026-01692-6" target="_blank" rel="noopener">Modeling, Analysis, and Optimal Control of Leukemic Cell Population Dynamics Under Therapy</a></h3>
 <p class="citation-authors">Pauline Mazel, Frédéric Grognard, Thomas Stiehl, Alain Rapaport, Walid Djema</p>
 <p class="citation-meta"><em>Bulletin of Mathematical Biology</em> · 2026 · <a href="https://doi.org/10.1007/s11538-026-01692-6" target="_blank" rel="noopener">doi:10.1007/s11538-026-01692-6</a> · <a href="https://hal.science/hal-05670157" target="_blank" rel="noopener">HAL:hal-05670157</a></p>
@@ -95,6 +143,20 @@ pageClass: ct-wide-page
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (JOSS)</span></p>
 </div>
 <div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1016/j.nahs.2025.101650" target="_blank" rel="noopener">On L¹ and time-optimal state transitions in piecewise linear models of gene-regulatory networks</a></h3>
+<p class="citation-authors">Agustín G. Yabo, Nicolas Augier</p>
+<p class="citation-meta"><em>Nonlinear Analysis: Hybrid Systems</em> · 2026 · <a href="https://doi.org/10.1016/j.nahs.2025.101650" target="_blank" rel="noopener">doi:10.1016/j.nahs.2025.101650</a> · <a href="https://hal.science/hal-04820387" target="_blank" rel="noopener">HAL:hal-04820387</a></p>
+<p class="citation-snippet">In this paper, we investigate optimal state transfers for a generic class of piecewise-linear models widely used to qualitatively describe gene-regulatory networks. Motivated by the main practical drawbacks of artificially regulating gene expression through chemical inducers …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.3934/mbe.2026022" target="_blank" rel="noopener">On the problem of minimizing the epidemic final size for SIR model by social distancing</a></h3>
+<p class="citation-authors">Pierre‐Alexandre Bliman, Anas Bouali, Patrice Loisel, Alain Rapaport, Arnaud Virelizier</p>
+<p class="citation-meta"><em>Mathematical Biosciences &amp; Engineering</em> · 2026 · <a href="https://doi.org/10.3934/mbe.2026022" target="_blank" rel="noopener">doi:10.3934/mbe.2026022</a> · <a href="https://hal.science/hal-05194927" target="_blank" rel="noopener">HAL:hal-05194927</a></p>
+<p class="citation-snippet">We revisit the problem of minimizing the epidemic final size in the SIR model through social distancing of bounded intensity. In the existing literature, this problem has been considered imposing a priori interval structure on the time period when interventions are enforced. We …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1109/med70602.2026.11598439" target="_blank" rel="noopener">Optimal allocation control in microbial growth under a heat-shock</a></h3>
 <p class="citation-authors">J. I. Imizcoz, A. Yabo, W. Djema, F. Mairet, J. Gouźe</p>
 <p class="citation-meta"><em>2026 34th Mediterranean Conference on Control and Automation (MED)</em> · 2026 · <a href="https://doi.org/10.1109/med70602.2026.11598439" target="_blank" rel="noopener">doi:10.1109/med70602.2026.11598439</a> · <a href="https://hal.science/hal-05369609" target="_blank" rel="noopener">HAL:hal-05369609</a></p>
@@ -109,6 +171,13 @@ pageClass: ct-wide-page
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="http://hdl.handle.net/10773/48303" target="_blank" rel="noopener">Optimal control of epidemics: applications in network epidemiology</a></h3>
+<p class="citation-authors">Pedro Caio, Cristiana J. Silva</p>
+<p class="citation-meta"><em>Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)</em> · 2026</p>
+<p class="citation-snippet">In this work, we explore both direct and indirect methods to solve optimal control problems applied to classical compartmental epidemiological models, showcasing the SEIR (Susceptible-ExposedInfectious-Recovered) and SICA (Susceptible–Infected–Chronic–AIDS) models, using the …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.7250/ecce-2026-0002" target="_blank" rel="noopener">Performance Index Selection in Machinery Dynamics Instruction</a></h3>
 <p class="citation-authors">Oleksandr Viktorovych Perig</p>
 <p class="citation-meta"><em>Electrical Control and Communication Engineering</em> · 2026 · <a href="https://doi.org/10.7250/ecce-2026-0002" target="_blank" rel="noopener">doi:10.7250/ecce-2026-0002</a></p>
@@ -120,6 +189,13 @@ pageClass: ct-wide-page
 <p class="citation-authors">George Adu-Boahen, Troy Day, Michael J. Plank, Amy Hurford</p>
 <p class="citation-meta"><em>arXiv preprint</em> · 2026 · <a href="https://arxiv.org/abs/2608.08956" target="_blank" rel="noopener">arXiv:2608.08956</a></p>
 <p class="citation-snippet">We provide an explicit mathematical characterization of regional characteristics and the resulting epidemiology to evaluate whether elimination or suppression is feasible using targeted measures, such as case isolation and contact tracing. We derive an epidemic model where …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1137/25m1746896" target="_blank" rel="noopener">Regularization of Optimal Control Problems on Stratified Domains Using Additional Controls</a></h3>
+<p class="citation-authors">Anas Bouali, Alain Rapaport, Térence Bayen</p>
+<p class="citation-meta"><em>SIAM Journal on Control and Optimization</em> · 2026 · <a href="https://doi.org/10.1137/25m1746896" target="_blank" rel="noopener">doi:10.1137/25m1746896</a> · <a href="https://hal.science/hal-04928858" target="_blank" rel="noopener">HAL:hal-04928858</a></p>
+<p class="citation-snippet">In this paper, we investigate a Mayer optimal control problem governed by a dynamics defined regionally. We consider that the state space is stratified into a family of disjoint regions with nonsmooth interfaces, and that in each region, the dynamics is given by a smooth …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
@@ -140,7 +216,7 @@ pageClass: ct-wide-page
 </div>
 
 <div class="citations-section">
-<h2 id="year-2025">2025 <span class="citations-count">(6)</span></h2>
+<h2 id="year-2025">2025 <span class="citations-count">(8)</span></h2>
 <div class="citations-list">
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.70675/14257d34z60edz4e83z957bzf22ab90f3a34" target="_blank" rel="noopener">Control methods for low-thrust satellite collision avoidance</a></h3>
@@ -164,6 +240,13 @@ pageClass: ct-wide-page
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span><span class="citation-tag">OptimalControlProblems.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://ela.kpi.ua/handle/123456789/78088" target="_blank" rel="noopener">Modeling of algorithms for software control of immunotherapy for malignant tumors</a></h3>
+<p class="citation-authors">Іван Миколайович Штих</p>
+<p class="citation-meta"><em>Електронний архів наукових та освітніх матеріалів КПІ ім. Ігоря Сікорського (КПІ ім. Ігоря Сікорського)</em> · 2025</p>
+<p class="citation-snippet">Магістерська дисертація за темою «Моделювання алгоритмів програмного керування імунотерапією злоякісних пухлин» виконана студентом кафедри біомедичної кібернетики ФСП Штихом Іваном Миколайовичем зі спеціальності 122 «Комп’ютерні науки» за освітньо-професійною програмою …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1109/icra55743.2025.11128790" target="_blank" rel="noopener">One Net to Rule Them All: Domain Randomization in Quadcopter Racing Across Different Platforms</a></h3>
 <p class="citation-authors">Robin Ferede, Till M. Blaha, Erin Lucassen, C. de Wagter, G. de Croon</p>
 <p class="citation-meta"><em>IEEE International Conference on Robotics and Automation</em> · 2025 · <a href="https://doi.org/10.1109/icra55743.2025.11128790" target="_blank" rel="noopener">doi:10.1109/icra55743.2025.11128790</a> · <a href="https://arxiv.org/abs/2504.21586" target="_blank" rel="noopener">arXiv:2504.21586</a></p>
@@ -178,6 +261,13 @@ pageClass: ct-wide-page
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1109/cdc57313.2025.11312971" target="_blank" rel="noopener">Pulse control of affine systems with applications to quantum control</a></h3>
+<p class="citation-authors">Ivan Beschastnyi, Lamberto Dell’Elce, J.-B. Pomet, Ludovic Sacchelli, David Tinoco</p>
+<p class="citation-meta"><em>IEEE Conference on Decision and Control (CDC)</em> · 2025 · <a href="https://doi.org/10.1109/cdc57313.2025.11312971" target="_blank" rel="noopener">doi:10.1109/cdc57313.2025.11312971</a> · <a href="https://hal.science/hal-05042176" target="_blank" rel="noopener">HAL:hal-05042176</a></p>
+<p class="citation-snippet">Motivated by problems in quantum control, we introduce a novel method for studying time-optimal control problems of affine systems with unbounded controls. Intuitively, we construct a relaxation of our problem as follows: for each control of finite amplitude, we appropriately …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1007/s11538-025-01436-y" target="_blank" rel="noopener">Vaccination and Collective Action Under Social Norms</a></h3>
 <p class="citation-authors">Bryce Morsky</p>
 <p class="citation-meta"><em>Bulletin of Mathematical Biology</em> · 2025 · <a href="https://doi.org/10.1007/s11538-025-01436-y" target="_blank" rel="noopener">doi:10.1007/s11538-025-01436-y</a></p>
@@ -187,8 +277,15 @@ pageClass: ct-wide-page
 </div>
 
 <div class="citations-section">
-<h2 id="year-2024">2024 <span class="citations-count">(1)</span></h2>
+<h2 id="year-2024">2024 <span class="citations-count">(2)</span></h2>
 <div class="citations-list">
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1016/j.jde.2024.06.016" target="_blank" rel="noopener">Loss control regions in optimal control problems</a></h3>
+<p class="citation-authors">Térence Bayen, Anas Bouali, Loïc Bourdin, Olivier Cots</p>
+<p class="citation-meta"><em>Journal of Differential Equations</em> · 2024 · <a href="https://doi.org/10.1016/j.jde.2024.06.016" target="_blank" rel="noopener">doi:10.1016/j.jde.2024.06.016</a> · <a href="https://hal.science/hal-04137550" target="_blank" rel="noopener">HAL:hal-04137550</a></p>
+<p class="citation-snippet">This paper addresses optimal control problems with loss control regions. In that context the state space is partitioned into disjoint sets, referred to as regions, which are classified into two types: control regions and loss control regions. When the state belongs to a control …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.70675/3883f93dzbcb5z487dz92c1z2bf60283e43e" target="_blank" rel="noopener">Self-tuning models for the control of solar photobioreactors</a></h3>
 <p class="citation-authors">A. Gharib</p>

@@ -41,9 +41,20 @@ packages:
 # mentions), matched by DOI, arXiv id, HAL id or exact title (case and
 # punctuation are ignored).
 exclude:
-  dois: []
+  dois:
+    - 10.5281/zenodo.22648515  # blockSQP2 benchmark descriptions OLD (older copy)
+    - 10.5281/zenodo.19663649  # joss-oc-example (companion of the JOSS paper)
   arxiv: []
-  hal: []
+  hal:
+    # talks of the developers, found as full-text mentions
+    - hal-05295792  # Solving optimal control problems on GPU with Julia
+    - hal-04651475  # control-toolbox: solving control problems within Julia
+    - hal-04578955  # Numerical tools for geometric optimal control and the Julia control-toolbox
+    - hal-04724679  # Trajectory optimisation in space mechanics with Julia
+    - hal-04277441  # Solving optimal control problems with Julia
+    - hal-04277383  # Solving optimal control problems with Julia (talk)
+    # HAL deposit with no venue
+    - hal-04872680  # Optimal solar sail trajectories for fast deep space missions
   titles: []
 
 # Full-text mentions: works whose text names one of the `terms` (found with the
@@ -64,7 +75,22 @@ mentions:
       cites: software
     - text: github.com/control-toolbox
       cites: software
-  accept: []
+  # reviewed on 2026-12-17: they use the package
+  accept:
+    - doi: 10.68381/jca33037             # Bayen, Mairet, J. Convex Anal.
+    - hal: tel-05913830                  # Prieur, PhD thesis (three-body)
+    - doi: 10.5281/zenodo.22660846       # blockSQP2 benchmark problem descriptions
+    - hal: hal-05752550                  # Ghouraf, Master thesis
+    - hal: hal-05858161                  # Farat, Master thesis
+    - doi: 10.48550/arxiv.2606.04725     # Gondosiswanto, Pulsipher, GPU NMPC
+    - doi: 10.1137/25m175593x            # Lutz, Privat, SICON
+    - doi: 10.1016/j.nahs.2025.101650    # Yabo, Augier, NAHS
+    - doi: 10.3934/mbe.2026022           # Bliman, Bouali, Loisel, MBE
+    - title: "Optimal control of epidemics: applications in network epidemiology"  # Caio, Silva, thesis
+    - doi: 10.1137/25m1746896            # Bouali, Rapaport, Bayen, SICON
+    - title: Modeling of algorithms for software control of immunotherapy for malignant tumors  # Shtykh, KPI
+    - doi: 10.1109/cdc57313.2025.11312971  # Beschastnyi, Dell'Elce, Pomet, CDC
+    - doi: 10.1016/j.jde.2024.06.016     # Bayen, Bouali, Bourdin, JDE
 
 # Force the "Cites:" tags of a work, when a source attributes it to the wrong
 # reference. Select the work by doi, arxiv or title; `cites` lists reference
