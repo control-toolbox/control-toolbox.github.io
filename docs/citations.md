@@ -7,7 +7,7 @@ pageClass: ct-wide-page
 
 <div class="citations-header">
 <h1>Citations</h1>
-<p class="subtitle">40 works citing OptimalControl.jl or OptimalControlProblems.jl</p>
+<p class="subtitle">41 works citing OptimalControl.jl or OptimalControlProblems.jl</p>
 <p class="last-update">Last updated: December 17, 2026</p>
 </div>
 
@@ -277,13 +277,20 @@ pageClass: ct-wide-page
 </div>
 
 <div class="citations-section">
-<h2 id="year-2024">2024 <span class="citations-count">(2)</span></h2>
+<h2 id="year-2024">2024 <span class="citations-count">(3)</span></h2>
 <div class="citations-list">
 <div class="citation-item">
 <h3 class="citation-title"><a class="no-icon" href="https://doi.org/10.1016/j.jde.2024.06.016" target="_blank" rel="noopener">Loss control regions in optimal control problems</a></h3>
 <p class="citation-authors">Térence Bayen, Anas Bouali, Loïc Bourdin, Olivier Cots</p>
 <p class="citation-meta"><em>Journal of Differential Equations</em> · 2024 · <a href="https://doi.org/10.1016/j.jde.2024.06.016" target="_blank" rel="noopener">doi:10.1016/j.jde.2024.06.016</a> · <a href="https://hal.science/hal-04137550" target="_blank" rel="noopener">HAL:hal-04137550</a></p>
 <p class="citation-snippet">This paper addresses optimal control problems with loss control regions. In that context the state space is partitioned into disjoint sets, referred to as regions, which are classified into two types: control regions and loss control regions. When the state belongs to a control …</p>
+<p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
+</div>
+<div class="citation-item">
+<h3 class="citation-title"><a class="no-icon" href="https://hal.science/hal-04872680" target="_blank" rel="noopener">Optimal solar sail trajectories for fast deep space missions</a></h3>
+<p class="citation-authors">Alesia Herasimenka, Lamberto Dell’Elce, Andreas Makoto Hein</p>
+<p class="citation-meta"><em>HAL</em> · 2024 · <a href="https://hal.science/hal-04872680" target="_blank" rel="noopener">HAL:hal-04872680</a></p>
+<p class="citation-snippet">This paper investigates optimal trajectories for solar sails in fast deep-space missions. By utilizing solar flybys, these missions can leverage on solar radiation pressure assist to accelerate the solar sail away from the Sun. It enables the spacecraft to reach distant regions …</p>
 <p class="citation-tags">Cites: <span class="citation-tag">OptimalControl.jl (Zenodo)</span></p>
 </div>
 <div class="citation-item">

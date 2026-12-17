@@ -878,6 +878,29 @@
     "doi_checked": "10.1016/j.jde.2024.06.016"
   },
   {
+    "title": "Optimal solar sail trajectories for fast deep space missions",
+    "authors": [
+      "Alesia Herasimenka",
+      "Lamberto Dell’Elce",
+      "Andreas Makoto Hein"
+    ],
+    "year": 2024,
+    "venue": "HAL",
+    "doi": null,
+    "arxiv": null,
+    "hal": "hal-04872680",
+    "url": "https://inria.hal.science/hal-04872680",
+    "abstract": "This paper investigates optimal trajectories for solar sails in fast deep-space missions. By utilizing solar flybys, these missions can leverage on solar radiation pressure assist to accelerate the solar sail away from the Sun. It enables the spacecraft to reach distant regions of the solar system or travel beyond it. To determine feasible trajectories, we solve an optimal control problem, taking into account the temperature constraints of the sail during its close passage near the Sun.",
+    "cites": [
+      "software"
+    ],
+    "sources": [
+      "hal-fulltext",
+      "openalex-fulltext"
+    ],
+    "first_seen": "2026-12-17"
+  },
+  {
     "title": "Self-tuning models for the control of solar photobioreactors",
     "authors": [
       "A. Gharib"

@@ -53,8 +53,6 @@ exclude:
     - hal-04724679  # Trajectory optimisation in space mechanics with Julia
     - hal-04277441  # Solving optimal control problems with Julia
     - hal-04277383  # Solving optimal control problems with Julia (talk)
-    # HAL deposit with no venue
-    - hal-04872680  # Optimal solar sail trajectories for fast deep space missions
   titles: []
 
 # Full-text mentions: works whose text names one of the `terms` (found with the
@@ -91,6 +89,7 @@ mentions:
     - title: Modeling of algorithms for software control of immunotherapy for malignant tumors  # Shtykh, KPI
     - doi: 10.1109/cdc57313.2025.11312971  # Beschastnyi, Dell'Elce, Pomet, CDC
     - doi: 10.1016/j.jde.2024.06.016     # Bayen, Bouali, Bourdin, JDE
+    - hal: hal-04872680                  # Herasimenka, Dell'Elce, Hein, solar sail
 
 # Force the "Cites:" tags of a work, when a source attributes it to the wrong
 # reference. Select the work by doi, arxiv or title; `cites` lists reference
