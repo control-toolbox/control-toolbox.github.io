@@ -387,8 +387,13 @@ mjx-container[display="true"] {
     }
 }
 
-/* The blurred halo behind the logo (.image-bg) can go past the right edge and make the
-   page scroll sideways: clip it (clip, not hidden, so no scroll container is created). */
+/* No blurred halo behind the hero logo. */
+.VPHero .image-bg {
+    display: none !important;
+}
+
+/* Safety net: clip any horizontal overflow (clip, not hidden, so no scroll container
+   is created). */
 .VPHome {
     overflow-x: clip;
 }
