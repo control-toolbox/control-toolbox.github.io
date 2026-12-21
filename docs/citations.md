@@ -8,7 +8,7 @@ pageClass: ct-wide-page
 <div class="citations-header">
 <h1>Citations</h1>
 <p class="subtitle">41 works citing OptimalControl.jl or OptimalControlProblems.jl</p>
-<p class="last-update">Last updated: December 17, 2026</p>
+<p class="last-update">Last updated: December 21, 2026</p>
 </div>
 
 <div class="info-box">

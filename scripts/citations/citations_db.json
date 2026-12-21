@@ -86,6 +86,7 @@
     ],
     "sources": [
       "hal-fulltext",
+      "openalex",
       "openalex-fulltext"
     ],
     "first_seen": "2026-12-17",
@@ -112,6 +113,27 @@
     "first_seen": "2026-12-17"
   },
   {
+    "title": "blockSQP2 - benchmark descriptions OLD",
+    "authors": [
+      "Reinhold Wittmann",
+      "Sebastian Säger"
+    ],
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "doi": "10.5281/zenodo.22648515",
+    "arxiv": null,
+    "hal": null,
+    "url": "https://doi.org/10.5281/zenodo.22648515",
+    "abstract": "",
+    "cites": [
+      "ocp-software"
+    ],
+    "sources": [
+      "openalex"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
     "title": "blockSQP2 - benchmark problem descriptions",
     "authors": [
       "Reinhold Wittmann",
@@ -128,6 +150,7 @@
       "ocp-software"
     ],
     "sources": [
+      "openalex",
       "openalex-fulltext"
     ],
     "first_seen": "2026-12-17",
