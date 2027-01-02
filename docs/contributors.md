@@ -9,7 +9,7 @@ pageClass: ct-wide-page
 <div class="contributors-header">
 <h1>Contributors</h1>
 <p class="subtitle">Contributors to the control-toolbox ecosystem</p>
-<p class="last-update">Last updated: January 01, 2027 at 02:13 (France)</p>
+<p class="last-update">Last updated: January 02, 2027 at 02:12 (France)</p>
 </div>
 
 <dl class="summary">
